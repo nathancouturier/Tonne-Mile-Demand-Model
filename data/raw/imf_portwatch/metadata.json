@@ -5,9 +5,9 @@
   "source_url": "https://portwatch.imf.org/",
   "licence": "Free for non-commercial and research use under the IMF PortWatch terms of use; attribution required",
   "frequency": "daily (aggregated here to months and to global daily totals)",
-  "coverage": "2019-01-01 to 2026-10-09, 2065 ports, 28 chokepoints",
+  "coverage": "2019-01-01 to 2026-11-27, 2071 ports, 28 chokepoints",
   "units": "metric tons of cargo (import and export estimates), number of port calls, number of transits",
-  "retrieved_at": "2026-10-20T11:41:17Z",
+  "retrieved_at": "2026-12-02T03:07:52Z",
   "files": [
     "ports_database.csv",
     "chokepoints_database.csv",
@@ -16,11 +16,11 @@
     "chokepoints_daily.csv"
   ],
   "sha256": {
-    "ports_database.csv": "a8cdc3a1c01cb0c7fb4f7bff65b55150cf5becdb04e39ed4ab63af89180c269d",
+    "ports_database.csv": "98a542d5225fa5897a52757d0fa6406ffe709fd74beac21fb6302617adc29e83",
     "chokepoints_database.csv": "84e1a58f3c0639dc6b647fd552bb567a4b74419e233440e02566a80568134c03",
-    "dry_bulk_monthly_by_country.csv": "61549368a55118f5971b0c0e2a57c3e9798d41edbf01f5a2be1c906228c78428",
-    "dry_bulk_daily_global.csv": "bb2186d49895ebc0fb23979693e4899af1eba07b5315c303c2d6ae8b41e9b851",
-    "chokepoints_daily.csv": "bbde0ac98b031a962f627c28ee14c7fe66a8f4be9c0932ce0483d4fd9d225d39"
+    "dry_bulk_monthly_by_country.csv": "c69d2aaa9fe4173df8b93e2434789efe22bdfe819783fc6763450f211ced6471",
+    "dry_bulk_daily_global.csv": "0a606b23dc439b5d59443deb55f8a3f989e52902c0f2d9a43185d2164d887352",
+    "chokepoints_daily.csv": "21c287cc275672eb51a5beaba3d808584a448ba1b691eb4cc436e71a46fcd5cf"
   },
   "limitations": [
     "Volumes are statistical estimates derived from AIS draught changes and vessel capacity, not customs data.",
@@ -37,7 +37,7 @@
       "PortWatch_ports_database": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_ports_database/FeatureServer/0/query",
       "PortWatch_chokepoints_database": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_chokepoints_database/FeatureServer/0/query"
     },
-    "monthly_rows": 16920,
-    "chokepoint_rows": 79744
+    "monthly_rows": 17100,
+    "chokepoint_rows": 80920
   }
 }

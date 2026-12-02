@@ -7,7 +7,7 @@
   "frequency": "monthly",
   "coverage": "2005-01 to 2026-10, 22 areas",
   "units": "index, long-term average = 100",
-  "retrieved_at": "2026-11-24T17:49:40Z",
+  "retrieved_at": "2026-12-02T02:36:48Z",
   "files": [
     "cli_monthly.csv"
   ],

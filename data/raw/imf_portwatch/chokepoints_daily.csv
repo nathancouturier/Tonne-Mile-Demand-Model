@@ -2836,7 +2836,7 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-05,chokepoint1,Suez Canal,4,163019,36,1339861,17,11
 2026-10-06,chokepoint1,Suez Canal,11,347995,48,1798283,18,12
 2026-10-07,chokepoint1,Suez Canal,2,238652,32,1640112,15,14
-2026-10-08,chokepoint1,Suez Canal,11,410723,37,1710275,14,10
+2026-10-08,chokepoint1,Suez Canal,11,410723,37,1710276,14,10
 2026-10-09,chokepoint1,Suez Canal,14,622684,55,1773726,19,12
 2026-10-10,chokepoint1,Suez Canal,9,381735,41,2094816,16,14
 2026-10-11,chokepoint1,Suez Canal,5,206926,43,1300421,20,13
@@ -2847,6 +2847,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint1,Suez Canal,4,110502,43,1542020,16,16
 2026-10-17,chokepoint1,Suez Canal,14,550177,42,2180846,14,14
 2026-10-18,chokepoint1,Suez Canal,10,323906,43,1554286,15,15
+2026-10-19,chokepoint1,Suez Canal,2,35195,36,1284126,16,9
+2026-10-20,chokepoint1,Suez Canal,6,113939,39,1852568,13,16
+2026-10-21,chokepoint1,Suez Canal,11,281980,40,1373546,16,10
+2026-10-22,chokepoint1,Suez Canal,8,398815,43,1769903,16,16
+2026-10-23,chokepoint1,Suez Canal,4,164267,44,1805704,21,13
+2026-10-24,chokepoint1,Suez Canal,8,468118,41,2077496,18,14
+2026-10-25,chokepoint1,Suez Canal,8,348623,46,1705711,14,19
+2026-10-26,chokepoint1,Suez Canal,7,247307,40,1833211,13,13
+2026-10-27,chokepoint1,Suez Canal,13,524979,51,1636386,19,10
+2026-10-28,chokepoint1,Suez Canal,7,335111,45,2138194,13,17
+2026-10-29,chokepoint1,Suez Canal,5,175372,28,1351271,15,7
+2026-10-30,chokepoint1,Suez Canal,7,208058,47,1801730,22,11
+2026-10-31,chokepoint1,Suez Canal,9,326517,44,1760478,18,10
+2026-11-01,chokepoint1,Suez Canal,10,433598,46,2080955,19,14
+2026-11-02,chokepoint1,Suez Canal,7,402054,39,1726730,8,19
+2026-11-03,chokepoint1,Suez Canal,8,265762,39,1918291,16,12
+2026-11-04,chokepoint1,Suez Canal,10,535675,37,1736814,7,16
+2026-11-05,chokepoint1,Suez Canal,13,455887,52,2673200,21,14
+2026-11-06,chokepoint1,Suez Canal,13,401281,49,1779745,21,11
+2026-11-07,chokepoint1,Suez Canal,12,411873,52,1954319,18,16
+2026-11-08,chokepoint1,Suez Canal,7,265869,43,2163702,17,16
+2026-11-09,chokepoint1,Suez Canal,10,542244,43,1523557,15,11
+2026-11-10,chokepoint1,Suez Canal,17,758109,50,2497944,14,13
+2026-11-11,chokepoint1,Suez Canal,5,416403,43,2107972,14,18
+2026-11-12,chokepoint1,Suez Canal,18,776377,59,2386779,22,11
+2026-11-13,chokepoint1,Suez Canal,10,443393,48,1818787,11,20
+2026-11-14,chokepoint1,Suez Canal,7,362506,36,1174603,15,12
+2026-11-15,chokepoint1,Suez Canal,11,299383,44,1883625,14,12
+2026-11-16,chokepoint1,Suez Canal,10,334617,41,1694073,13,13
+2026-11-17,chokepoint1,Suez Canal,8,424622,49,2015590,16,15
+2026-11-18,chokepoint1,Suez Canal,2,153199,49,1771294,18,16
+2026-11-19,chokepoint1,Suez Canal,11,387899,52,2114784,11,19
+2026-11-20,chokepoint1,Suez Canal,9,281902,52,2097069,20,16
+2026-11-21,chokepoint1,Suez Canal,13,506021,43,1891216,15,10
+2026-11-22,chokepoint1,Suez Canal,3,138405,33,1720069,12,15
+2026-11-23,chokepoint1,Suez Canal,14,531610,51,1744590,22,8
+2026-11-24,chokepoint1,Suez Canal,6,341596,41,1721305,15,14
+2026-11-25,chokepoint1,Suez Canal,6,408955,38,1910926,9,17
+2026-11-26,chokepoint1,Suez Canal,15,640270,50,2203320,21,9
+2026-11-27,chokepoint1,Suez Canal,4,190104,38,1824364,14,13
+2026-11-28,chokepoint1,Suez Canal,7,379840,36,1549318,8,19
+2026-11-29,chokepoint1,Suez Canal,10,472409,41,1765947,9,16
 2019-01-01,chokepoint10,Oresund Strait,4,4360,27,54049,8,3
 2019-01-02,chokepoint10,Oresund Strait,1,3541,28,47928,7,6
 2019-01-03,chokepoint10,Oresund Strait,3,6288,45,52260,16,4
@@ -5695,6 +5737,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint10,Oresund Strait,7,29381,41,88360,8,6
 2026-10-17,chokepoint10,Oresund Strait,3,0,35,61196,9,4
 2026-10-18,chokepoint10,Oresund Strait,4,5610,42,62092,6,10
+2026-10-19,chokepoint10,Oresund Strait,6,54576,40,115537,10,2
+2026-10-20,chokepoint10,Oresund Strait,6,35213,47,112755,10,2
+2026-10-21,chokepoint10,Oresund Strait,8,72369,41,109967,11,5
+2026-10-22,chokepoint10,Oresund Strait,8,4038,39,58667,10,3
+2026-10-23,chokepoint10,Oresund Strait,4,49075,53,135960,12,6
+2026-10-24,chokepoint10,Oresund Strait,8,28175,49,97632,7,6
+2026-10-25,chokepoint10,Oresund Strait,7,13019,31,52822,7,3
+2026-10-26,chokepoint10,Oresund Strait,0,0,27,42149,7,1
+2026-10-27,chokepoint10,Oresund Strait,3,45595,34,101749,8,4
+2026-10-28,chokepoint10,Oresund Strait,9,43179,49,124391,11,8
+2026-10-29,chokepoint10,Oresund Strait,5,0,45,65128,13,3
+2026-10-30,chokepoint10,Oresund Strait,9,102834,39,165475,6,5
+2026-10-31,chokepoint10,Oresund Strait,6,0,37,48669,5,1
+2026-11-01,chokepoint10,Oresund Strait,9,63785,40,125400,13,7
+2026-11-02,chokepoint10,Oresund Strait,1,0,30,61077,9,2
+2026-11-03,chokepoint10,Oresund Strait,8,51962,49,165066,10,5
+2026-11-04,chokepoint10,Oresund Strait,9,9543,60,101189,14,4
+2026-11-05,chokepoint10,Oresund Strait,1,0,42,71226,11,5
+2026-11-06,chokepoint10,Oresund Strait,2,0,41,80891,8,5
+2026-11-07,chokepoint10,Oresund Strait,5,0,40,65499,9,9
+2026-11-08,chokepoint10,Oresund Strait,10,0,44,65048,10,6
+2026-11-09,chokepoint10,Oresund Strait,7,131129,38,186575,12,5
+2026-11-10,chokepoint10,Oresund Strait,5,0,41,85302,10,6
+2026-11-11,chokepoint10,Oresund Strait,5,33338,37,103188,9,5
+2026-11-12,chokepoint10,Oresund Strait,7,0,40,71465,13,6
+2026-11-13,chokepoint10,Oresund Strait,6,3049,34,50682,9,4
+2026-11-14,chokepoint10,Oresund Strait,7,45463,40,84765,8,5
+2026-11-15,chokepoint10,Oresund Strait,13,98917,41,141986,8,2
+2026-11-16,chokepoint10,Oresund Strait,7,32459,34,200858,5,4
+2026-11-17,chokepoint10,Oresund Strait,6,30203,32,59686,7,2
+2026-11-18,chokepoint10,Oresund Strait,4,5808,36,69790,8,6
+2026-11-19,chokepoint10,Oresund Strait,7,27274,45,106326,9,5
+2026-11-20,chokepoint10,Oresund Strait,7,2360,38,72783,12,6
+2026-11-21,chokepoint10,Oresund Strait,5,9299,43,83509,12,3
+2026-11-22,chokepoint10,Oresund Strait,4,0,36,45495,10,2
+2026-11-23,chokepoint10,Oresund Strait,8,33137,36,79323,5,4
+2026-11-24,chokepoint10,Oresund Strait,6,0,35,50187,7,4
+2026-11-25,chokepoint10,Oresund Strait,3,0,38,63442,11,2
+2026-11-26,chokepoint10,Oresund Strait,8,28606,36,104374,6,6
+2026-11-27,chokepoint10,Oresund Strait,6,25611,35,72983,7,9
+2026-11-28,chokepoint10,Oresund Strait,13,0,47,60946,9,3
+2026-11-29,chokepoint10,Oresund Strait,9,37060,33,75075,7,2
 2019-01-01,chokepoint11,Taiwan Strait,59,1929838,252,5071527,72,90
 2019-01-02,chokepoint11,Taiwan Strait,68,2701141,265,5904166,68,98
 2019-01-03,chokepoint11,Taiwan Strait,60,2220854,246,4654043,53,92
@@ -8521,7 +8605,7 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-09-24,chokepoint11,Taiwan Strait,84,4436974,253,7424427,43,95
 2026-09-25,chokepoint11,Taiwan Strait,74,3432311,234,6705339,47,83
 2026-09-26,chokepoint11,Taiwan Strait,72,3450578,249,6499988,54,92
-2026-09-27,chokepoint11,Taiwan Strait,75,4343075,225,7129579,42,81
+2026-09-27,chokepoint11,Taiwan Strait,75,4343075,225,7129580,42,81
 2026-09-28,chokepoint11,Taiwan Strait,67,2688725,234,5680239,44,87
 2026-09-29,chokepoint11,Taiwan Strait,60,2827994,243,6763396,66,85
 2026-09-30,chokepoint11,Taiwan Strait,55,3291291,237,6327302,57,94
@@ -8534,7 +8618,7 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-07,chokepoint11,Taiwan Strait,53,2100490,222,5267400,55,89
 2026-10-08,chokepoint11,Taiwan Strait,60,2585975,231,5867284,52,85
 2026-10-09,chokepoint11,Taiwan Strait,71,3423293,242,6629583,46,94
-2026-10-10,chokepoint11,Taiwan Strait,67,3700153,224,6033448,49,85
+2026-10-10,chokepoint11,Taiwan Strait,67,3700153,224,6033449,49,85
 2026-10-11,chokepoint11,Taiwan Strait,70,2643450,246,4971248,58,81
 2026-10-12,chokepoint11,Taiwan Strait,76,3310616,261,6283450,56,95
 2026-10-13,chokepoint11,Taiwan Strait,63,3211828,222,5818209,41,81
@@ -8543,6 +8627,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint11,Taiwan Strait,57,2563508,218,5540910,41,87
 2026-10-17,chokepoint11,Taiwan Strait,42,1929123,204,4755090,41,83
 2026-10-18,chokepoint11,Taiwan Strait,56,1908207,230,4944077,47,95
+2026-10-19,chokepoint11,Taiwan Strait,68,3341676,234,6328181,50,88
+2026-10-20,chokepoint11,Taiwan Strait,73,4194050,264,7477846,59,100
+2026-10-21,chokepoint11,Taiwan Strait,64,3811453,164,5724727,37,50
+2026-10-22,chokepoint11,Taiwan Strait,39,1188643,80,2067005,24,12
+2026-10-23,chokepoint11,Taiwan Strait,11,373019,24,440603,6,3
+2026-10-24,chokepoint11,Taiwan Strait,82,4713491,324,8818828,61,141
+2026-10-25,chokepoint11,Taiwan Strait,51,2489668,240,4813814,70,82
+2026-10-26,chokepoint11,Taiwan Strait,56,1903525,259,7132085,40,133
+2026-10-27,chokepoint11,Taiwan Strait,79,2819696,292,6252829,52,122
+2026-10-28,chokepoint11,Taiwan Strait,83,3252165,274,6756155,65,87
+2026-10-29,chokepoint11,Taiwan Strait,60,2890269,232,6066077,46,83
+2026-10-30,chokepoint11,Taiwan Strait,56,2924351,210,5086570,47,68
+2026-10-31,chokepoint11,Taiwan Strait,71,2911152,217,5128718,46,73
+2026-11-01,chokepoint11,Taiwan Strait,58,2341490,245,4826267,57,85
+2026-11-02,chokepoint11,Taiwan Strait,65,2315185,243,5875929,43,101
+2026-11-03,chokepoint11,Taiwan Strait,57,2676161,226,4924404,50,90
+2026-11-04,chokepoint11,Taiwan Strait,77,3911870,254,6875330,49,89
+2026-11-05,chokepoint11,Taiwan Strait,72,3142551,237,5963746,41,90
+2026-11-06,chokepoint11,Taiwan Strait,54,2461928,223,5481581,55,90
+2026-11-07,chokepoint11,Taiwan Strait,51,1976359,189,4182875,35,76
+2026-11-08,chokepoint11,Taiwan Strait,79,3045144,237,5845124,48,84
+2026-11-09,chokepoint11,Taiwan Strait,54,2059462,203,4441742,47,76
+2026-11-10,chokepoint11,Taiwan Strait,54,2524563,181,4963124,30,76
+2026-11-11,chokepoint11,Taiwan Strait,51,1659202,226,4724963,51,91
+2026-11-12,chokepoint11,Taiwan Strait,57,2192768,214,4841724,40,85
+2026-11-13,chokepoint11,Taiwan Strait,62,2704247,246,6121321,58,94
+2026-11-14,chokepoint11,Taiwan Strait,78,3519129,253,7257654,59,96
+2026-11-15,chokepoint11,Taiwan Strait,60,2898525,223,5793128,44,80
+2026-11-16,chokepoint11,Taiwan Strait,61,2861947,234,5734341,46,91
+2026-11-17,chokepoint11,Taiwan Strait,64,3077069,222,5564883,49,74
+2026-11-18,chokepoint11,Taiwan Strait,65,2664133,233,5664762,46,93
+2026-11-19,chokepoint11,Taiwan Strait,60,1978493,206,4552008,44,74
+2026-11-20,chokepoint11,Taiwan Strait,61,2186065,234,5023127,43,102
+2026-11-21,chokepoint11,Taiwan Strait,51,2646061,195,5302949,36,82
+2026-11-22,chokepoint11,Taiwan Strait,66,2502580,240,5555691,48,94
+2026-11-23,chokepoint11,Taiwan Strait,66,2605569,222,5656406,46,79
+2026-11-24,chokepoint11,Taiwan Strait,47,2458472,200,5673079,39,83
+2026-11-25,chokepoint11,Taiwan Strait,60,2519276,258,6076701,62,93
+2026-11-26,chokepoint11,Taiwan Strait,57,2019210,206,4396620,44,77
+2026-11-27,chokepoint11,Taiwan Strait,59,2610330,229,5525203,44,87
+2026-11-28,chokepoint11,Taiwan Strait,76,3667793,248,6747607,52,95
+2026-11-29,chokepoint11,Taiwan Strait,58,2494662,198,4956539,47,71
 2019-01-01,chokepoint12,Korea Strait,33,851402,202,2408688,68,47
 2019-01-02,chokepoint12,Korea Strait,44,1000690,186,2800852,63,39
 2019-01-03,chokepoint12,Korea Strait,25,635623,208,2533816,69,42
@@ -11385,12 +11511,54 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-10,chokepoint12,Korea Strait,40,1442437,215,4006245,55,53
 2026-10-11,chokepoint12,Korea Strait,33,860864,192,3031102,61,55
 2026-10-12,chokepoint12,Korea Strait,19,572190,183,3362281,49,56
-2026-10-13,chokepoint12,Korea Strait,41,1153600,203,2534029,60,46
+2026-10-13,chokepoint12,Korea Strait,41,1153600,203,2535170,60,46
 2026-10-14,chokepoint12,Korea Strait,29,681486,185,2544908,44,49
 2026-10-15,chokepoint12,Korea Strait,34,1041520,209,2969408,50,54
 2026-10-16,chokepoint12,Korea Strait,41,1747904,224,4003210,57,51
 2026-10-17,chokepoint12,Korea Strait,40,692049,193,2781003,46,53
 2026-10-18,chokepoint12,Korea Strait,28,1162280,174,3344458,47,50
+2026-10-19,chokepoint12,Korea Strait,29,483734,199,2267088,59,43
+2026-10-20,chokepoint12,Korea Strait,28,564825,212,3127076,63,54
+2026-10-21,chokepoint12,Korea Strait,40,1327876,236,3837118,58,67
+2026-10-22,chokepoint12,Korea Strait,38,1476443,226,3672218,48,72
+2026-10-23,chokepoint12,Korea Strait,32,778073,203,2632053,49,58
+2026-10-24,chokepoint12,Korea Strait,29,816008,178,2500866,49,47
+2026-10-25,chokepoint12,Korea Strait,23,644812,135,2119335,43,41
+2026-10-26,chokepoint12,Korea Strait,41,1304932,215,3415431,50,57
+2026-10-27,chokepoint12,Korea Strait,44,1332334,227,4084262,56,52
+2026-10-28,chokepoint12,Korea Strait,50,1447930,237,3654928,64,52
+2026-10-29,chokepoint12,Korea Strait,36,696926,212,2290460,50,54
+2026-10-30,chokepoint12,Korea Strait,45,1130990,232,3075992,70,58
+2026-10-31,chokepoint12,Korea Strait,41,1179297,198,3254861,55,47
+2026-11-01,chokepoint12,Korea Strait,33,1412812,187,3133136,45,47
+2026-11-02,chokepoint12,Korea Strait,32,769592,202,2152012,61,47
+2026-11-03,chokepoint12,Korea Strait,29,556253,181,2074231,48,37
+2026-11-04,chokepoint12,Korea Strait,42,1015256,219,2900379,68,50
+2026-11-05,chokepoint12,Korea Strait,38,893760,213,2888103,53,67
+2026-11-06,chokepoint12,Korea Strait,29,858921,179,2674537,56,42
+2026-11-07,chokepoint12,Korea Strait,46,1301046,203,2970831,52,38
+2026-11-08,chokepoint12,Korea Strait,40,1041825,191,2541934,41,56
+2026-11-09,chokepoint12,Korea Strait,28,719397,183,2383765,50,48
+2026-11-10,chokepoint12,Korea Strait,28,791745,210,2813930,64,61
+2026-11-11,chokepoint12,Korea Strait,44,1205013,240,2856454,70,47
+2026-11-12,chokepoint12,Korea Strait,38,849129,201,2333207,56,47
+2026-11-13,chokepoint12,Korea Strait,38,1125421,206,2664255,45,50
+2026-11-14,chokepoint12,Korea Strait,36,1187862,191,3166349,43,51
+2026-11-15,chokepoint12,Korea Strait,35,1459729,184,3328336,55,49
+2026-11-16,chokepoint12,Korea Strait,34,1009588,192,2235466,51,46
+2026-11-17,chokepoint12,Korea Strait,41,825895,190,2671967,44,40
+2026-11-18,chokepoint12,Korea Strait,36,1163989,171,2580777,40,53
+2026-11-19,chokepoint12,Korea Strait,27,817037,165,2865993,52,45
+2026-11-20,chokepoint12,Korea Strait,34,1113525,171,2830942,48,49
+2026-11-21,chokepoint12,Korea Strait,42,1129280,223,2681784,54,54
+2026-11-22,chokepoint12,Korea Strait,35,921802,201,3746124,49,54
+2026-11-23,chokepoint12,Korea Strait,30,653123,163,1919156,42,49
+2026-11-24,chokepoint12,Korea Strait,24,277309,164,2745986,43,53
+2026-11-25,chokepoint12,Korea Strait,27,724450,195,2101527,58,50
+2026-11-26,chokepoint12,Korea Strait,43,1018109,226,3118516,63,56
+2026-11-27,chokepoint12,Korea Strait,29,628991,172,2254552,48,47
+2026-11-28,chokepoint12,Korea Strait,28,974541,174,2555855,48,55
+2026-11-29,chokepoint12,Korea Strait,26,847564,215,2271157,63,36
 2019-01-01,chokepoint13,Tsugaru Strait,6,126632,27,354698,9,5
 2019-01-02,chokepoint13,Tsugaru Strait,12,259429,33,518618,16,2
 2019-01-03,chokepoint13,Tsugaru Strait,15,409483,29,585990,11,3
@@ -14239,6 +14407,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint13,Tsugaru Strait,11,251992,52,985791,17,14
 2026-10-17,chokepoint13,Tsugaru Strait,12,400028,51,1217030,15,13
 2026-10-18,chokepoint13,Tsugaru Strait,14,458308,53,1289148,17,15
+2026-10-19,chokepoint13,Tsugaru Strait,11,474456,41,1224179,14,10
+2026-10-20,chokepoint13,Tsugaru Strait,20,718081,48,1032292,9,6
+2026-10-21,chokepoint13,Tsugaru Strait,7,289284,27,900565,11,7
+2026-10-22,chokepoint13,Tsugaru Strait,7,288563,38,597932,17,7
+2026-10-23,chokepoint13,Tsugaru Strait,13,610597,66,1745965,22,14
+2026-10-24,chokepoint13,Tsugaru Strait,16,537138,48,1106826,10,11
+2026-10-25,chokepoint13,Tsugaru Strait,11,570798,58,1551971,21,15
+2026-10-26,chokepoint13,Tsugaru Strait,12,506050,27,789143,5,6
+2026-10-27,chokepoint13,Tsugaru Strait,9,148738,26,540842,11,3
+2026-10-28,chokepoint13,Tsugaru Strait,4,267210,22,717621,9,5
+2026-10-29,chokepoint13,Tsugaru Strait,8,170157,37,797502,10,12
+2026-10-30,chokepoint13,Tsugaru Strait,16,388771,42,950627,13,3
+2026-10-31,chokepoint13,Tsugaru Strait,10,321418,19,502494,3,3
+2026-11-01,chokepoint13,Tsugaru Strait,2,123399,37,736608,16,9
+2026-11-02,chokepoint13,Tsugaru Strait,10,87143,56,701477,21,10
+2026-11-03,chokepoint13,Tsugaru Strait,11,499301,43,1010626,15,6
+2026-11-04,chokepoint13,Tsugaru Strait,22,899058,56,1232242,20,6
+2026-11-05,chokepoint13,Tsugaru Strait,17,746276,42,1126955,11,6
+2026-11-06,chokepoint13,Tsugaru Strait,9,243202,11,290725,1,1
+2026-11-07,chokepoint13,Tsugaru Strait,2,0,4,0,2,0
+2026-11-08,chokepoint13,Tsugaru Strait,14,390243,48,821178,22,7
+2026-11-09,chokepoint13,Tsugaru Strait,11,528082,45,1058995,18,7
+2026-11-10,chokepoint13,Tsugaru Strait,14,379516,47,902063,17,9
+2026-11-11,chokepoint13,Tsugaru Strait,14,387359,47,1130325,15,11
+2026-11-12,chokepoint13,Tsugaru Strait,6,329371,37,886429,17,6
+2026-11-13,chokepoint13,Tsugaru Strait,12,465790,41,987111,11,8
+2026-11-14,chokepoint13,Tsugaru Strait,16,647230,45,1067487,11,12
+2026-11-15,chokepoint13,Tsugaru Strait,9,243050,31,610264,14,4
+2026-11-16,chokepoint13,Tsugaru Strait,15,543676,33,1032967,7,8
+2026-11-17,chokepoint13,Tsugaru Strait,12,550537,39,744589,11,6
+2026-11-18,chokepoint13,Tsugaru Strait,5,146716,19,305545,6,2
+2026-11-19,chokepoint13,Tsugaru Strait,5,67110,13,394222,0,6
+2026-11-20,chokepoint13,Tsugaru Strait,9,273976,17,517142,2,6
+2026-11-21,chokepoint13,Tsugaru Strait,13,448799,40,956455,12,8
+2026-11-22,chokepoint13,Tsugaru Strait,9,204732,26,381770,10,3
+2026-11-23,chokepoint13,Tsugaru Strait,18,350051,32,825470,6,5
+2026-11-24,chokepoint13,Tsugaru Strait,10,386984,19,626138,3,4
+2026-11-25,chokepoint13,Tsugaru Strait,5,140210,15,413655,5,5
+2026-11-26,chokepoint13,Tsugaru Strait,8,243776,35,655833,17,6
+2026-11-27,chokepoint13,Tsugaru Strait,8,284782,45,710279,22,7
+2026-11-28,chokepoint13,Tsugaru Strait,8,193922,21,421091,7,4
+2026-11-29,chokepoint13,Tsugaru Strait,4,117373,13,520561,3,5
 2019-01-01,chokepoint14,Luzon Strait,35,2208930,79,3244531,21,11
 2019-01-02,chokepoint14,Luzon Strait,41,3245704,87,4566815,24,7
 2019-01-03,chokepoint14,Luzon Strait,46,3451057,96,5976839,25,9
@@ -17087,6 +17297,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint14,Luzon Strait,50,3831464,106,6537387,31,15
 2026-10-17,chokepoint14,Luzon Strait,47,4544983,108,6666284,32,11
 2026-10-18,chokepoint14,Luzon Strait,32,2055451,79,4078009,24,15
+2026-10-19,chokepoint14,Luzon Strait,46,4551906,88,6072828,22,11
+2026-10-20,chokepoint14,Luzon Strait,18,911349,51,1698648,28,2
+2026-10-21,chokepoint14,Luzon Strait,2,22267,7,30705,4,1
+2026-10-22,chokepoint14,Luzon Strait,1,0,6,272031,3,1
+2026-10-23,chokepoint14,Luzon Strait,8,1046943,28,2321090,10,4
+2026-10-24,chokepoint14,Luzon Strait,78,10168630,158,15258100,42,20
+2026-10-25,chokepoint14,Luzon Strait,44,6776262,98,9320537,30,16
+2026-10-26,chokepoint14,Luzon Strait,41,5285745,99,8648173,38,12
+2026-10-27,chokepoint14,Luzon Strait,46,4093366,114,6897970,41,14
+2026-10-28,chokepoint14,Luzon Strait,48,4218851,108,6613369,38,13
+2026-10-29,chokepoint14,Luzon Strait,51,7254756,132,10757832,52,11
+2026-10-30,chokepoint14,Luzon Strait,54,3874517,107,6534603,28,12
+2026-10-31,chokepoint14,Luzon Strait,46,3965331,102,6450010,29,13
+2026-11-01,chokepoint14,Luzon Strait,60,5284099,128,7592989,34,17
+2026-11-02,chokepoint14,Luzon Strait,49,3406037,99,5914362,43,3
+2026-11-03,chokepoint14,Luzon Strait,44,4402684,94,6595772,29,10
+2026-11-04,chokepoint14,Luzon Strait,44,4099293,107,6729203,35,16
+2026-11-05,chokepoint14,Luzon Strait,44,2724323,96,5102475,35,8
+2026-11-06,chokepoint14,Luzon Strait,43,4739753,100,6628876,38,11
+2026-11-07,chokepoint14,Luzon Strait,36,3413368,93,5602020,32,14
+2026-11-08,chokepoint14,Luzon Strait,41,3402125,88,5782458,26,9
+2026-11-09,chokepoint14,Luzon Strait,29,2754083,75,4651246,29,11
+2026-11-10,chokepoint14,Luzon Strait,48,4291087,96,6916226,24,13
+2026-11-11,chokepoint14,Luzon Strait,51,5126617,120,8654216,46,14
+2026-11-12,chokepoint14,Luzon Strait,41,3584769,108,5254035,38,14
+2026-11-13,chokepoint14,Luzon Strait,50,5887056,115,7791643,33,13
+2026-11-14,chokepoint14,Luzon Strait,49,3933921,121,6845053,40,11
+2026-11-15,chokepoint14,Luzon Strait,52,4614966,108,6901113,33,13
+2026-11-16,chokepoint14,Luzon Strait,51,4420852,97,5934347,29,8
+2026-11-17,chokepoint14,Luzon Strait,39,3503724,85,5864750,27,12
+2026-11-18,chokepoint14,Luzon Strait,44,3036260,102,6665549,40,3
+2026-11-19,chokepoint14,Luzon Strait,31,2142748,87,4408928,33,13
+2026-11-20,chokepoint14,Luzon Strait,45,4637203,101,6587003,27,16
+2026-11-21,chokepoint14,Luzon Strait,34,3301648,86,6115224,28,14
+2026-11-22,chokepoint14,Luzon Strait,36,2635339,93,4159044,28,19
+2026-11-23,chokepoint14,Luzon Strait,52,5954324,100,8610182,28,10
+2026-11-24,chokepoint14,Luzon Strait,47,4597913,101,5895386,30,11
+2026-11-25,chokepoint14,Luzon Strait,38,3868827,98,6609453,38,13
+2026-11-26,chokepoint14,Luzon Strait,48,5309448,91,6725766,24,11
+2026-11-27,chokepoint14,Luzon Strait,53,4626773,113,7941990,40,10
+2026-11-28,chokepoint14,Luzon Strait,39,3120451,79,5812267,27,7
+2026-11-29,chokepoint14,Luzon Strait,34,3223876,73,4518026,24,7
 2019-01-01,chokepoint15,Lombok Strait,17,1119023,24,1171971,5,1
 2019-01-02,chokepoint15,Lombok Strait,17,2059089,26,2208440,7,1
 2019-01-03,chokepoint15,Lombok Strait,23,1618838,36,1738104,10,0
@@ -19935,6 +20187,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint15,Lombok Strait,26,1909122,40,2007055,11,1
 2026-10-17,chokepoint15,Lombok Strait,32,4347319,40,4489487,8,0
 2026-10-18,chokepoint15,Lombok Strait,32,2781593,48,3008317,13,1
+2026-10-19,chokepoint15,Lombok Strait,29,2784695,38,3103382,8,0
+2026-10-20,chokepoint15,Lombok Strait,36,2968746,46,2985950,9,0
+2026-10-21,chokepoint15,Lombok Strait,31,3395539,39,3487786,5,1
+2026-10-22,chokepoint15,Lombok Strait,35,3842980,40,3882095,4,0
+2026-10-23,chokepoint15,Lombok Strait,29,2305128,40,2757733,9,0
+2026-10-24,chokepoint15,Lombok Strait,23,2155995,36,2486663,11,0
+2026-10-25,chokepoint15,Lombok Strait,32,3014540,41,3104676,5,0
+2026-10-26,chokepoint15,Lombok Strait,27,2953851,38,3011415,6,0
+2026-10-27,chokepoint15,Lombok Strait,21,2914270,28,3058900,6,0
+2026-10-28,chokepoint15,Lombok Strait,25,2097645,32,2200777,6,0
+2026-10-29,chokepoint15,Lombok Strait,33,2947860,43,3275797,9,0
+2026-10-30,chokepoint15,Lombok Strait,18,2021668,26,2329957,6,2
+2026-10-31,chokepoint15,Lombok Strait,18,2492676,27,2832092,8,0
+2026-11-01,chokepoint15,Lombok Strait,21,2613680,39,2947007,14,1
+2026-11-02,chokepoint15,Lombok Strait,33,6150827,50,6437427,11,1
+2026-11-03,chokepoint15,Lombok Strait,30,2896175,43,3046132,9,0
+2026-11-04,chokepoint15,Lombok Strait,31,3582058,42,3603861,8,1
+2026-11-05,chokepoint15,Lombok Strait,26,2116450,34,2279849,6,0
+2026-11-06,chokepoint15,Lombok Strait,29,2632663,39,2749106,7,0
+2026-11-07,chokepoint15,Lombok Strait,34,2747798,45,2957184,7,2
+2026-11-08,chokepoint15,Lombok Strait,23,3528406,33,3712163,8,0
+2026-11-09,chokepoint15,Lombok Strait,24,2678007,31,2794933,6,0
+2026-11-10,chokepoint15,Lombok Strait,28,3776150,40,4006681,8,0
+2026-11-11,chokepoint15,Lombok Strait,28,2874851,37,2972669,4,0
+2026-11-12,chokepoint15,Lombok Strait,20,1759059,30,1778559,8,0
+2026-11-13,chokepoint15,Lombok Strait,37,3442978,47,3507195,6,0
+2026-11-14,chokepoint15,Lombok Strait,25,2108092,35,2191580,6,1
+2026-11-15,chokepoint15,Lombok Strait,26,2660718,39,2691687,8,1
+2026-11-16,chokepoint15,Lombok Strait,34,4247228,45,4574584,11,0
+2026-11-17,chokepoint15,Lombok Strait,27,3185182,43,3369434,13,1
+2026-11-18,chokepoint15,Lombok Strait,23,2347918,34,2477098,8,0
+2026-11-19,chokepoint15,Lombok Strait,20,2365687,24,2382116,3,0
+2026-11-20,chokepoint15,Lombok Strait,31,2200738,44,2593480,12,1
+2026-11-21,chokepoint15,Lombok Strait,33,2662823,47,2875105,11,0
+2026-11-22,chokepoint15,Lombok Strait,33,2811712,41,2861214,6,0
+2026-11-23,chokepoint15,Lombok Strait,31,3332010,42,3488777,6,1
+2026-11-24,chokepoint15,Lombok Strait,37,2821107,48,2953775,10,0
+2026-11-25,chokepoint15,Lombok Strait,22,2167759,28,2250758,5,0
+2026-11-26,chokepoint15,Lombok Strait,29,2567580,35,2657816,4,0
+2026-11-27,chokepoint15,Lombok Strait,27,2069019,37,2185395,6,1
+2026-11-28,chokepoint15,Lombok Strait,30,2743917,47,3012678,10,0
+2026-11-29,chokepoint15,Lombok Strait,22,2141510,31,2172651,6,1
 2019-01-01,chokepoint16,Ombai Strait,10,1326665,18,1396660,5,2
 2019-01-02,chokepoint16,Ombai Strait,7,548503,10,696149,2,1
 2019-01-03,chokepoint16,Ombai Strait,9,1139559,18,1336483,3,1
@@ -22783,6 +23077,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint16,Ombai Strait,3,392296,9,426570,3,1
 2026-10-17,chokepoint16,Ombai Strait,10,782444,12,782444,2,0
 2026-10-18,chokepoint16,Ombai Strait,5,403505,10,437407,3,1
+2026-10-19,chokepoint16,Ombai Strait,2,242528,6,268096,2,1
+2026-10-20,chokepoint16,Ombai Strait,4,272183,7,366644,2,0
+2026-10-21,chokepoint16,Ombai Strait,2,0,5,42028,2,0
+2026-10-22,chokepoint16,Ombai Strait,4,1514784,6,1514784,2,0
+2026-10-23,chokepoint16,Ombai Strait,3,1462637,9,1651070,4,2
+2026-10-24,chokepoint16,Ombai Strait,5,445537,10,528603,1,2
+2026-10-25,chokepoint16,Ombai Strait,3,353803,8,429231,3,1
+2026-10-26,chokepoint16,Ombai Strait,0,0,2,945,0,0
+2026-10-27,chokepoint16,Ombai Strait,2,224714,3,225651,0,0
+2026-10-28,chokepoint16,Ombai Strait,3,495599,9,607463,2,2
+2026-10-29,chokepoint16,Ombai Strait,5,1762630,7,1849014,1,1
+2026-10-30,chokepoint16,Ombai Strait,6,1112614,9,1188075,2,1
+2026-10-31,chokepoint16,Ombai Strait,6,37582,10,67965,3,1
+2026-11-01,chokepoint16,Ombai Strait,6,495795,8,500042,1,0
+2026-11-02,chokepoint16,Ombai Strait,4,1319610,9,1393923,1,3
+2026-11-03,chokepoint16,Ombai Strait,2,220221,7,245401,2,1
+2026-11-04,chokepoint16,Ombai Strait,3,156374,10,238757,4,1
+2026-11-05,chokepoint16,Ombai Strait,4,397544,12,557130,6,1
+2026-11-06,chokepoint16,Ombai Strait,2,260343,10,485360,4,1
+2026-11-07,chokepoint16,Ombai Strait,3,119964,5,201957,2,0
+2026-11-08,chokepoint16,Ombai Strait,1,168470,1,168470,0,0
+2026-11-09,chokepoint16,Ombai Strait,7,271101,12,281150,2,0
+2026-11-10,chokepoint16,Ombai Strait,5,403350,12,527226,6,1
+2026-11-11,chokepoint16,Ombai Strait,6,635701,12,672416,2,2
+2026-11-12,chokepoint16,Ombai Strait,8,546490,13,705260,2,3
+2026-11-13,chokepoint16,Ombai Strait,3,1476623,9,1509427,4,1
+2026-11-14,chokepoint16,Ombai Strait,3,86981,7,101994,2,0
+2026-11-15,chokepoint16,Ombai Strait,6,1384813,13,1615559,4,2
+2026-11-16,chokepoint16,Ombai Strait,7,1777343,9,1799524,0,2
+2026-11-17,chokepoint16,Ombai Strait,0,0,4,150303,4,0
+2026-11-18,chokepoint16,Ombai Strait,2,54610,5,79623,1,2
+2026-11-19,chokepoint16,Ombai Strait,5,659788,10,736811,3,1
+2026-11-20,chokepoint16,Ombai Strait,6,687908,7,695163,0,1
+2026-11-21,chokepoint16,Ombai Strait,3,29393,8,33460,3,1
+2026-11-22,chokepoint16,Ombai Strait,5,232724,10,306304,2,1
+2026-11-23,chokepoint16,Ombai Strait,2,45770,3,45770,1,0
+2026-11-24,chokepoint16,Ombai Strait,3,1523019,7,1594027,3,0
+2026-11-25,chokepoint16,Ombai Strait,6,394378,11,477124,4,0
+2026-11-26,chokepoint16,Ombai Strait,4,552412,8,630204,1,1
+2026-11-27,chokepoint16,Ombai Strait,2,37233,8,273815,4,1
+2026-11-28,chokepoint16,Ombai Strait,3,469774,9,566339,5,1
+2026-11-29,chokepoint16,Ombai Strait,2,230528,10,281885,4,3
 2019-01-01,chokepoint17,Bohai Strait,53,1039399,97,1881357,17,17
 2019-01-02,chokepoint17,Bohai Strait,58,2097912,105,2538043,20,13
 2019-01-03,chokepoint17,Bohai Strait,56,2348695,105,3004825,13,22
@@ -25609,7 +25945,7 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-09-24,chokepoint17,Bohai Strait,78,4670091,161,5781449,45,21
 2026-09-25,chokepoint17,Bohai Strait,88,4533053,151,5567440,27,14
 2026-09-26,chokepoint17,Bohai Strait,89,4086213,149,4680818,31,16
-2026-09-27,chokepoint17,Bohai Strait,70,3943026,144,4998341,39,17
+2026-09-27,chokepoint17,Bohai Strait,70,3941875,144,4997190,39,17
 2026-09-28,chokepoint17,Bohai Strait,88,4269550,150,5225107,36,12
 2026-09-29,chokepoint17,Bohai Strait,88,4464107,160,6019965,38,21
 2026-09-30,chokepoint17,Bohai Strait,71,3748343,132,4772473,29,20
@@ -25628,9 +25964,51 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-13,chokepoint17,Bohai Strait,75,5299412,134,6117736,25,20
 2026-10-14,chokepoint17,Bohai Strait,83,5154577,158,6421319,40,20
 2026-10-15,chokepoint17,Bohai Strait,85,4688800,160,5824863,42,21
-2026-10-16,chokepoint17,Bohai Strait,88,5824005,174,6799241,39,23
+2026-10-16,chokepoint17,Bohai Strait,88,5824006,174,6799242,39,23
 2026-10-17,chokepoint17,Bohai Strait,66,6594803,115,7307969,24,12
 2026-10-18,chokepoint17,Bohai Strait,70,2852190,135,4026260,28,21
+2026-10-19,chokepoint17,Bohai Strait,88,4930725,156,5672853,34,15
+2026-10-20,chokepoint17,Bohai Strait,71,5112370,145,6365811,37,28
+2026-10-21,chokepoint17,Bohai Strait,97,6164660,178,7655240,37,20
+2026-10-22,chokepoint17,Bohai Strait,81,4508757,162,5732434,40,22
+2026-10-23,chokepoint17,Bohai Strait,113,6661831,188,7683704,33,24
+2026-10-24,chokepoint17,Bohai Strait,96,6849204,163,7726833,25,16
+2026-10-25,chokepoint17,Bohai Strait,81,3809534,156,4812538,39,16
+2026-10-26,chokepoint17,Bohai Strait,80,3485858,132,4724172,25,15
+2026-10-27,chokepoint17,Bohai Strait,58,2377844,101,3069725,15,15
+2026-10-28,chokepoint17,Bohai Strait,83,5413904,170,7003500,43,23
+2026-10-29,chokepoint17,Bohai Strait,96,7493401,165,8774557,37,17
+2026-10-30,chokepoint17,Bohai Strait,75,5551597,144,7242961,35,15
+2026-10-31,chokepoint17,Bohai Strait,88,6933174,155,7655121,26,25
+2026-11-01,chokepoint17,Bohai Strait,106,4019305,194,5064445,37,27
+2026-11-02,chokepoint17,Bohai Strait,96,4172145,164,5082444,27,21
+2026-11-03,chokepoint17,Bohai Strait,100,6320377,176,7629031,37,18
+2026-11-04,chokepoint17,Bohai Strait,91,3899085,180,5038679,44,21
+2026-11-05,chokepoint17,Bohai Strait,73,3849274,146,4887280,38,19
+2026-11-06,chokepoint17,Bohai Strait,112,6605019,184,7401719,30,17
+2026-11-07,chokepoint17,Bohai Strait,78,4195394,140,4914622,24,18
+2026-11-08,chokepoint17,Bohai Strait,59,4567316,106,5498007,12,16
+2026-11-09,chokepoint17,Bohai Strait,63,3315650,132,4151726,35,14
+2026-11-10,chokepoint17,Bohai Strait,67,3497860,144,4510005,31,22
+2026-11-11,chokepoint17,Bohai Strait,90,4465890,173,5985775,37,26
+2026-11-12,chokepoint17,Bohai Strait,75,3190435,155,4347127,35,15
+2026-11-13,chokepoint17,Bohai Strait,100,4770497,178,5630389,36,21
+2026-11-14,chokepoint17,Bohai Strait,80,4356719,123,4944360,18,12
+2026-11-15,chokepoint17,Bohai Strait,76,5025830,148,6392919,36,21
+2026-11-16,chokepoint17,Bohai Strait,85,5065174,165,6034683,36,30
+2026-11-17,chokepoint17,Bohai Strait,124,7652997,185,8716071,31,14
+2026-11-18,chokepoint17,Bohai Strait,50,4454674,83,5288920,11,14
+2026-11-19,chokepoint17,Bohai Strait,76,3767769,132,4959537,20,22
+2026-11-20,chokepoint17,Bohai Strait,88,4717175,154,5829704,32,24
+2026-11-21,chokepoint17,Bohai Strait,95,5714524,187,7340881,45,20
+2026-11-22,chokepoint17,Bohai Strait,109,5478520,194,6800031,47,16
+2026-11-23,chokepoint17,Bohai Strait,72,3423324,140,4689602,34,20
+2026-11-24,chokepoint17,Bohai Strait,76,5303778,137,6583714,31,17
+2026-11-25,chokepoint17,Bohai Strait,89,5143201,163,5900596,40,21
+2026-11-26,chokepoint17,Bohai Strait,96,5650838,193,7216840,44,30
+2026-11-27,chokepoint17,Bohai Strait,81,5028111,139,5889626,30,14
+2026-11-28,chokepoint17,Bohai Strait,88,4176678,142,5044633,29,16
+2026-11-29,chokepoint17,Bohai Strait,96,7032820,158,8069281,31,17
 2019-01-01,chokepoint18,Torres Strait,1,0,4,89911,2,1
 2019-01-02,chokepoint18,Torres Strait,4,0,12,192451,3,3
 2019-01-03,chokepoint18,Torres Strait,7,247447,12,295616,2,2
@@ -28479,6 +28857,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint18,Torres Strait,2,115375,4,173614,1,1
 2026-10-17,chokepoint18,Torres Strait,8,238112,15,318373,2,3
 2026-10-18,chokepoint18,Torres Strait,1,54477,2,54477,1,0
+2026-10-19,chokepoint18,Torres Strait,4,110204,6,117247,0,0
+2026-10-20,chokepoint18,Torres Strait,6,221326,8,258200,0,1
+2026-10-21,chokepoint18,Torres Strait,1,0,9,94162,4,3
+2026-10-22,chokepoint18,Torres Strait,6,51449,13,158131,2,3
+2026-10-23,chokepoint18,Torres Strait,4,40863,7,85991,1,0
+2026-10-24,chokepoint18,Torres Strait,1,0,4,56775,1,1
+2026-10-25,chokepoint18,Torres Strait,6,0,9,56536,1,1
+2026-10-26,chokepoint18,Torres Strait,5,107729,7,107729,2,0
+2026-10-27,chokepoint18,Torres Strait,5,83966,9,195708,1,2
+2026-10-28,chokepoint18,Torres Strait,7,186111,13,196151,3,0
+2026-10-29,chokepoint18,Torres Strait,3,35794,7,186353,2,0
+2026-10-30,chokepoint18,Torres Strait,5,34663,6,63679,0,1
+2026-10-31,chokepoint18,Torres Strait,8,156893,14,260977,3,1
+2026-11-01,chokepoint18,Torres Strait,6,129745,8,135359,0,0
+2026-11-02,chokepoint18,Torres Strait,5,168422,9,245752,2,1
+2026-11-03,chokepoint18,Torres Strait,5,93891,8,124274,2,1
+2026-11-04,chokepoint18,Torres Strait,3,105134,6,112839,1,1
+2026-11-05,chokepoint18,Torres Strait,1,0,4,68077,0,2
+2026-11-06,chokepoint18,Torres Strait,8,158473,11,195995,0,2
+2026-11-07,chokepoint18,Torres Strait,4,103480,9,241221,3,0
+2026-11-08,chokepoint18,Torres Strait,5,73740,9,249195,2,2
+2026-11-09,chokepoint18,Torres Strait,4,119062,9,228962,2,1
+2026-11-10,chokepoint18,Torres Strait,7,444147,12,583311,1,4
+2026-11-11,chokepoint18,Torres Strait,9,110755,14,146142,0,1
+2026-11-12,chokepoint18,Torres Strait,6,179303,6,179303,0,0
+2026-11-13,chokepoint18,Torres Strait,6,70743,8,100752,2,0
+2026-11-14,chokepoint18,Torres Strait,9,196975,13,267402,1,2
+2026-11-15,chokepoint18,Torres Strait,11,399748,15,479275,3,1
+2026-11-16,chokepoint18,Torres Strait,3,128948,7,169226,0,2
+2026-11-17,chokepoint18,Torres Strait,4,272434,9,412352,3,1
+2026-11-18,chokepoint18,Torres Strait,3,66483,7,90036,0,1
+2026-11-19,chokepoint18,Torres Strait,9,477053,13,564086,2,1
+2026-11-20,chokepoint18,Torres Strait,9,117728,10,117728,1,0
+2026-11-21,chokepoint18,Torres Strait,3,69335,6,102877,1,1
+2026-11-22,chokepoint18,Torres Strait,6,83970,9,191768,2,1
+2026-11-23,chokepoint18,Torres Strait,5,116960,9,252185,4,0
+2026-11-24,chokepoint18,Torres Strait,8,250120,11,263810,0,1
+2026-11-25,chokepoint18,Torres Strait,3,294201,6,379604,1,1
+2026-11-26,chokepoint18,Torres Strait,5,108022,10,227343,1,3
+2026-11-27,chokepoint18,Torres Strait,4,112501,5,115032,1,0
+2026-11-28,chokepoint18,Torres Strait,4,126169,6,132166,1,0
+2026-11-29,chokepoint18,Torres Strait,3,63072,4,75639,0,0
 2019-01-01,chokepoint19,Sunda Strait,11,1164944,23,1313318,9,3
 2019-01-02,chokepoint19,Sunda Strait,9,450168,25,952788,7,5
 2019-01-03,chokepoint19,Sunda Strait,5,419341,24,862728,14,2
@@ -31327,6 +31747,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint19,Sunda Strait,12,752260,34,1268867,12,5
 2026-10-17,chokepoint19,Sunda Strait,10,735139,29,1186458,12,3
 2026-10-18,chokepoint19,Sunda Strait,14,548918,32,785278,14,2
+2026-10-19,chokepoint19,Sunda Strait,14,504292,34,1209644,11,4
+2026-10-20,chokepoint19,Sunda Strait,8,704449,27,913525,11,2
+2026-10-21,chokepoint19,Sunda Strait,10,535864,27,897826,13,0
+2026-10-22,chokepoint19,Sunda Strait,16,946292,33,1407255,9,5
+2026-10-23,chokepoint19,Sunda Strait,14,1114344,35,1925632,9,8
+2026-10-24,chokepoint19,Sunda Strait,10,563434,30,1176518,12,4
+2026-10-25,chokepoint19,Sunda Strait,14,1061034,30,1176799,9,3
+2026-10-26,chokepoint19,Sunda Strait,7,573697,24,1001273,15,2
+2026-10-27,chokepoint19,Sunda Strait,13,793011,37,1241188,16,4
+2026-10-28,chokepoint19,Sunda Strait,5,253998,22,543310,4,7
+2026-10-29,chokepoint19,Sunda Strait,12,452538,32,898222,9,2
+2026-10-30,chokepoint19,Sunda Strait,13,660054,31,1126975,11,4
+2026-10-31,chokepoint19,Sunda Strait,13,452452,41,712915,17,5
+2026-11-01,chokepoint19,Sunda Strait,9,345988,21,522026,8,1
+2026-11-02,chokepoint19,Sunda Strait,10,671739,36,1730770,17,5
+2026-11-03,chokepoint19,Sunda Strait,10,590115,30,948921,14,1
+2026-11-04,chokepoint19,Sunda Strait,7,608051,31,1318778,15,3
+2026-11-05,chokepoint19,Sunda Strait,8,410582,29,729968,11,4
+2026-11-06,chokepoint19,Sunda Strait,10,890560,35,1565087,16,3
+2026-11-07,chokepoint19,Sunda Strait,13,1244150,35,2150371,12,5
+2026-11-08,chokepoint19,Sunda Strait,14,515619,41,964211,16,6
+2026-11-09,chokepoint19,Sunda Strait,6,468452,35,1465500,19,5
+2026-11-10,chokepoint19,Sunda Strait,11,629123,27,864281,8,2
+2026-11-11,chokepoint19,Sunda Strait,12,761594,31,1449161,11,2
+2026-11-12,chokepoint19,Sunda Strait,12,726675,32,1524665,13,1
+2026-11-13,chokepoint19,Sunda Strait,11,302307,27,518945,10,3
+2026-11-14,chokepoint19,Sunda Strait,7,61890,29,544562,15,3
+2026-11-15,chokepoint19,Sunda Strait,10,838862,27,1287929,11,1
+2026-11-16,chokepoint19,Sunda Strait,17,1633710,43,2467196,19,3
+2026-11-17,chokepoint19,Sunda Strait,13,1024599,31,1240250,9,5
+2026-11-18,chokepoint19,Sunda Strait,16,1120779,35,1294143,14,2
+2026-11-19,chokepoint19,Sunda Strait,9,615811,26,971191,9,3
+2026-11-20,chokepoint19,Sunda Strait,22,2039165,43,2789951,12,4
+2026-11-21,chokepoint19,Sunda Strait,11,1540799,32,2003147,11,4
+2026-11-22,chokepoint19,Sunda Strait,11,501674,26,970528,7,4
+2026-11-23,chokepoint19,Sunda Strait,17,856489,27,927149,6,0
+2026-11-24,chokepoint19,Sunda Strait,13,1082409,32,1365656,8,6
+2026-11-25,chokepoint19,Sunda Strait,11,607814,38,914500,12,6
+2026-11-26,chokepoint19,Sunda Strait,9,695589,19,816718,6,3
+2026-11-27,chokepoint19,Sunda Strait,11,1183559,35,1610519,16,5
+2026-11-28,chokepoint19,Sunda Strait,14,1119825,27,1207183,8,2
+2026-11-29,chokepoint19,Sunda Strait,12,1638249,27,1791049,9,3
 2019-01-01,chokepoint2,Panama Canal,10,495367,35,880491,17,6
 2019-01-02,chokepoint2,Panama Canal,6,234174,29,746739,9,8
 2019-01-03,chokepoint2,Panama Canal,7,385910,35,977516,12,8
@@ -34175,6 +34637,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint2,Panama Canal,2,107578,30,877188,20,4
 2026-10-17,chokepoint2,Panama Canal,4,194726,30,848388,15,6
 2026-10-18,chokepoint2,Panama Canal,5,150506,29,887764,13,9
+2026-10-19,chokepoint2,Panama Canal,4,189911,28,856823,11,9
+2026-10-20,chokepoint2,Panama Canal,2,90695,29,950376,9,10
+2026-10-21,chokepoint2,Panama Canal,2,79982,27,632744,14,6
+2026-10-22,chokepoint2,Panama Canal,3,122847,28,685170,12,9
+2026-10-23,chokepoint2,Panama Canal,5,425013,28,1049172,10,8
+2026-10-24,chokepoint2,Panama Canal,2,75803,33,778129,19,8
+2026-10-25,chokepoint2,Panama Canal,2,89917,28,876390,11,9
+2026-10-26,chokepoint2,Panama Canal,3,146844,28,864131,13,9
+2026-10-27,chokepoint2,Panama Canal,1,0,27,565844,14,6
+2026-10-28,chokepoint2,Panama Canal,10,446217,32,1047665,11,9
+2026-10-29,chokepoint2,Panama Canal,0,0,23,597689,12,7
+2026-10-30,chokepoint2,Panama Canal,7,295104,27,828649,11,6
+2026-10-31,chokepoint2,Panama Canal,3,138301,27,795290,9,11
+2026-11-01,chokepoint2,Panama Canal,3,135591,27,726456,9,9
+2026-11-02,chokepoint2,Panama Canal,3,131082,30,928462,16,5
+2026-11-03,chokepoint2,Panama Canal,2,96144,24,865782,10,10
+2026-11-04,chokepoint2,Panama Canal,1,31687,32,700861,16,7
+2026-11-05,chokepoint2,Panama Canal,3,118078,27,842003,11,9
+2026-11-06,chokepoint2,Panama Canal,7,387791,25,873832,8,7
+2026-11-07,chokepoint2,Panama Canal,4,139237,31,861817,13,11
+2026-11-08,chokepoint2,Panama Canal,2,85816,22,682991,11,8
+2026-11-09,chokepoint2,Panama Canal,3,113536,25,692885,10,9
+2026-11-10,chokepoint2,Panama Canal,5,207130,28,817244,10,9
+2026-11-11,chokepoint2,Panama Canal,4,116032,27,747697,13,7
+2026-11-12,chokepoint2,Panama Canal,2,88099,26,570794,13,7
+2026-11-13,chokepoint2,Panama Canal,4,167480,32,841802,18,7
+2026-11-14,chokepoint2,Panama Canal,6,214566,29,773416,13,8
+2026-11-15,chokepoint2,Panama Canal,0,0,30,825491,16,9
+2026-11-16,chokepoint2,Panama Canal,4,146056,30,936665,14,9
+2026-11-17,chokepoint2,Panama Canal,2,104673,27,507861,11,7
+2026-11-18,chokepoint2,Panama Canal,4,216771,25,664663,12,6
+2026-11-19,chokepoint2,Panama Canal,3,132733,26,834860,10,9
+2026-11-20,chokepoint2,Panama Canal,4,145236,30,1018038,16,6
+2026-11-21,chokepoint2,Panama Canal,4,219582,31,803856,14,11
+2026-11-22,chokepoint2,Panama Canal,5,199959,25,716023,12,5
+2026-11-23,chokepoint2,Panama Canal,3,71267,23,511126,9,7
+2026-11-24,chokepoint2,Panama Canal,2,32310,23,501548,9,7
+2026-11-25,chokepoint2,Panama Canal,5,192351,30,852143,13,7
+2026-11-26,chokepoint2,Panama Canal,6,165409,27,738358,9,8
+2026-11-27,chokepoint2,Panama Canal,3,138837,28,765960,13,9
+2026-11-28,chokepoint2,Panama Canal,6,246810,30,1024856,12,9
+2026-11-29,chokepoint2,Panama Canal,1,56065,28,744363,14,8
 2019-01-01,chokepoint20,Makassar Strait,39,2389505,47,2500296,6,2
 2019-01-02,chokepoint20,Makassar Strait,44,2256516,52,2377521,3,2
 2019-01-03,chokepoint20,Makassar Strait,36,2044256,46,2090253,6,3
@@ -37019,10 +37523,52 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-12,chokepoint20,Makassar Strait,46,3491303,60,3644475,6,5
 2026-10-13,chokepoint20,Makassar Strait,31,2067989,43,2197527,7,3
 2026-10-14,chokepoint20,Makassar Strait,43,3643346,58,3740516,10,2
-2026-10-15,chokepoint20,Makassar Strait,52,3137167,62,3240858,3,2
+2026-10-15,chokepoint20,Makassar Strait,52,3137168,62,3240859,3,2
 2026-10-16,chokepoint20,Makassar Strait,35,2295565,49,2357989,7,1
 2026-10-17,chokepoint20,Makassar Strait,41,2473429,52,2516843,2,5
 2026-10-18,chokepoint20,Makassar Strait,49,2346233,66,2397724,9,2
+2026-10-19,chokepoint20,Makassar Strait,43,4596626,55,4640389,7,3
+2026-10-20,chokepoint20,Makassar Strait,56,4623745,68,4721892,5,6
+2026-10-21,chokepoint20,Makassar Strait,51,3568176,64,3703732,9,2
+2026-10-22,chokepoint20,Makassar Strait,40,3030935,49,3118202,6,1
+2026-10-23,chokepoint20,Makassar Strait,48,2757500,56,2832787,6,1
+2026-10-24,chokepoint20,Makassar Strait,55,5245460,70,5305743,9,2
+2026-10-25,chokepoint20,Makassar Strait,33,2548317,48,2830824,7,3
+2026-10-26,chokepoint20,Makassar Strait,38,3205071,46,3281976,4,1
+2026-10-27,chokepoint20,Makassar Strait,37,2808264,49,2962501,5,5
+2026-10-28,chokepoint20,Makassar Strait,27,2294522,34,2412316,4,1
+2026-10-29,chokepoint20,Makassar Strait,27,2766983,35,2793583,5,1
+2026-10-30,chokepoint20,Makassar Strait,26,2433337,34,2494373,5,1
+2026-10-31,chokepoint20,Makassar Strait,38,3630308,49,3676291,5,1
+2026-11-01,chokepoint20,Makassar Strait,49,2779355,60,2874283,6,4
+2026-11-02,chokepoint20,Makassar Strait,40,3716110,52,4049323,6,3
+2026-11-03,chokepoint20,Makassar Strait,43,3412983,64,3714994,11,5
+2026-11-04,chokepoint20,Makassar Strait,35,2641754,46,2720027,6,2
+2026-11-05,chokepoint20,Makassar Strait,50,3548740,61,3668219,4,3
+2026-11-06,chokepoint20,Makassar Strait,53,3359683,63,3496373,7,0
+2026-11-07,chokepoint20,Makassar Strait,37,2926971,48,2972078,7,1
+2026-11-08,chokepoint20,Makassar Strait,41,2679157,54,2803426,6,2
+2026-11-09,chokepoint20,Makassar Strait,35,2481967,42,2520212,3,2
+2026-11-10,chokepoint20,Makassar Strait,47,2387275,59,2556454,6,3
+2026-11-11,chokepoint20,Makassar Strait,46,4669879,54,4806162,3,2
+2026-11-12,chokepoint20,Makassar Strait,32,2017296,40,2080573,4,2
+2026-11-13,chokepoint20,Makassar Strait,30,1591435,40,1611014,4,1
+2026-11-14,chokepoint20,Makassar Strait,28,1711272,43,1843763,8,3
+2026-11-15,chokepoint20,Makassar Strait,42,3161200,57,3227085,8,3
+2026-11-16,chokepoint20,Makassar Strait,40,3482626,55,3548550,7,5
+2026-11-17,chokepoint20,Makassar Strait,41,3699079,53,3781441,5,4
+2026-11-18,chokepoint20,Makassar Strait,47,4578471,61,4720905,6,3
+2026-11-19,chokepoint20,Makassar Strait,57,3886935,70,4028158,9,1
+2026-11-20,chokepoint20,Makassar Strait,51,3576793,63,3604362,6,0
+2026-11-21,chokepoint20,Makassar Strait,38,2358469,47,2446803,5,3
+2026-11-22,chokepoint20,Makassar Strait,47,3468620,60,3930416,5,5
+2026-11-23,chokepoint20,Makassar Strait,30,1645716,42,1754946,4,1
+2026-11-24,chokepoint20,Makassar Strait,51,3078992,72,3255691,13,5
+2026-11-25,chokepoint20,Makassar Strait,40,3975120,47,4018415,3,1
+2026-11-26,chokepoint20,Makassar Strait,30,2201471,40,2276920,4,3
+2026-11-27,chokepoint20,Makassar Strait,44,3020760,57,3089621,7,1
+2026-11-28,chokepoint20,Makassar Strait,40,3185890,54,3449769,12,0
+2026-11-29,chokepoint20,Makassar Strait,42,2645414,52,2755566,6,2
 2019-01-01,chokepoint21,Magellan Strait,1,28666,2,36875,0,0
 2019-01-02,chokepoint21,Magellan Strait,0,0,1,22741,0,1
 2019-01-03,chokepoint21,Magellan Strait,7,233438,8,238415,0,0
@@ -39871,6 +40417,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint21,Magellan Strait,4,172487,5,267009,1,0
 2026-10-17,chokepoint21,Magellan Strait,3,152581,4,152581,0,0
 2026-10-18,chokepoint21,Magellan Strait,5,166023,6,179043,0,1
+2026-10-19,chokepoint21,Magellan Strait,2,36959,5,55150,3,0
+2026-10-20,chokepoint21,Magellan Strait,1,0,4,57416,2,1
+2026-10-21,chokepoint21,Magellan Strait,2,174691,2,174691,0,0
+2026-10-22,chokepoint21,Magellan Strait,3,115668,4,135325,1,0
+2026-10-23,chokepoint21,Magellan Strait,2,99344,3,117933,0,1
+2026-10-24,chokepoint21,Magellan Strait,7,185824,7,185824,0,0
+2026-10-25,chokepoint21,Magellan Strait,2,92041,5,234846,2,0
+2026-10-26,chokepoint21,Magellan Strait,0,0,2,34946,1,1
+2026-10-27,chokepoint21,Magellan Strait,4,182117,7,294941,2,1
+2026-10-28,chokepoint21,Magellan Strait,2,168977,5,337177,3,0
+2026-10-29,chokepoint21,Magellan Strait,1,60306,4,216948,2,1
+2026-10-30,chokepoint21,Magellan Strait,3,112177,4,112177,1,0
+2026-10-31,chokepoint21,Magellan Strait,2,45138,3,48372,0,0
+2026-11-01,chokepoint21,Magellan Strait,3,127994,3,127994,0,0
+2026-11-02,chokepoint21,Magellan Strait,1,44716,2,44716,1,0
+2026-11-03,chokepoint21,Magellan Strait,3,130309,6,275438,1,1
+2026-11-04,chokepoint21,Magellan Strait,2,69606,3,88895,0,0
+2026-11-05,chokepoint21,Magellan Strait,2,39513,4,58232,2,0
+2026-11-06,chokepoint21,Magellan Strait,3,110677,7,140549,2,2
+2026-11-07,chokepoint21,Magellan Strait,1,26542,2,26542,1,0
+2026-11-08,chokepoint21,Magellan Strait,0,0,1,12721,0,0
+2026-11-09,chokepoint21,Magellan Strait,1,37264,3,75361,1,0
+2026-11-10,chokepoint21,Magellan Strait,6,282146,9,445810,1,1
+2026-11-11,chokepoint21,Magellan Strait,3,69499,5,351942,2,0
+2026-11-12,chokepoint21,Magellan Strait,2,27168,6,116698,2,1
+2026-11-13,chokepoint21,Magellan Strait,3,225904,5,320216,2,0
+2026-11-14,chokepoint21,Magellan Strait,2,88626,6,133530,3,0
+2026-11-15,chokepoint21,Magellan Strait,3,210286,5,327007,1,0
+2026-11-16,chokepoint21,Magellan Strait,1,0,3,159401,1,1
+2026-11-17,chokepoint21,Magellan Strait,3,97924,10,304488,4,0
+2026-11-18,chokepoint21,Magellan Strait,2,74015,4,80787,0,1
+2026-11-19,chokepoint21,Magellan Strait,1,28739,5,243972,3,1
+2026-11-20,chokepoint21,Magellan Strait,4,106324,7,142510,2,1
+2026-11-21,chokepoint21,Magellan Strait,3,198029,3,198029,0,0
+2026-11-22,chokepoint21,Magellan Strait,3,165987,5,333744,1,0
+2026-11-23,chokepoint21,Magellan Strait,1,0,3,53398,2,0
+2026-11-24,chokepoint21,Magellan Strait,1,58867,4,88009,2,1
+2026-11-25,chokepoint21,Magellan Strait,4,148273,4,148273,0,0
+2026-11-26,chokepoint21,Magellan Strait,4,261912,6,374628,1,0
+2026-11-27,chokepoint21,Magellan Strait,3,40132,7,60077,2,1
+2026-11-28,chokepoint21,Magellan Strait,2,26707,2,26707,0,0
+2026-11-29,chokepoint21,Magellan Strait,1,33944,1,33944,0,0
 2019-01-01,chokepoint22,Yucatan Channel,5,178763,28,529872,13,6
 2019-01-02,chokepoint22,Yucatan Channel,8,258997,47,1155232,24,10
 2019-01-03,chokepoint22,Yucatan Channel,9,182525,49,1562362,26,5
@@ -42719,6 +43307,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint22,Yucatan Channel,7,288223,50,1068196,29,9
 2026-10-17,chokepoint22,Yucatan Channel,5,270228,48,1400308,27,14
 2026-10-18,chokepoint22,Yucatan Channel,3,131993,47,1175950,26,12
+2026-10-19,chokepoint22,Yucatan Channel,4,230430,55,1042599,33,10
+2026-10-20,chokepoint22,Yucatan Channel,12,433404,55,1176219,27,6
+2026-10-21,chokepoint22,Yucatan Channel,7,163380,71,1601136,45,9
+2026-10-22,chokepoint22,Yucatan Channel,5,193423,48,1494907,29,12
+2026-10-23,chokepoint22,Yucatan Channel,12,449492,52,1220765,23,10
+2026-10-24,chokepoint22,Yucatan Channel,8,413345,50,1149942,26,10
+2026-10-25,chokepoint22,Yucatan Channel,8,296467,58,1710555,30,16
+2026-10-26,chokepoint22,Yucatan Channel,4,94796,38,1166744,19,9
+2026-10-27,chokepoint22,Yucatan Channel,2,63707,46,893272,34,8
+2026-10-28,chokepoint22,Yucatan Channel,7,266264,42,1760968,20,10
+2026-10-29,chokepoint22,Yucatan Channel,5,158614,47,1172171,26,10
+2026-10-30,chokepoint22,Yucatan Channel,3,30641,56,735153,32,11
+2026-10-31,chokepoint22,Yucatan Channel,13,432393,47,1365901,23,8
+2026-11-01,chokepoint22,Yucatan Channel,6,266626,48,967454,29,9
+2026-11-02,chokepoint22,Yucatan Channel,14,613963,59,1821114,30,10
+2026-11-03,chokepoint22,Yucatan Channel,5,130859,38,939933,21,8
+2026-11-04,chokepoint22,Yucatan Channel,2,35837,58,1244406,33,14
+2026-11-05,chokepoint22,Yucatan Channel,9,219786,50,907270,30,6
+2026-11-06,chokepoint22,Yucatan Channel,3,194795,47,1113937,24,14
+2026-11-07,chokepoint22,Yucatan Channel,7,314271,53,1365130,27,10
+2026-11-08,chokepoint22,Yucatan Channel,9,342974,52,1071073,29,8
+2026-11-09,chokepoint22,Yucatan Channel,10,368843,46,1109580,22,11
+2026-11-10,chokepoint22,Yucatan Channel,12,478937,59,1198213,34,10
+2026-11-11,chokepoint22,Yucatan Channel,7,280924,56,1223143,29,12
+2026-11-12,chokepoint22,Yucatan Channel,4,169489,42,872026,26,6
+2026-11-13,chokepoint22,Yucatan Channel,7,238606,49,1206252,31,10
+2026-11-14,chokepoint22,Yucatan Channel,4,110718,42,840560,21,13
+2026-11-15,chokepoint22,Yucatan Channel,7,214385,60,960506,37,12
+2026-11-16,chokepoint22,Yucatan Channel,11,418376,60,1588335,39,8
+2026-11-17,chokepoint22,Yucatan Channel,3,111626,42,661721,23,9
+2026-11-18,chokepoint22,Yucatan Channel,3,111236,43,719049,25,12
+2026-11-19,chokepoint22,Yucatan Channel,4,96258,41,714175,26,6
+2026-11-20,chokepoint22,Yucatan Channel,6,195276,55,1088669,33,11
+2026-11-21,chokepoint22,Yucatan Channel,4,161831,50,1147259,33,8
+2026-11-22,chokepoint22,Yucatan Channel,8,309126,56,1176988,25,16
+2026-11-23,chokepoint22,Yucatan Channel,4,173216,46,928147,30,5
+2026-11-24,chokepoint22,Yucatan Channel,8,307093,44,986604,25,8
+2026-11-25,chokepoint22,Yucatan Channel,5,154614,56,932729,36,12
+2026-11-26,chokepoint22,Yucatan Channel,5,192021,45,1116485,25,9
+2026-11-27,chokepoint22,Yucatan Channel,7,203763,49,1186422,32,8
+2026-11-28,chokepoint22,Yucatan Channel,6,213255,43,970176,23,11
+2026-11-29,chokepoint22,Yucatan Channel,7,198637,50,1263799,24,9
 2019-01-01,chokepoint23,Windward Passage,6,184216,22,248130,2,7
 2019-01-02,chokepoint23,Windward Passage,2,54678,10,101588,2,3
 2019-01-03,chokepoint23,Windward Passage,2,60722,13,144057,4,2
@@ -45567,6 +46197,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint23,Windward Passage,1,48485,11,200918,1,8
 2026-10-17,chokepoint23,Windward Passage,1,44342,13,313529,1,6
 2026-10-18,chokepoint23,Windward Passage,3,17580,16,142900,0,8
+2026-10-19,chokepoint23,Windward Passage,1,0,15,194863,1,11
+2026-10-20,chokepoint23,Windward Passage,1,26655,13,178775,2,8
+2026-10-21,chokepoint23,Windward Passage,1,0,15,395314,3,6
+2026-10-22,chokepoint23,Windward Passage,1,57422,14,234272,1,7
+2026-10-23,chokepoint23,Windward Passage,2,72075,17,273844,2,9
+2026-10-24,chokepoint23,Windward Passage,1,64792,16,395216,2,9
+2026-10-25,chokepoint23,Windward Passage,1,0,16,350936,3,11
+2026-10-26,chokepoint23,Windward Passage,3,33656,21,266851,3,12
+2026-10-27,chokepoint23,Windward Passage,1,0,13,170158,2,4
+2026-10-28,chokepoint23,Windward Passage,1,0,9,269225,1,5
+2026-10-29,chokepoint23,Windward Passage,3,137380,22,464310,3,12
+2026-10-30,chokepoint23,Windward Passage,2,31445,12,251601,0,8
+2026-10-31,chokepoint23,Windward Passage,2,104089,18,332673,1,7
+2026-11-01,chokepoint23,Windward Passage,1,4320,16,104040,3,7
+2026-11-02,chokepoint23,Windward Passage,1,49099,17,388792,0,12
+2026-11-03,chokepoint23,Windward Passage,0,0,15,159866,2,7
+2026-11-04,chokepoint23,Windward Passage,2,70903,9,207977,1,4
+2026-11-05,chokepoint23,Windward Passage,2,42340,17,501787,3,8
+2026-11-06,chokepoint23,Windward Passage,1,23537,14,249859,1,9
+2026-11-07,chokepoint23,Windward Passage,0,0,18,210600,0,7
+2026-11-08,chokepoint23,Windward Passage,1,0,11,145695,2,7
+2026-11-09,chokepoint23,Windward Passage,1,29573,20,278499,1,12
+2026-11-10,chokepoint23,Windward Passage,2,39846,17,294975,1,11
+2026-11-11,chokepoint23,Windward Passage,0,0,9,127022,0,5
+2026-11-12,chokepoint23,Windward Passage,1,0,13,252330,0,7
+2026-11-13,chokepoint23,Windward Passage,2,77323,16,309690,1,9
+2026-11-14,chokepoint23,Windward Passage,1,29155,19,430198,3,9
+2026-11-15,chokepoint23,Windward Passage,4,68182,20,368736,3,10
+2026-11-16,chokepoint23,Windward Passage,2,77934,17,242523,1,10
+2026-11-17,chokepoint23,Windward Passage,3,27059,19,141393,1,6
+2026-11-18,chokepoint23,Windward Passage,0,0,3,38995,0,3
+2026-11-19,chokepoint23,Windward Passage,1,0,15,165231,2,6
+2026-11-20,chokepoint23,Windward Passage,2,67914,18,253392,1,11
+2026-11-21,chokepoint23,Windward Passage,4,169686,18,454441,2,7
+2026-11-22,chokepoint23,Windward Passage,1,52325,19,376534,2,13
+2026-11-23,chokepoint23,Windward Passage,1,60645,14,180386,2,7
+2026-11-24,chokepoint23,Windward Passage,3,135823,15,292603,0,7
+2026-11-25,chokepoint23,Windward Passage,0,0,14,142977,0,6
+2026-11-26,chokepoint23,Windward Passage,0,0,15,298316,2,6
+2026-11-27,chokepoint23,Windward Passage,1,36889,13,153139,2,6
+2026-11-28,chokepoint23,Windward Passage,2,103564,17,360436,0,9
+2026-11-29,chokepoint23,Windward Passage,2,42785,8,218006,0,5
 2019-01-01,chokepoint24,Mona Passage,0,0,12,337191,6,4
 2019-01-02,chokepoint24,Mona Passage,1,0,11,222367,5,1
 2019-01-03,chokepoint24,Mona Passage,1,91312,8,157159,2,3
@@ -48415,6 +49087,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint24,Mona Passage,1,56684,7,153149,1,3
 2026-10-17,chokepoint24,Mona Passage,3,179973,13,242352,2,4
 2026-10-18,chokepoint24,Mona Passage,2,91479,15,248973,2,5
+2026-10-19,chokepoint24,Mona Passage,3,144265,15,556574,4,7
+2026-10-20,chokepoint24,Mona Passage,5,365129,14,467253,5,2
+2026-10-21,chokepoint24,Mona Passage,6,351280,13,554260,2,2
+2026-10-22,chokepoint24,Mona Passage,5,115796,15,337534,2,5
+2026-10-23,chokepoint24,Mona Passage,4,269004,10,317129,4,0
+2026-10-24,chokepoint24,Mona Passage,5,263937,12,391935,2,5
+2026-10-25,chokepoint24,Mona Passage,5,367197,16,681984,3,4
+2026-10-26,chokepoint24,Mona Passage,6,210976,15,396189,4,3
+2026-10-27,chokepoint24,Mona Passage,3,93135,8,160595,2,0
+2026-10-28,chokepoint24,Mona Passage,2,131171,8,290433,1,3
+2026-10-29,chokepoint24,Mona Passage,2,40575,6,82317,1,1
+2026-10-30,chokepoint24,Mona Passage,3,177032,17,416873,5,4
+2026-10-31,chokepoint24,Mona Passage,3,129614,13,451635,4,5
+2026-11-01,chokepoint24,Mona Passage,2,139441,14,693174,3,5
+2026-11-02,chokepoint24,Mona Passage,2,206954,11,306926,2,3
+2026-11-03,chokepoint24,Mona Passage,2,87938,10,233095,4,3
+2026-11-04,chokepoint24,Mona Passage,2,18279,8,193046,2,2
+2026-11-05,chokepoint24,Mona Passage,1,9689,8,241522,3,3
+2026-11-06,chokepoint24,Mona Passage,3,211636,12,371522,5,0
+2026-11-07,chokepoint24,Mona Passage,2,128526,12,291195,1,7
+2026-11-08,chokepoint24,Mona Passage,3,86627,6,166857,2,1
+2026-11-09,chokepoint24,Mona Passage,6,467258,17,652147,3,4
+2026-11-10,chokepoint24,Mona Passage,4,162926,12,269114,1,5
+2026-11-11,chokepoint24,Mona Passage,1,0,9,94639,3,3
+2026-11-12,chokepoint24,Mona Passage,3,194056,12,341558,3,4
+2026-11-13,chokepoint24,Mona Passage,2,60476,9,145901,3,3
+2026-11-14,chokepoint24,Mona Passage,5,192684,16,471765,6,4
+2026-11-15,chokepoint24,Mona Passage,1,18314,11,174907,5,1
+2026-11-16,chokepoint24,Mona Passage,3,66684,11,379814,2,5
+2026-11-17,chokepoint24,Mona Passage,4,192984,14,272683,4,2
+2026-11-18,chokepoint24,Mona Passage,2,60527,11,230580,5,3
+2026-11-19,chokepoint24,Mona Passage,3,277114,15,566303,5,5
+2026-11-20,chokepoint24,Mona Passage,4,182295,13,340439,3,3
+2026-11-21,chokepoint24,Mona Passage,3,132000,14,362339,4,6
+2026-11-22,chokepoint24,Mona Passage,1,36130,11,214425,0,6
+2026-11-23,chokepoint24,Mona Passage,4,117863,11,328511,1,4
+2026-11-24,chokepoint24,Mona Passage,3,180756,9,344630,2,3
+2026-11-25,chokepoint24,Mona Passage,4,371477,11,616638,2,4
+2026-11-26,chokepoint24,Mona Passage,1,0,11,165135,5,2
+2026-11-27,chokepoint24,Mona Passage,1,48612,7,114467,2,0
+2026-11-28,chokepoint24,Mona Passage,2,58307,12,493266,4,5
+2026-11-29,chokepoint24,Mona Passage,5,306898,14,393803,2,4
 2019-01-01,chokepoint25,Balabac Strait,7,131618,14,159510,2,2
 2019-01-02,chokepoint25,Balabac Strait,5,198584,12,526100,5,0
 2019-01-03,chokepoint25,Balabac Strait,6,133229,11,155341,3,2
@@ -51263,6 +51977,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint25,Balabac Strait,5,244047,11,272939,5,1
 2026-10-17,chokepoint25,Balabac Strait,9,316632,13,330278,2,2
 2026-10-18,chokepoint25,Balabac Strait,7,241202,15,259331,5,1
+2026-10-19,chokepoint25,Balabac Strait,7,167310,19,279533,8,4
+2026-10-20,chokepoint25,Balabac Strait,3,155378,14,434813,5,2
+2026-10-21,chokepoint25,Balabac Strait,7,184403,15,229847,7,0
+2026-10-22,chokepoint25,Balabac Strait,6,199644,14,268371,5,2
+2026-10-23,chokepoint25,Balabac Strait,6,174242,11,186361,3,0
+2026-10-24,chokepoint25,Balabac Strait,3,43701,5,65486,0,0
+2026-10-25,chokepoint25,Balabac Strait,4,103468,9,129309,4,0
+2026-10-26,chokepoint25,Balabac Strait,10,681624,20,707003,5,2
+2026-10-27,chokepoint25,Balabac Strait,6,367484,26,514584,13,1
+2026-10-28,chokepoint25,Balabac Strait,3,164022,6,180207,2,1
+2026-10-29,chokepoint25,Balabac Strait,3,217178,10,335627,4,2
+2026-10-30,chokepoint25,Balabac Strait,6,260183,20,326750,13,0
+2026-10-31,chokepoint25,Balabac Strait,7,479949,13,502095,3,2
+2026-11-01,chokepoint25,Balabac Strait,6,179016,17,264490,6,2
+2026-11-02,chokepoint25,Balabac Strait,5,190649,7,192960,1,1
+2026-11-03,chokepoint25,Balabac Strait,4,151737,8,205420,3,0
+2026-11-04,chokepoint25,Balabac Strait,2,0,4,41548,1,1
+2026-11-05,chokepoint25,Balabac Strait,4,204420,14,366397,7,2
+2026-11-06,chokepoint25,Balabac Strait,3,44076,4,78829,0,1
+2026-11-07,chokepoint25,Balabac Strait,7,658826,13,758777,6,0
+2026-11-08,chokepoint25,Balabac Strait,7,258563,14,271227,1,1
+2026-11-09,chokepoint25,Balabac Strait,4,208201,7,226328,3,0
+2026-11-10,chokepoint25,Balabac Strait,7,538493,14,603514,4,2
+2026-11-11,chokepoint25,Balabac Strait,3,82675,7,182272,3,1
+2026-11-12,chokepoint25,Balabac Strait,4,175332,15,281206,7,0
+2026-11-13,chokepoint25,Balabac Strait,2,182276,6,240232,1,3
+2026-11-14,chokepoint25,Balabac Strait,6,58753,13,153520,5,0
+2026-11-15,chokepoint25,Balabac Strait,3,21736,6,73937,1,1
+2026-11-16,chokepoint25,Balabac Strait,3,191977,8,204214,1,1
+2026-11-17,chokepoint25,Balabac Strait,8,344362,14,360053,5,0
+2026-11-18,chokepoint25,Balabac Strait,8,434033,12,537113,3,0
+2026-11-19,chokepoint25,Balabac Strait,5,233262,14,298448,5,1
+2026-11-20,chokepoint25,Balabac Strait,3,33624,12,100940,4,1
+2026-11-21,chokepoint25,Balabac Strait,5,472323,14,589840,5,1
+2026-11-22,chokepoint25,Balabac Strait,12,575529,21,667309,4,2
+2026-11-23,chokepoint25,Balabac Strait,8,484804,15,524979,5,1
+2026-11-24,chokepoint25,Balabac Strait,6,210274,11,219966,2,1
+2026-11-25,chokepoint25,Balabac Strait,4,228760,8,355317,3,0
+2026-11-26,chokepoint25,Balabac Strait,3,86088,9,133245,3,0
+2026-11-27,chokepoint25,Balabac Strait,5,492189,12,557332,2,2
+2026-11-28,chokepoint25,Balabac Strait,3,125814,14,154194,10,0
+2026-11-29,chokepoint25,Balabac Strait,3,185514,9,237257,3,1
 2019-01-01,chokepoint26,Bering Strait,1,0,3,72843,0,2
 2019-01-02,chokepoint26,Bering Strait,2,72870,5,151980,2,1
 2019-01-03,chokepoint26,Bering Strait,1,38992,4,240679,3,0
@@ -54111,6 +54867,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint26,Bering Strait,0,0,7,64156,4,0
 2026-10-17,chokepoint26,Bering Strait,0,0,4,116522,3,0
 2026-10-18,chokepoint26,Bering Strait,0,0,1,10901,0,0
+2026-10-19,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-10-20,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-10-21,chokepoint26,Bering Strait,1,70316,4,86435,3,0
+2026-10-22,chokepoint26,Bering Strait,0,0,3,416,2,0
+2026-10-23,chokepoint26,Bering Strait,0,0,2,106260,2,0
+2026-10-24,chokepoint26,Bering Strait,0,0,3,81615,2,0
+2026-10-25,chokepoint26,Bering Strait,0,0,2,3566,1,0
+2026-10-26,chokepoint26,Bering Strait,0,0,1,33948,1,0
+2026-10-27,chokepoint26,Bering Strait,0,0,1,82944,1,0
+2026-10-28,chokepoint26,Bering Strait,0,0,3,3247,2,0
+2026-10-29,chokepoint26,Bering Strait,2,142508,3,147142,0,0
+2026-10-30,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-10-31,chokepoint26,Bering Strait,0,0,2,0,2,0
+2026-11-01,chokepoint26,Bering Strait,1,0,3,3703,1,0
+2026-11-02,chokepoint26,Bering Strait,0,0,1,0,1,0
+2026-11-03,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-04,chokepoint26,Bering Strait,0,0,2,7857,0,0
+2026-11-05,chokepoint26,Bering Strait,0,0,2,0,2,0
+2026-11-06,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-07,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-08,chokepoint26,Bering Strait,0,0,2,35321,2,0
+2026-11-09,chokepoint26,Bering Strait,0,0,1,0,1,0
+2026-11-10,chokepoint26,Bering Strait,0,0,5,95986,1,0
+2026-11-11,chokepoint26,Bering Strait,0,0,1,0,0,0
+2026-11-12,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-13,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-14,chokepoint26,Bering Strait,0,0,5,8427,1,1
+2026-11-15,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-16,chokepoint26,Bering Strait,0,0,1,0,1,0
+2026-11-17,chokepoint26,Bering Strait,0,0,1,0,0,0
+2026-11-18,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-19,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-20,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-21,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-22,chokepoint26,Bering Strait,0,0,1,3922,0,1
+2026-11-23,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-24,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-25,chokepoint26,Bering Strait,0,0,1,83027,1,0
+2026-11-26,chokepoint26,Bering Strait,1,0,2,3699,0,0
+2026-11-27,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-28,chokepoint26,Bering Strait,0,0,0,0,0,0
+2026-11-29,chokepoint26,Bering Strait,0,0,0,0,0,0
 2019-01-01,chokepoint27,Mindoro Strait,33,2126839,41,2242519,4,0
 2019-01-02,chokepoint27,Mindoro Strait,38,2691430,46,2846137,3,1
 2019-01-03,chokepoint27,Mindoro Strait,38,2486849,48,2586064,5,1
@@ -56959,6 +57757,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint27,Mindoro Strait,39,1229207,52,1330008,7,3
 2026-10-17,chokepoint27,Mindoro Strait,50,4185347,67,4396515,7,3
 2026-10-18,chokepoint27,Mindoro Strait,33,1936226,52,2043928,2,8
+2026-10-19,chokepoint27,Mindoro Strait,43,2400735,60,2486424,7,3
+2026-10-20,chokepoint27,Mindoro Strait,42,1785141,53,1854953,4,2
+2026-10-21,chokepoint27,Mindoro Strait,39,2762884,48,2819557,4,3
+2026-10-22,chokepoint27,Mindoro Strait,46,4145072,70,4371250,11,3
+2026-10-23,chokepoint27,Mindoro Strait,40,4364155,57,4481858,8,4
+2026-10-24,chokepoint27,Mindoro Strait,42,2923692,53,3105743,4,4
+2026-10-25,chokepoint27,Mindoro Strait,30,2060079,42,2173504,3,5
+2026-10-26,chokepoint27,Mindoro Strait,37,4004277,46,4067328,3,3
+2026-10-27,chokepoint27,Mindoro Strait,36,4934899,45,5078984,5,2
+2026-10-28,chokepoint27,Mindoro Strait,21,2037715,35,2354050,5,4
+2026-10-29,chokepoint27,Mindoro Strait,43,3588543,59,3806042,5,7
+2026-10-30,chokepoint27,Mindoro Strait,50,3112271,61,3223971,4,1
+2026-10-31,chokepoint27,Mindoro Strait,37,4077867,46,4164086,3,4
+2026-11-01,chokepoint27,Mindoro Strait,37,3183929,42,3245418,1,3
+2026-11-02,chokepoint27,Mindoro Strait,36,2737150,51,2832494,6,4
+2026-11-03,chokepoint27,Mindoro Strait,46,3221605,55,3353124,5,1
+2026-11-04,chokepoint27,Mindoro Strait,41,2774545,53,3172023,4,1
+2026-11-05,chokepoint27,Mindoro Strait,35,2489563,46,2661459,5,1
+2026-11-06,chokepoint27,Mindoro Strait,42,2971295,50,3024730,3,2
+2026-11-07,chokepoint27,Mindoro Strait,50,2783188,64,2982036,4,3
+2026-11-08,chokepoint27,Mindoro Strait,41,3346005,50,3413648,6,0
+2026-11-09,chokepoint27,Mindoro Strait,42,4475548,55,4572886,5,5
+2026-11-10,chokepoint27,Mindoro Strait,30,2260531,45,2401015,7,3
+2026-11-11,chokepoint27,Mindoro Strait,37,2683583,50,2861620,7,4
+2026-11-12,chokepoint27,Mindoro Strait,35,2932266,46,3153213,6,3
+2026-11-13,chokepoint27,Mindoro Strait,38,1774448,49,1903179,5,1
+2026-11-14,chokepoint27,Mindoro Strait,42,4581655,53,4656506,2,4
+2026-11-15,chokepoint27,Mindoro Strait,34,1528560,38,1535584,1,0
+2026-11-16,chokepoint27,Mindoro Strait,52,3131864,64,3275367,3,5
+2026-11-17,chokepoint27,Mindoro Strait,36,2077670,44,2091896,2,1
+2026-11-18,chokepoint27,Mindoro Strait,48,3086943,62,3194654,4,4
+2026-11-19,chokepoint27,Mindoro Strait,47,3961202,59,4026604,3,3
+2026-11-20,chokepoint27,Mindoro Strait,44,3493925,62,3784188,7,6
+2026-11-21,chokepoint27,Mindoro Strait,44,3991874,54,4050824,2,3
+2026-11-22,chokepoint27,Mindoro Strait,55,4908019,73,5058628,10,2
+2026-11-23,chokepoint27,Mindoro Strait,37,3037507,49,3152464,3,3
+2026-11-24,chokepoint27,Mindoro Strait,32,2735197,43,2803871,5,3
+2026-11-25,chokepoint27,Mindoro Strait,47,2357112,57,2790907,4,2
+2026-11-26,chokepoint27,Mindoro Strait,42,2604361,52,2854376,6,0
+2026-11-27,chokepoint27,Mindoro Strait,36,3267718,52,3434339,7,1
+2026-11-28,chokepoint27,Mindoro Strait,29,3090374,48,3365771,8,4
+2026-11-29,chokepoint27,Mindoro Strait,32,2602482,41,2631620,4,2
 2019-01-01,chokepoint28,Kerch Strait,3,34923,48,186071,12,1
 2019-01-02,chokepoint28,Kerch Strait,4,6520,30,54957,7,0
 2019-01-03,chokepoint28,Kerch Strait,4,13157,49,105090,21,0
@@ -59807,6 +60647,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint28,Kerch Strait,0,0,0,0,0,0
 2026-10-17,chokepoint28,Kerch Strait,0,0,0,0,0,0
 2026-10-18,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-19,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-20,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-21,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-22,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-23,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-24,chokepoint28,Kerch Strait,0,0,1,1591,0,0
+2026-10-25,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-26,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-27,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-28,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-29,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-30,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-10-31,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-01,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-02,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-03,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-04,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-05,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-06,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-07,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-08,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-09,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-10,chokepoint28,Kerch Strait,0,0,1,239,1,0
+2026-11-11,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-12,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-13,chokepoint28,Kerch Strait,0,0,1,239,1,0
+2026-11-14,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-15,chokepoint28,Kerch Strait,0,0,1,0,1,0
+2026-11-16,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-17,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-18,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-19,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-20,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-21,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-22,chokepoint28,Kerch Strait,0,0,1,239,1,0
+2026-11-23,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-24,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-25,chokepoint28,Kerch Strait,0,0,1,239,1,0
+2026-11-26,chokepoint28,Kerch Strait,0,0,0,0,0,0
+2026-11-27,chokepoint28,Kerch Strait,0,0,1,0,1,0
+2026-11-28,chokepoint28,Kerch Strait,0,0,1,0,1,0
+2026-11-29,chokepoint28,Kerch Strait,0,0,0,0,0,0
 2019-01-01,chokepoint3,Bosporus Strait,19,419351,97,877288,31,12
 2019-01-02,chokepoint3,Bosporus Strait,23,599979,121,1270608,21,6
 2019-01-03,chokepoint3,Bosporus Strait,19,463077,62,1082771,18,8
@@ -62655,6 +63537,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint3,Bosporus Strait,18,415598,68,804976,20,7
 2026-10-17,chokepoint3,Bosporus Strait,7,168833,51,703151,20,11
 2026-10-18,chokepoint3,Bosporus Strait,11,247039,58,454945,14,7
+2026-10-19,chokepoint3,Bosporus Strait,6,224055,53,553910,9,3
+2026-10-20,chokepoint3,Bosporus Strait,3,81800,56,858933,25,7
+2026-10-21,chokepoint3,Bosporus Strait,7,217855,57,506149,20,5
+2026-10-22,chokepoint3,Bosporus Strait,10,192587,51,426431,15,4
+2026-10-23,chokepoint3,Bosporus Strait,8,163166,48,512705,13,5
+2026-10-24,chokepoint3,Bosporus Strait,7,218335,49,500631,13,8
+2026-10-25,chokepoint3,Bosporus Strait,9,184254,62,872552,16,5
+2026-10-26,chokepoint3,Bosporus Strait,5,74598,48,486697,12,7
+2026-10-27,chokepoint3,Bosporus Strait,10,303448,49,745808,11,5
+2026-10-28,chokepoint3,Bosporus Strait,2,17000,41,323507,10,6
+2026-10-29,chokepoint3,Bosporus Strait,10,298791,46,441234,14,6
+2026-10-30,chokepoint3,Bosporus Strait,5,260631,44,686679,16,6
+2026-10-31,chokepoint3,Bosporus Strait,5,39599,33,136340,10,4
+2026-11-01,chokepoint3,Bosporus Strait,6,125367,50,887404,16,8
+2026-11-02,chokepoint3,Bosporus Strait,10,249524,56,791652,16,5
+2026-11-03,chokepoint3,Bosporus Strait,7,75363,39,352691,13,1
+2026-11-04,chokepoint3,Bosporus Strait,6,260115,30,671876,12,4
+2026-11-05,chokepoint3,Bosporus Strait,6,47317,43,562226,13,2
+2026-11-06,chokepoint3,Bosporus Strait,11,212370,47,322086,7,6
+2026-11-07,chokepoint3,Bosporus Strait,7,152242,45,567785,13,5
+2026-11-08,chokepoint3,Bosporus Strait,8,228625,58,591431,15,5
+2026-11-09,chokepoint3,Bosporus Strait,8,302124,52,830732,16,4
+2026-11-10,chokepoint3,Bosporus Strait,8,153601,70,923791,30,6
+2026-11-11,chokepoint3,Bosporus Strait,11,282648,52,403481,17,2
+2026-11-12,chokepoint3,Bosporus Strait,7,123047,47,714783,13,10
+2026-11-13,chokepoint3,Bosporus Strait,10,233553,41,471799,10,5
+2026-11-14,chokepoint3,Bosporus Strait,7,76258,21,219347,7,3
+2026-11-15,chokepoint3,Bosporus Strait,8,126744,57,266388,12,5
+2026-11-16,chokepoint3,Bosporus Strait,11,293409,55,697331,20,4
+2026-11-17,chokepoint3,Bosporus Strait,14,407381,69,871350,18,8
+2026-11-18,chokepoint3,Bosporus Strait,5,97495,32,339779,12,5
+2026-11-19,chokepoint3,Bosporus Strait,5,192805,33,524478,16,2
+2026-11-20,chokepoint3,Bosporus Strait,10,423693,42,902497,15,4
+2026-11-21,chokepoint3,Bosporus Strait,4,202680,43,434938,13,8
+2026-11-22,chokepoint3,Bosporus Strait,9,118141,69,312006,12,2
+2026-11-23,chokepoint3,Bosporus Strait,10,122655,51,378356,16,6
+2026-11-24,chokepoint3,Bosporus Strait,9,235890,64,768143,15,8
+2026-11-25,chokepoint3,Bosporus Strait,7,150862,43,541162,13,4
+2026-11-26,chokepoint3,Bosporus Strait,9,103962,59,310448,26,4
+2026-11-27,chokepoint3,Bosporus Strait,10,274685,52,653197,13,5
+2026-11-28,chokepoint3,Bosporus Strait,9,198748,34,266747,10,4
+2026-11-29,chokepoint3,Bosporus Strait,0,0,1,0,1,0
 2019-01-01,chokepoint4,Bab el-Mandeb Strait,10,319056,52,2742136,21,16
 2019-01-02,chokepoint4,Bab el-Mandeb Strait,16,867667,59,2780443,18,18
 2019-01-03,chokepoint4,Bab el-Mandeb Strait,13,882606,59,2682135,19,18
@@ -65503,6 +66427,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint4,Bab el-Mandeb Strait,8,409741,25,1333613,11,3
 2026-10-17,chokepoint4,Bab el-Mandeb Strait,6,254421,29,1028126,7,8
 2026-10-18,chokepoint4,Bab el-Mandeb Strait,6,214048,32,1055547,17,4
+2026-10-19,chokepoint4,Bab el-Mandeb Strait,11,637841,36,991763,9,11
+2026-10-20,chokepoint4,Bab el-Mandeb Strait,6,289820,33,1050978,10,12
+2026-10-21,chokepoint4,Bab el-Mandeb Strait,5,158442,21,661045,6,4
+2026-10-22,chokepoint4,Bab el-Mandeb Strait,10,492473,23,848233,7,3
+2026-10-23,chokepoint4,Bab el-Mandeb Strait,7,288562,32,954463,11,9
+2026-10-24,chokepoint4,Bab el-Mandeb Strait,5,270368,21,844169,11,3
+2026-10-25,chokepoint4,Bab el-Mandeb Strait,7,205569,36,1157839,13,9
+2026-10-26,chokepoint4,Bab el-Mandeb Strait,5,177736,29,1261879,15,7
+2026-10-27,chokepoint4,Bab el-Mandeb Strait,14,701384,27,828672,2,10
+2026-10-28,chokepoint4,Bab el-Mandeb Strait,9,398784,19,770357,5,3
+2026-10-29,chokepoint4,Bab el-Mandeb Strait,5,274462,22,794179,7,6
+2026-10-30,chokepoint4,Bab el-Mandeb Strait,11,471439,26,681696,4,2
+2026-10-31,chokepoint4,Bab el-Mandeb Strait,12,411065,38,1368694,13,6
+2026-11-01,chokepoint4,Bab el-Mandeb Strait,11,465789,30,1042630,14,2
+2026-11-02,chokepoint4,Bab el-Mandeb Strait,10,408477,30,1145508,8,7
+2026-11-03,chokepoint4,Bab el-Mandeb Strait,8,281883,25,1171803,9,5
+2026-11-04,chokepoint4,Bab el-Mandeb Strait,7,274105,27,775498,9,3
+2026-11-05,chokepoint4,Bab el-Mandeb Strait,15,637463,34,893935,5,5
+2026-11-06,chokepoint4,Bab el-Mandeb Strait,9,554563,25,983506,8,4
+2026-11-07,chokepoint4,Bab el-Mandeb Strait,5,164194,19,713600,3,7
+2026-11-08,chokepoint4,Bab el-Mandeb Strait,8,354656,24,715603,6,8
+2026-11-09,chokepoint4,Bab el-Mandeb Strait,13,454336,29,936397,11,3
+2026-11-10,chokepoint4,Bab el-Mandeb Strait,11,436631,25,1147832,10,0
+2026-11-11,chokepoint4,Bab el-Mandeb Strait,4,151883,19,666031,8,3
+2026-11-12,chokepoint4,Bab el-Mandeb Strait,10,385499,24,707113,7,4
+2026-11-13,chokepoint4,Bab el-Mandeb Strait,7,378219,28,1184906,10,6
+2026-11-14,chokepoint4,Bab el-Mandeb Strait,3,74332,20,660869,7,4
+2026-11-15,chokepoint4,Bab el-Mandeb Strait,10,301276,34,1244148,9,11
+2026-11-16,chokepoint4,Bab el-Mandeb Strait,11,611825,36,1579509,12,7
+2026-11-17,chokepoint4,Bab el-Mandeb Strait,11,582166,25,1109844,9,4
+2026-11-18,chokepoint4,Bab el-Mandeb Strait,9,344654,25,730223,5,6
+2026-11-19,chokepoint4,Bab el-Mandeb Strait,6,448902,23,868152,8,5
+2026-11-20,chokepoint4,Bab el-Mandeb Strait,8,383252,28,1056712,10,6
+2026-11-21,chokepoint4,Bab el-Mandeb Strait,7,239605,32,964435,9,6
+2026-11-22,chokepoint4,Bab el-Mandeb Strait,7,381347,20,785002,5,3
+2026-11-23,chokepoint4,Bab el-Mandeb Strait,4,122646,25,819668,10,7
+2026-11-24,chokepoint4,Bab el-Mandeb Strait,7,310075,28,936706,9,9
+2026-11-25,chokepoint4,Bab el-Mandeb Strait,6,244681,29,993486,10,6
+2026-11-26,chokepoint4,Bab el-Mandeb Strait,12,525403,30,886781,7,5
+2026-11-27,chokepoint4,Bab el-Mandeb Strait,8,518508,23,945552,6,6
+2026-11-28,chokepoint4,Bab el-Mandeb Strait,5,189415,20,701514,9,5
+2026-11-29,chokepoint4,Bab el-Mandeb Strait,6,396894,23,695884,3,9
 2019-01-01,chokepoint5,Malacca Strait,47,3059194,201,8185371,76,56
 2019-01-02,chokepoint5,Malacca Strait,41,2509210,159,7496931,66,34
 2019-01-03,chokepoint5,Malacca Strait,30,2121409,154,6016625,69,40
@@ -68330,11 +69296,11 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-09-25,chokepoint5,Malacca Strait,50,3065841,211,8160393,90,57
 2026-09-26,chokepoint5,Malacca Strait,62,2717572,222,7357513,67,63
 2026-09-27,chokepoint5,Malacca Strait,62,3213997,201,7695507,60,53
-2026-09-28,chokepoint5,Malacca Strait,54,2891642,208,7241228,66,60
+2026-09-28,chokepoint5,Malacca Strait,54,2891642,208,7249641,66,60
 2026-09-29,chokepoint5,Malacca Strait,72,4265279,241,10095847,88,55
-2026-09-30,chokepoint5,Malacca Strait,60,3956385,208,7981679,69,52
-2026-10-01,chokepoint5,Malacca Strait,72,3691312,240,8229251,76,66
-2026-10-02,chokepoint5,Malacca Strait,66,3462360,233,8664689,68,68
+2026-09-30,chokepoint5,Malacca Strait,61,3958775,209,7984068,69,52
+2026-10-01,chokepoint5,Malacca Strait,71,3688922,239,8226862,76,66
+2026-10-02,chokepoint5,Malacca Strait,66,3462360,233,8664690,68,68
 2026-10-03,chokepoint5,Malacca Strait,71,5132625,245,10205438,72,68
 2026-10-04,chokepoint5,Malacca Strait,59,2790327,209,8499124,75,52
 2026-10-05,chokepoint5,Malacca Strait,73,4789505,217,8414455,58,59
@@ -68344,13 +69310,55 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-09,chokepoint5,Malacca Strait,68,3322535,237,9384594,88,55
 2026-10-10,chokepoint5,Malacca Strait,68,4454530,232,9540070,69,68
 2026-10-11,chokepoint5,Malacca Strait,57,3538393,223,8240624,80,66
-2026-10-12,chokepoint5,Malacca Strait,62,3579492,214,7951366,63,60
+2026-10-12,chokepoint5,Malacca Strait,62,3579493,214,7951367,63,60
 2026-10-13,chokepoint5,Malacca Strait,68,3675511,220,7824727,68,55
 2026-10-14,chokepoint5,Malacca Strait,61,2759730,211,7589301,72,53
 2026-10-15,chokepoint5,Malacca Strait,58,3117179,208,6813933,57,69
 2026-10-16,chokepoint5,Malacca Strait,50,2799764,221,8382922,83,63
 2026-10-17,chokepoint5,Malacca Strait,57,3141002,205,8437996,78,48
 2026-10-18,chokepoint5,Malacca Strait,57,2882993,227,8458750,79,60
+2026-10-19,chokepoint5,Malacca Strait,49,2843572,208,8081007,69,65
+2026-10-20,chokepoint5,Malacca Strait,55,2823625,232,8739005,85,65
+2026-10-21,chokepoint5,Malacca Strait,60,3111882,228,8149538,70,68
+2026-10-22,chokepoint5,Malacca Strait,73,4174802,238,8552904,77,63
+2026-10-23,chokepoint5,Malacca Strait,85,4826431,250,10302728,83,53
+2026-10-24,chokepoint5,Malacca Strait,82,4484421,228,9397418,58,62
+2026-10-25,chokepoint5,Malacca Strait,42,2200519,212,7773448,89,51
+2026-10-26,chokepoint5,Malacca Strait,45,2394861,199,6955794,76,58
+2026-10-27,chokepoint5,Malacca Strait,62,3588432,236,8950933,71,64
+2026-10-28,chokepoint5,Malacca Strait,49,2651689,207,6581045,69,64
+2026-10-29,chokepoint5,Malacca Strait,59,3598818,196,10080370,68,57
+2026-10-30,chokepoint5,Malacca Strait,44,3317644,186,7745018,62,56
+2026-10-31,chokepoint5,Malacca Strait,54,2932602,201,6740638,73,53
+2026-11-01,chokepoint5,Malacca Strait,50,3516042,194,8101503,76,42
+2026-11-02,chokepoint5,Malacca Strait,62,3526800,244,9047165,100,60
+2026-11-03,chokepoint5,Malacca Strait,66,2880245,239,7850677,84,58
+2026-11-04,chokepoint5,Malacca Strait,61,3146258,238,9630998,84,65
+2026-11-05,chokepoint5,Malacca Strait,62,2903085,218,8845208,75,51
+2026-11-06,chokepoint5,Malacca Strait,53,3791992,238,8954449,82,73
+2026-11-07,chokepoint5,Malacca Strait,70,3301869,243,6621368,81,65
+2026-11-08,chokepoint5,Malacca Strait,58,2754900,231,8177082,79,64
+2026-11-09,chokepoint5,Malacca Strait,58,2730328,207,8022861,76,52
+2026-11-10,chokepoint5,Malacca Strait,59,2999572,220,6821103,78,56
+2026-11-11,chokepoint5,Malacca Strait,68,3458755,233,9113197,83,56
+2026-11-12,chokepoint5,Malacca Strait,72,3964136,242,8641120,80,59
+2026-11-13,chokepoint5,Malacca Strait,53,3230532,221,9185713,77,63
+2026-11-14,chokepoint5,Malacca Strait,63,3866970,228,11584796,71,69
+2026-11-15,chokepoint5,Malacca Strait,64,4040473,258,7620139,82,78
+2026-11-16,chokepoint5,Malacca Strait,60,3714454,204,8203168,74,46
+2026-11-17,chokepoint5,Malacca Strait,51,2659562,224,8269882,78,62
+2026-11-18,chokepoint5,Malacca Strait,66,4721963,228,8243786,79,58
+2026-11-19,chokepoint5,Malacca Strait,57,2784832,208,8350953,76,53
+2026-11-20,chokepoint5,Malacca Strait,60,2917027,218,7259700,77,60
+2026-11-21,chokepoint5,Malacca Strait,65,3083928,218,7253237,69,57
+2026-11-22,chokepoint5,Malacca Strait,61,3086892,233,10462334,78,65
+2026-11-23,chokepoint5,Malacca Strait,66,3282882,212,7177675,63,59
+2026-11-24,chokepoint5,Malacca Strait,58,2985609,217,7772733,71,51
+2026-11-25,chokepoint5,Malacca Strait,51,2670466,216,6863594,68,68
+2026-11-26,chokepoint5,Malacca Strait,49,2509607,221,7661030,86,59
+2026-11-27,chokepoint5,Malacca Strait,58,3065250,224,8309106,74,66
+2026-11-28,chokepoint5,Malacca Strait,45,2414656,206,8400255,78,56
+2026-11-29,chokepoint5,Malacca Strait,58,2884997,204,5875872,58,60
 2019-01-01,chokepoint6,Strait of Hormuz,9,272678,52,2795480,33,6
 2019-01-02,chokepoint6,Strait of Hormuz,9,419636,61,1991917,37,13
 2019-01-03,chokepoint6,Strait of Hormuz,9,330114,71,3604099,49,10
@@ -71184,7 +72192,7 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-01,chokepoint6,Strait of Hormuz,0,0,0,0,0,0
 2026-10-02,chokepoint6,Strait of Hormuz,4,214811,4,214811,0,0
 2026-10-03,chokepoint6,Strait of Hormuz,1,68943,2,83315,0,0
-2026-10-04,chokepoint6,Strait of Hormuz,2,69054,4,81884,0,1
+2026-10-04,chokepoint6,Strait of Hormuz,2,69054,5,81884,0,1
 2026-10-05,chokepoint6,Strait of Hormuz,5,428835,8,439887,1,0
 2026-10-06,chokepoint6,Strait of Hormuz,0,0,2,119052,1,0
 2026-10-07,chokepoint6,Strait of Hormuz,2,80771,6,127964,1,0
@@ -71199,6 +72207,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint6,Strait of Hormuz,0,0,7,87360,1,2
 2026-10-17,chokepoint6,Strait of Hormuz,0,0,0,0,0,0
 2026-10-18,chokepoint6,Strait of Hormuz,2,105999,4,125163,2,0
+2026-10-19,chokepoint6,Strait of Hormuz,2,66013,4,80025,1,0
+2026-10-20,chokepoint6,Strait of Hormuz,1,31338,3,36679,1,0
+2026-10-21,chokepoint6,Strait of Hormuz,2,37157,3,37157,0,0
+2026-10-22,chokepoint6,Strait of Hormuz,2,0,4,3627,1,1
+2026-10-23,chokepoint6,Strait of Hormuz,3,207202,5,207995,1,0
+2026-10-24,chokepoint6,Strait of Hormuz,0,0,2,37735,1,0
+2026-10-25,chokepoint6,Strait of Hormuz,0,0,2,0,1,0
+2026-10-26,chokepoint6,Strait of Hormuz,2,51573,5,55078,2,1
+2026-10-27,chokepoint6,Strait of Hormuz,2,0,4,13505,0,1
+2026-10-28,chokepoint6,Strait of Hormuz,1,0,3,13569,2,0
+2026-10-29,chokepoint6,Strait of Hormuz,1,78111,3,78111,1,0
+2026-10-30,chokepoint6,Strait of Hormuz,5,163601,7,165069,0,0
+2026-10-31,chokepoint6,Strait of Hormuz,2,0,8,100503,4,1
+2026-11-01,chokepoint6,Strait of Hormuz,0,0,1,0,1,0
+2026-11-02,chokepoint6,Strait of Hormuz,0,0,2,0,1,0
+2026-11-03,chokepoint6,Strait of Hormuz,1,72319,4,74839,2,0
+2026-11-04,chokepoint6,Strait of Hormuz,2,71836,5,97939,0,1
+2026-11-05,chokepoint6,Strait of Hormuz,4,163400,5,168171,1,0
+2026-11-06,chokepoint6,Strait of Hormuz,2,72739,6,94508,1,1
+2026-11-07,chokepoint6,Strait of Hormuz,1,0,2,0,1,0
+2026-11-08,chokepoint6,Strait of Hormuz,1,0,3,792,1,0
+2026-11-09,chokepoint6,Strait of Hormuz,2,78298,6,147259,1,0
+2026-11-10,chokepoint6,Strait of Hormuz,0,0,1,0,0,0
+2026-11-11,chokepoint6,Strait of Hormuz,2,0,4,33562,1,1
+2026-11-12,chokepoint6,Strait of Hormuz,0,0,1,32117,1,0
+2026-11-13,chokepoint6,Strait of Hormuz,0,0,1,2169,0,0
+2026-11-14,chokepoint6,Strait of Hormuz,1,0,1,0,0,0
+2026-11-15,chokepoint6,Strait of Hormuz,0,0,2,4297,0,1
+2026-11-16,chokepoint6,Strait of Hormuz,2,19801,3,31048,0,1
+2026-11-17,chokepoint6,Strait of Hormuz,1,73830,1,73830,0,0
+2026-11-18,chokepoint6,Strait of Hormuz,2,144111,3,154072,0,0
+2026-11-19,chokepoint6,Strait of Hormuz,2,75708,3,79182,1,0
+2026-11-20,chokepoint6,Strait of Hormuz,3,150266,4,155221,0,0
+2026-11-21,chokepoint6,Strait of Hormuz,1,65332,4,77749,1,1
+2026-11-22,chokepoint6,Strait of Hormuz,1,0,1,0,0,0
+2026-11-23,chokepoint6,Strait of Hormuz,0,0,1,0,1,0
+2026-11-24,chokepoint6,Strait of Hormuz,0,0,0,0,0,0
+2026-11-25,chokepoint6,Strait of Hormuz,1,38815,1,38815,0,0
+2026-11-26,chokepoint6,Strait of Hormuz,0,0,2,93144,2,0
+2026-11-27,chokepoint6,Strait of Hormuz,1,65339,3,82979,0,1
+2026-11-28,chokepoint6,Strait of Hormuz,1,0,2,4755,0,0
+2026-11-29,chokepoint6,Strait of Hormuz,1,0,3,1124,0,0
 2019-01-01,chokepoint7,Cape of Good Hope,25,1169945,50,1857609,12,8
 2019-01-02,chokepoint7,Cape of Good Hope,8,437483,24,1174851,4,3
 2019-01-03,chokepoint7,Cape of Good Hope,37,2218651,64,3574420,16,7
@@ -74033,7 +75083,7 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-02,chokepoint7,Cape of Good Hope,56,4343786,99,6105760,16,16
 2026-10-03,chokepoint7,Cape of Good Hope,35,1976078,76,3644445,21,10
 2026-10-04,chokepoint7,Cape of Good Hope,48,3090493,99,5277587,17,24
-2026-10-05,chokepoint7,Cape of Good Hope,42,3272052,92,5990907,22,21
+2026-10-05,chokepoint7,Cape of Good Hope,42,3272052,92,5990908,22,21
 2026-10-06,chokepoint7,Cape of Good Hope,39,2686844,75,5384655,16,13
 2026-10-07,chokepoint7,Cape of Good Hope,45,3773031,84,5746649,18,14
 2026-10-08,chokepoint7,Cape of Good Hope,49,3606208,82,4845973,16,11
@@ -74047,6 +75097,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint7,Cape of Good Hope,36,2549533,88,5596022,26,18
 2026-10-17,chokepoint7,Cape of Good Hope,39,2519935,69,4436246,13,10
 2026-10-18,chokepoint7,Cape of Good Hope,39,2512971,78,4242000,18,13
+2026-10-19,chokepoint7,Cape of Good Hope,43,2499423,90,4368835,25,16
+2026-10-20,chokepoint7,Cape of Good Hope,56,4975281,88,6598509,13,13
+2026-10-21,chokepoint7,Cape of Good Hope,40,3604193,73,5790053,17,11
+2026-10-22,chokepoint7,Cape of Good Hope,35,2612847,89,5483658,33,14
+2026-10-23,chokepoint7,Cape of Good Hope,36,2402849,80,4642446,27,10
+2026-10-24,chokepoint7,Cape of Good Hope,42,3212126,90,5526252,20,19
+2026-10-25,chokepoint7,Cape of Good Hope,52,3475202,100,6404664,18,17
+2026-10-26,chokepoint7,Cape of Good Hope,60,4212617,104,6319932,19,17
+2026-10-27,chokepoint7,Cape of Good Hope,50,3201718,95,4948266,16,15
+2026-10-28,chokepoint7,Cape of Good Hope,41,3327909,88,5753609,23,14
+2026-10-29,chokepoint7,Cape of Good Hope,45,2702755,93,4147073,23,16
+2026-10-30,chokepoint7,Cape of Good Hope,38,2239096,82,4004822,21,13
+2026-10-31,chokepoint7,Cape of Good Hope,52,4889212,92,6339919,15,18
+2026-11-01,chokepoint7,Cape of Good Hope,51,3969559,90,6883877,19,10
+2026-11-02,chokepoint7,Cape of Good Hope,51,2690265,90,4247759,19,11
+2026-11-03,chokepoint7,Cape of Good Hope,44,3278366,80,5522102,17,11
+2026-11-04,chokepoint7,Cape of Good Hope,46,3155929,84,4800023,16,15
+2026-11-05,chokepoint7,Cape of Good Hope,38,3425981,70,5434695,15,12
+2026-11-06,chokepoint7,Cape of Good Hope,43,3349035,65,4703743,10,9
+2026-11-07,chokepoint7,Cape of Good Hope,38,3593267,79,4852344,16,14
+2026-11-08,chokepoint7,Cape of Good Hope,38,1857956,77,3461835,18,17
+2026-11-09,chokepoint7,Cape of Good Hope,40,3104450,77,4699948,13,13
+2026-11-10,chokepoint7,Cape of Good Hope,41,4068373,70,5872624,12,12
+2026-11-11,chokepoint7,Cape of Good Hope,30,1644962,64,3038762,16,13
+2026-11-12,chokepoint7,Cape of Good Hope,36,2904807,79,4720594,20,14
+2026-11-13,chokepoint7,Cape of Good Hope,38,2934018,80,4981620,16,12
+2026-11-14,chokepoint7,Cape of Good Hope,36,2177800,68,4030201,18,7
+2026-11-15,chokepoint7,Cape of Good Hope,42,3510579,87,5672285,26,12
+2026-11-16,chokepoint7,Cape of Good Hope,35,3198828,69,4213383,18,9
+2026-11-17,chokepoint7,Cape of Good Hope,25,1560905,59,2817713,18,7
+2026-11-18,chokepoint7,Cape of Good Hope,29,2466474,70,4120464,19,14
+2026-11-19,chokepoint7,Cape of Good Hope,37,2734813,72,4594038,13,15
+2026-11-20,chokepoint7,Cape of Good Hope,29,2745516,57,3665018,16,10
+2026-11-21,chokepoint7,Cape of Good Hope,40,3286168,69,4932837,16,7
+2026-11-22,chokepoint7,Cape of Good Hope,41,2873726,84,4641523,27,10
+2026-11-23,chokepoint7,Cape of Good Hope,39,3482482,82,4904532,16,13
+2026-11-24,chokepoint7,Cape of Good Hope,44,3266611,71,4357763,17,6
+2026-11-25,chokepoint7,Cape of Good Hope,37,2524865,65,4111970,14,8
+2026-11-26,chokepoint7,Cape of Good Hope,35,1928463,69,3137064,13,12
+2026-11-27,chokepoint7,Cape of Good Hope,39,3519698,76,4744635,17,15
+2026-11-28,chokepoint7,Cape of Good Hope,38,3388544,71,5004379,10,14
+2026-11-29,chokepoint7,Cape of Good Hope,28,2149168,66,3772471,17,11
 2019-01-01,chokepoint8,Gibraltar Strait,30,1270278,124,3260069,41,31
 2019-01-02,chokepoint8,Gibraltar Strait,30,1298720,114,3310454,28,23
 2019-01-03,chokepoint8,Gibraltar Strait,26,1171203,102,3198591,22,28
@@ -76875,7 +77967,7 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-09-26,chokepoint8,Gibraltar Strait,27,806364,122,3070328,46,32
 2026-09-27,chokepoint8,Gibraltar Strait,30,1497257,129,3481150,44,30
 2026-09-28,chokepoint8,Gibraltar Strait,38,1481267,149,3134204,52,28
-2026-09-29,chokepoint8,Gibraltar Strait,26,952987,126,3446505,42,30
+2026-09-29,chokepoint8,Gibraltar Strait,26,952987,126,3446506,42,30
 2026-09-30,chokepoint8,Gibraltar Strait,32,982329,121,2747812,34,32
 2026-10-01,chokepoint8,Gibraltar Strait,25,870623,141,3053778,53,37
 2026-10-02,chokepoint8,Gibraltar Strait,30,910953,138,3053946,44,27
@@ -76895,6 +77987,48 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint8,Gibraltar Strait,39,1228071,137,3655263,44,24
 2026-10-17,chokepoint8,Gibraltar Strait,26,734949,111,2730128,31,21
 2026-10-18,chokepoint8,Gibraltar Strait,28,885380,142,3158829,39,43
+2026-10-19,chokepoint8,Gibraltar Strait,30,1254482,120,3928838,38,32
+2026-10-20,chokepoint8,Gibraltar Strait,27,838375,122,2758502,43,30
+2026-10-21,chokepoint8,Gibraltar Strait,26,1055308,129,2852228,39,33
+2026-10-22,chokepoint8,Gibraltar Strait,30,917520,133,3751542,42,38
+2026-10-23,chokepoint8,Gibraltar Strait,18,423201,92,2180136,29,23
+2026-10-24,chokepoint8,Gibraltar Strait,30,949383,116,2970175,40,27
+2026-10-25,chokepoint8,Gibraltar Strait,27,878355,103,2656173,26,27
+2026-10-26,chokepoint8,Gibraltar Strait,25,1456327,117,3918461,39,31
+2026-10-27,chokepoint8,Gibraltar Strait,29,966081,110,3544503,36,26
+2026-10-28,chokepoint8,Gibraltar Strait,32,1280493,141,4185171,40,33
+2026-10-29,chokepoint8,Gibraltar Strait,38,1256468,137,3227954,38,33
+2026-10-30,chokepoint8,Gibraltar Strait,32,1211298,139,3404906,51,32
+2026-10-31,chokepoint8,Gibraltar Strait,33,1049984,155,3504096,40,38
+2026-11-01,chokepoint8,Gibraltar Strait,33,1566188,122,3766318,34,28
+2026-11-02,chokepoint8,Gibraltar Strait,23,807488,132,3558492,46,31
+2026-11-03,chokepoint8,Gibraltar Strait,36,1515274,155,4548258,48,35
+2026-11-04,chokepoint8,Gibraltar Strait,32,1654992,145,4153112,48,32
+2026-11-05,chokepoint8,Gibraltar Strait,33,1504198,138,3562334,35,45
+2026-11-06,chokepoint8,Gibraltar Strait,34,1389989,121,3624655,40,23
+2026-11-07,chokepoint8,Gibraltar Strait,27,957483,127,3508683,37,32
+2026-11-08,chokepoint8,Gibraltar Strait,34,1385497,134,3797716,42,31
+2026-11-09,chokepoint8,Gibraltar Strait,34,1335855,127,3548515,29,36
+2026-11-10,chokepoint8,Gibraltar Strait,33,1318499,107,3557513,28,30
+2026-11-11,chokepoint8,Gibraltar Strait,27,889872,110,3536660,39,24
+2026-11-12,chokepoint8,Gibraltar Strait,28,941341,127,3161222,38,25
+2026-11-13,chokepoint8,Gibraltar Strait,28,1271550,139,4049710,46,34
+2026-11-14,chokepoint8,Gibraltar Strait,22,1062873,126,2941020,41,29
+2026-11-15,chokepoint8,Gibraltar Strait,28,1042640,130,2932352,41,24
+2026-11-16,chokepoint8,Gibraltar Strait,30,1015813,142,3346854,45,34
+2026-11-17,chokepoint8,Gibraltar Strait,31,1508741,136,3704070,38,38
+2026-11-18,chokepoint8,Gibraltar Strait,31,1009311,134,4246712,46,33
+2026-11-19,chokepoint8,Gibraltar Strait,26,739805,129,3406246,39,35
+2026-11-20,chokepoint8,Gibraltar Strait,29,1267921,94,2589539,32,21
+2026-11-21,chokepoint8,Gibraltar Strait,23,653529,109,2763614,32,32
+2026-11-22,chokepoint8,Gibraltar Strait,44,1186677,136,3054850,26,41
+2026-11-23,chokepoint8,Gibraltar Strait,34,1076038,147,4192072,34,48
+2026-11-24,chokepoint8,Gibraltar Strait,35,1310377,138,3644640,37,31
+2026-11-25,chokepoint8,Gibraltar Strait,22,1152445,125,3594249,45,31
+2026-11-26,chokepoint8,Gibraltar Strait,37,1216503,136,3246637,36,33
+2026-11-27,chokepoint8,Gibraltar Strait,39,1403815,133,3320238,39,25
+2026-11-28,chokepoint8,Gibraltar Strait,25,1037004,140,4045051,45,34
+2026-11-29,chokepoint8,Gibraltar Strait,41,1491813,132,3485381,36,25
 2019-01-01,chokepoint9,Dover Strait,10,520681,130,2460257,47,26
 2019-01-02,chokepoint9,Dover Strait,17,902435,133,2919672,43,33
 2019-01-03,chokepoint9,Dover Strait,17,628234,158,3298433,49,43
@@ -79743,3 +80877,45 @@ date,portid,portname,n_dry_bulk,capacity_dry_bulk,n_total,capacity,n_tanker,n_co
 2026-10-16,chokepoint9,Dover Strait,23,927218,146,2827267,46,26
 2026-10-17,chokepoint9,Dover Strait,26,1186625,191,3673056,64,41
 2026-10-18,chokepoint9,Dover Strait,21,348553,173,2828617,72,42
+2026-10-19,chokepoint9,Dover Strait,26,1127960,145,3378874,50,27
+2026-10-20,chokepoint9,Dover Strait,19,636434,148,3082730,45,34
+2026-10-21,chokepoint9,Dover Strait,23,879774,154,2928013,50,31
+2026-10-22,chokepoint9,Dover Strait,17,1537023,117,3121156,42,29
+2026-10-23,chokepoint9,Dover Strait,19,746520,109,2551842,40,26
+2026-10-24,chokepoint9,Dover Strait,23,865753,93,2600446,31,20
+2026-10-25,chokepoint9,Dover Strait,22,557481,135,3121331,52,28
+2026-10-26,chokepoint9,Dover Strait,25,659597,187,3869118,74,39
+2026-10-27,chokepoint9,Dover Strait,28,1130659,195,3959027,61,44
+2026-10-28,chokepoint9,Dover Strait,22,646162,158,2680451,54,26
+2026-10-29,chokepoint9,Dover Strait,33,1035652,207,3003876,72,41
+2026-10-30,chokepoint9,Dover Strait,35,1350899,167,3433016,60,21
+2026-10-31,chokepoint9,Dover Strait,33,1452050,183,4265300,54,44
+2026-11-01,chokepoint9,Dover Strait,35,1393328,195,4366345,68,42
+2026-11-02,chokepoint9,Dover Strait,36,1417220,161,2882398,45,27
+2026-11-03,chokepoint9,Dover Strait,23,979998,157,2923119,50,36
+2026-11-04,chokepoint9,Dover Strait,25,1052022,176,3733086,50,41
+2026-11-05,chokepoint9,Dover Strait,26,947522,171,3519171,54,42
+2026-11-06,chokepoint9,Dover Strait,28,2261033,193,5192612,57,40
+2026-11-07,chokepoint9,Dover Strait,29,1193692,215,4354114,69,49
+2026-11-08,chokepoint9,Dover Strait,25,1021899,168,3957173,59,37
+2026-11-09,chokepoint9,Dover Strait,13,378883,157,2865141,48,43
+2026-11-10,chokepoint9,Dover Strait,16,466635,150,2855607,61,29
+2026-11-11,chokepoint9,Dover Strait,20,621243,163,3000702,57,40
+2026-11-12,chokepoint9,Dover Strait,29,1664791,162,4046248,56,36
+2026-11-13,chokepoint9,Dover Strait,22,1043805,147,3075958,44,39
+2026-11-14,chokepoint9,Dover Strait,24,1018814,170,3921961,59,39
+2026-11-15,chokepoint9,Dover Strait,21,797058,164,3108318,53,41
+2026-11-16,chokepoint9,Dover Strait,20,1001428,148,3345220,52,30
+2026-11-17,chokepoint9,Dover Strait,20,582616,140,2705054,53,34
+2026-11-18,chokepoint9,Dover Strait,19,566565,132,2435092,55,25
+2026-11-19,chokepoint9,Dover Strait,18,639831,155,2684181,47,32
+2026-11-20,chokepoint9,Dover Strait,15,492710,142,2078569,49,35
+2026-11-21,chokepoint9,Dover Strait,13,397829,104,2037352,37,25
+2026-11-22,chokepoint9,Dover Strait,21,729045,209,4231039,73,49
+2026-11-23,chokepoint9,Dover Strait,38,1999623,220,5532323,82,45
+2026-11-24,chokepoint9,Dover Strait,25,1041160,159,3751468,64,30
+2026-11-25,chokepoint9,Dover Strait,31,1005275,168,3003514,59,26
+2026-11-26,chokepoint9,Dover Strait,30,1313709,176,3242683,60,33
+2026-11-27,chokepoint9,Dover Strait,39,1666443,196,4397273,63,49
+2026-11-28,chokepoint9,Dover Strait,14,521985,142,3089697,38,43
+2026-11-29,chokepoint9,Dover Strait,29,873037,157,2790944,43,39
