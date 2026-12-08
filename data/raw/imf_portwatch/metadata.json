@@ -5,9 +5,9 @@
   "source_url": "https://portwatch.imf.org/",
   "licence": "Free for non-commercial and research use under the IMF PortWatch terms of use; attribution required",
   "frequency": "daily (aggregated here to months and to global daily totals)",
-  "coverage": "2019-01-01 to 2026-11-27, 2071 ports, 28 chokepoints",
+  "coverage": "2019-01-01 to 2026-12-04, 2071 ports, 28 chokepoints",
   "units": "metric tons of cargo (import and export estimates), number of port calls, number of transits",
-  "retrieved_at": "2026-12-02T03:07:52Z",
+  "retrieved_at": "2026-12-08T18:32:25Z",
   "files": [
     "ports_database.csv",
     "chokepoints_database.csv",
@@ -18,9 +18,9 @@
   "sha256": {
     "ports_database.csv": "98a542d5225fa5897a52757d0fa6406ffe709fd74beac21fb6302617adc29e83",
     "chokepoints_database.csv": "84e1a58f3c0639dc6b647fd552bb567a4b74419e233440e02566a80568134c03",
-    "dry_bulk_monthly_by_country.csv": "c69d2aaa9fe4173df8b93e2434789efe22bdfe819783fc6763450f211ced6471",
-    "dry_bulk_daily_global.csv": "0a606b23dc439b5d59443deb55f8a3f989e52902c0f2d9a43185d2164d887352",
-    "chokepoints_daily.csv": "21c287cc275672eb51a5beaba3d808584a448ba1b691eb4cc436e71a46fcd5cf"
+    "dry_bulk_monthly_by_country.csv": "3ecdc79ad9f0be8812fcf976e82f330ba9dc39a54e7a15a4dd889dc8558c0314",
+    "dry_bulk_daily_global.csv": "b882964a42b291effc232df133fd04bc1b0a96361519bc3cb734ecc66baa3037",
+    "chokepoints_daily.csv": "40762a69daf8519a0d4ffb5907a1a15844414f58ceb112bb20d75d3ef7d9ca7b"
   },
   "limitations": [
     "Volumes are statistical estimates derived from AIS draught changes and vessel capacity, not customs data.",
@@ -37,7 +37,7 @@
       "PortWatch_ports_database": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_ports_database/FeatureServer/0/query",
       "PortWatch_chokepoints_database": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/PortWatch_chokepoints_database/FeatureServer/0/query"
     },
-    "monthly_rows": 17100,
-    "chokepoint_rows": 80920
+    "monthly_rows": 17280,
+    "chokepoint_rows": 81116
   }
 }

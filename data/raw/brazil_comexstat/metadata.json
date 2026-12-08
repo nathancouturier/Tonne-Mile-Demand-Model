@@ -5,15 +5,15 @@
   "source_url": "https://comexstat.mdic.gov.br/",
   "licence": "Open government data (Brazilian open data policy); attribution to MDIC/Comex Stat",
   "frequency": "monthly",
-  "coverage": "1997-01 to 2026-10 (last update 2026-11-06)",
+  "coverage": "1997-01 to 2026-11 (last update 2026-12-04)",
   "units": "kilograms (metricKG) and FOB US dollars (metricFOB)",
-  "retrieved_at": "2026-12-02T02:37:16Z",
+  "retrieved_at": "2026-12-08T18:32:13Z",
   "files": [
     "exports_by_country_heading.csv",
     "countries.json"
   ],
   "sha256": {
-    "exports_by_country_heading.csv": "8f25e29968f2836be9b6501a877e9d8615a2f8c3b6f53b7e15267c8383d6764b",
+    "exports_by_country_heading.csv": "8f98dc3def1dcec1fb7663aaacf41ad55cf802ba421e60718b1c3d84c0f3aa70",
     "countries.json": "49429db5e47f8199f5a921df4edd36686855b58d7008d925abdde3b35d3c7f94"
   },
   "limitations": [

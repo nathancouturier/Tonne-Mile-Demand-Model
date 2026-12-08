@@ -5,14 +5,14 @@
   "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_CLI,4.1/.M.LI...AA...H?startPeriod=2005-01&format=csvfilewithlabels",
   "licence": "OECD terms and conditions (free reuse with attribution, CC BY 4.0 for OECD data)",
   "frequency": "monthly",
-  "coverage": "2005-01 to 2026-10, 22 areas",
+  "coverage": "2005-01 to 2026-11, 22 areas",
   "units": "index, long-term average = 100",
-  "retrieved_at": "2026-12-02T02:36:48Z",
+  "retrieved_at": "2026-12-08T18:31:44Z",
   "files": [
     "cli_monthly.csv"
   ],
   "sha256": {
-    "cli_monthly.csv": "5860cce219009213cacdd3f8068a10bcf083b4738c009aff56ba0c3d3cc057e5"
+    "cli_monthly.csv": "9c200a9e2eddfb606c6d42e896114d28453d1c168c0a528881b9b8e3f61eb384"
   },
   "limitations": [
     "Recent months are revised as the cycle is re-estimated; each refresh stores the current vintage.",

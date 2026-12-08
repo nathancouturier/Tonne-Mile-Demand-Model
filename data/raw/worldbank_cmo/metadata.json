@@ -5,14 +5,14 @@
   "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0), as stated by the World Bank for its datasets",
   "frequency": "monthly",
-  "coverage": "1960-01 to 2026-10, nominal US dollars",
+  "coverage": "1960-01 to 2026-11, nominal US dollars",
   "units": "US dollars per metric ton (iron ore: per dry metric ton unit; Brent: per barrel; gas: per mmbtu)",
-  "retrieved_at": "2026-12-02T02:36:47Z",
+  "retrieved_at": "2026-12-08T18:31:42Z",
   "files": [
     "CMO-Historical-Data-Monthly.xlsx"
   ],
   "sha256": {
-    "CMO-Historical-Data-Monthly.xlsx": "3c8d9d8dbb48342fdbf24777c39a8ce8964cc2fd0958f72f6779e6e4ad99cde2"
+    "CMO-Historical-Data-Monthly.xlsx": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14"
   },
   "limitations": [
     "Prices are benchmark assessments, not transaction volumes.",
