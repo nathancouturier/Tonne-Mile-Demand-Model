@@ -5,16 +5,16 @@
   "source_url": "https://www.dallasfed.org/research/igrea",
   "licence": "Public research data of the Federal Reserve Bank of Dallas; cite Kilian (2009, 2019)",
   "frequency": "monthly",
-  "coverage": "1968-01 to 2026-10",
+  "coverage": "1968-01 to 2026-11",
   "units": "percent deviation of real (US CPI deflated) freight rates from a linear trend",
-  "retrieved_at": "2026-12-08T18:32:26Z",
+  "retrieved_at": "2026-12-16T02:27:48Z",
   "files": [
     "igrea.xlsx",
     "kilian_index_monthly.csv"
   ],
   "sha256": {
-    "igrea.xlsx": "e2b52c76f9af2ab2281e39af6b19e231d5096a5c1bc7d891bc5c1ded067ef0ea",
-    "kilian_index_monthly.csv": "2166b3136015b33f38206f4089c9458a7130924c85b196f99b00f50d70a2d9ee"
+    "igrea.xlsx": "d7cb37da8a963a2f5ec834521a270f82a3bc2eb803288b4c45e493f233d97820",
+    "kilian_index_monthly.csv": "bdb3c511f6477fe3e0732179c7a0058c2641c06e74c13a13d8a7452ed7690803"
   },
   "limitations": [
     "A real, detrended index of dry cargo single-voyage freight rates, not the Baltic Dry Index; the project converts it back to nominal terms with the US CPI and estimates the trend on the years where both series exist (2011 onward).",

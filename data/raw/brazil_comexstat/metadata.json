@@ -7,13 +7,13 @@
   "frequency": "monthly",
   "coverage": "1997-01 to 2026-11 (last update 2026-12-04)",
   "units": "kilograms (metricKG) and FOB US dollars (metricFOB)",
-  "retrieved_at": "2026-12-08T18:32:13Z",
+  "retrieved_at": "2026-12-16T02:23:44Z",
   "files": [
     "exports_by_country_heading.csv",
     "countries.json"
   ],
   "sha256": {
-    "exports_by_country_heading.csv": "8f98dc3def1dcec1fb7663aaacf41ad55cf802ba421e60718b1c3d84c0f3aa70",
+    "exports_by_country_heading.csv": "e67c2e9ea8c7f6adf441ed18b3420be49cd8567f06d406ffd05d2082e1deba0c",
     "countries.json": "49429db5e47f8199f5a921df4edd36686855b58d7008d925abdde3b35d3c7f94"
   },
   "limitations": [
