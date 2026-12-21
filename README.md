@@ -59,7 +59,7 @@ Sources that were investigated and not used: Stooq and other quote sites (bot pr
 <!-- results:start -->
 ## Results
 
-Panel: Dec 2012 to Sep 2025, 154 months, 271 routes. Built from data retrieved on 2026-11-17.
+Panel: Dec 2012 to Sep 2025, 154 months, 271 routes. Built from data retrieved on 2026-12-21.
 
 * Elasticity of the index to tonne-miles over effective fleet: 2.36 (Newey-West standard error 0.79); estimated on twelve-month changes, it explains 7% of the variance of twelve-month changes in the log index (Durbin-Watson 0.53).
 * Over rolling twelve-month windows the four physical forces leave about 91% of a typical move unexplained (mean residual 0.39 log points against a typical move of 0.43) and have the sign of the move 66% of the time.
@@ -68,7 +68,7 @@ Panel: Dec 2012 to Sep 2025, 154 months, 271 routes. Built from data retrieved o
 * Annual decomposition 1980 to 2025: elasticity 3.27 (standard error 0.71) on annual changes; the physical forces leave 87% of a typical annual move unexplained, 79% with the two price signals and 84% out of sample. Before 2011 the freight index is a proxy from the Kilian index of dry cargo freight rates, calibrated on the overlap (annual changes correlate at 0.994). Unit-value estimates are 7% of sea-route tonnes; each annual change rests on series at least 90% measured in both years, on average 84% of the year's sea-route tonnes (lowest 52%, in 1981).
 * Between the first and last twelve months of the panel, tonnes on the covered routes grew +28%, tonne-miles +30% (average haul +1.4%) and the bulk carrier fleet +48% to 1,057 million dwt.
 * Latest window (Sep 2024 to Sep 2025): the index moved -4 percent; contributions in log points were volume +0.05, haul -0.00, fleet -0.07, port time -0.01, oil signal -0.07, iron ore signal -0.14, residual +0.20 (total -0.04).
-* The three largest routes carry 48% of covered tonne-miles. Validation: 30 checks passed, 6 warnings, 1 failure.
+* The three largest routes carry 48% of covered tonne-miles. Validation: 31 checks passed, 6 warnings, 0 failures.
 
 | Episode | Window | Total | Volume | Haul | Fleet | Port time | Oil signal | Iron ore signal | Residual |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

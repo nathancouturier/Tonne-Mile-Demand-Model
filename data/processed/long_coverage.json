@@ -40,20 +40,20 @@
     2010
   ],
   "freight_calibration": {
-    "intercept": 3.0933617371783346,
-    "trend_per_month": -0.0018386949608282523,
-    "trend_per_year": -0.02206433952993903,
+    "intercept": 3.0942258653539003,
+    "trend_per_month": -0.0018328954518781963,
+    "trend_per_year": -0.021994745422538355,
     "overlap_months": 179,
     "overlap_window": [
       "2011-01",
       "2025-12"
     ],
-    "monthly_level_corr": 0.9472469018853592,
-    "monthly_change12_corr": 0.9378850974986205,
-    "annual_change_corr": 0.9938583855712357,
-    "annual_change_mean_abs_error": 0.03439342155291321,
-    "annual_change_max_abs_error": 0.10954756963424206,
-    "annual_level_mean_abs_log_error": 0.024989062306480625,
+    "monthly_level_corr": 0.9472469020128287,
+    "monthly_change12_corr": 0.9378850982649533,
+    "annual_change_corr": 0.9938583855810067,
+    "annual_change_mean_abs_error": 0.03439342128847619,
+    "annual_change_max_abs_error": 0.10954756833414514,
+    "annual_level_mean_abs_log_error": 0.02498906266616913,
     "first_bdi_year": 2011,
     "cpi_missing_months": [
       "2025-10"

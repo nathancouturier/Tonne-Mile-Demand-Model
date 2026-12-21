@@ -5743,6 +5743,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,AUS-BGD-grains,AUS,BGD,grains,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-BGD-grains,AUS,BGD,grains,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-08,AUS-BGD-grains,AUS,BGD,grains,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-BGD-grains,AUS,BGD,grains,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-BGD-grains,AUS,BGD,grains,62650.38,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-BRA-coal,AUS,BRA,coal,153.671,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-BRA-coal,AUS,BRA,coal,238.156,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-BRA-coal,AUS,BRA,coal,363.45,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -5938,11 +5940,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,AUS-BRA-coal,AUS,BRA,coal,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-02,AUS-BRA-coal,AUS,BRA,coal,390268.06,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-03,AUS-BRA-coal,AUS,BRA,coal,558373.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-04,AUS-BRA-coal,AUS,BRA,coal,557226.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-05,AUS-BRA-coal,AUS,BRA,coal,346442.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-04,AUS-BRA-coal,AUS,BRA,coal,559208.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-05,AUS-BRA-coal,AUS,BRA,coal,349936.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-06,AUS-BRA-coal,AUS,BRA,coal,312506.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-07,AUS-BRA-coal,AUS,BRA,coal,300122.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-08,AUS-BRA-coal,AUS,BRA,coal,403466.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-08,AUS-BRA-coal,AUS,BRA,coal,407771.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-BRA-coal,AUS,BRA,coal,373999.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-BRA-coal,AUS,BRA,coal,448670.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-CHN-coal,AUS,CHN,coal,3715.775,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-CHN-coal,AUS,CHN,coal,2355.7088,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-CHN-coal,AUS,CHN,coal,1980.2717,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -6138,11 +6142,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,AUS-CHN-coal,AUS,CHN,coal,5534099.8,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-02,AUS-CHN-coal,AUS,CHN,coal,3725774.71,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-03,AUS-CHN-coal,AUS,CHN,coal,3929316.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-04,AUS-CHN-coal,AUS,CHN,coal,4349487.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-05,AUS-CHN-coal,AUS,CHN,coal,6296511.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-06,AUS-CHN-coal,AUS,CHN,coal,8942423.16,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-04,AUS-CHN-coal,AUS,CHN,coal,4349933.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-05,AUS-CHN-coal,AUS,CHN,coal,6306141.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-06,AUS-CHN-coal,AUS,CHN,coal,8991926.16,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-07,AUS-CHN-coal,AUS,CHN,coal,6429246.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-08,AUS-CHN-coal,AUS,CHN,coal,8551117.54,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-08,AUS-CHN-coal,AUS,CHN,coal,8455716.62,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-CHN-coal,AUS,CHN,coal,9253873.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-CHN-coal,AUS,CHN,coal,9534129.46,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-CHN-grains,AUS,CHN,grains,91.89931,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-CHN-grains,AUS,CHN,grains,138.50285,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-CHN-grains,AUS,CHN,grains,85.556906,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -6342,7 +6348,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-05,AUS-CHN-grains,AUS,CHN,grains,1078030.11,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-06,AUS-CHN-grains,AUS,CHN,grains,1017867.2500000001,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-CHN-grains,AUS,CHN,grains,926827.49,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
-2026-08,AUS-CHN-grains,AUS,CHN,grains,850141.05,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-08,AUS-CHN-grains,AUS,CHN,grains,845181.05,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-CHN-grains,AUS,CHN,grains,537277.63,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-CHN-grains,AUS,CHN,grains,413378.63,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-CHN-iron_ore,AUS,CHN,iron_ore,23896.933848,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-02,AUS-CHN-iron_ore,AUS,CHN,iron_ore,21824.447673,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-03,AUS-CHN-iron_ore,AUS,CHN,iron_ore,20694.439589,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
@@ -6538,11 +6546,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,AUS-CHN-iron_ore,AUS,CHN,iron_ore,69042027.38,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-02,AUS-CHN-iron_ore,AUS,CHN,iron_ore,54318038.31,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-03,AUS-CHN-iron_ore,AUS,CHN,iron_ore,62052021.06,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-04,AUS-CHN-iron_ore,AUS,CHN,iron_ore,66074393.07,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-05,AUS-CHN-iron_ore,AUS,CHN,iron_ore,72398653.21,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-06,AUS-CHN-iron_ore,AUS,CHN,iron_ore,72512341.82,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-07,AUS-CHN-iron_ore,AUS,CHN,iron_ore,63851731.77,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-08,AUS-CHN-iron_ore,AUS,CHN,iron_ore,66978893.19,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-04,AUS-CHN-iron_ore,AUS,CHN,iron_ore,65945274.15,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-05,AUS-CHN-iron_ore,AUS,CHN,iron_ore,72321319.48,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-06,AUS-CHN-iron_ore,AUS,CHN,iron_ore,72422054.11,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-07,AUS-CHN-iron_ore,AUS,CHN,iron_ore,63760799.9,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-08,AUS-CHN-iron_ore,AUS,CHN,iron_ore,66145461.57,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-09,AUS-CHN-iron_ore,AUS,CHN,iron_ore,70005103.74,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-10,AUS-CHN-iron_ore,AUS,CHN,iron_ore,68506204.97,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-01,AUS-GBR-iron_ore,AUS,GBR,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-02,AUS-GBR-iron_ore,AUS,GBR,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-03,AUS-GBR-iron_ore,AUS,GBR,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
@@ -6743,6 +6753,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,AUS-GBR-iron_ore,AUS,GBR,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-07,AUS-GBR-iron_ore,AUS,GBR,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-08,AUS-GBR-iron_ore,AUS,GBR,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-09,AUS-GBR-iron_ore,AUS,GBR,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-10,AUS-GBR-iron_ore,AUS,GBR,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-01,AUS-IDN-grains,AUS,IDN,grains,249.49938500000002,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-IDN-grains,AUS,IDN,grains,237.20443,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-IDN-grains,AUS,IDN,grains,377.21362,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -6942,7 +6954,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-05,AUS-IDN-grains,AUS,IDN,grains,428343.32,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-06,AUS-IDN-grains,AUS,IDN,grains,244583.75,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-IDN-grains,AUS,IDN,grains,289339.33,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
-2026-08,AUS-IDN-grains,AUS,IDN,grains,234720.36,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-08,AUS-IDN-grains,AUS,IDN,grains,176572.08,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-IDN-grains,AUS,IDN,grains,258939.09,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-IDN-grains,AUS,IDN,grains,281075.96,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-IND-coal,AUS,IND,coal,2640.525,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-IND-coal,AUS,IND,coal,2093.335,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-IND-coal,AUS,IND,coal,2126.379,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -7138,11 +7152,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,AUS-IND-coal,AUS,IND,coal,2721466.95,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-02,AUS-IND-coal,AUS,IND,coal,3502186.25,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-03,AUS-IND-coal,AUS,IND,coal,3063474.25,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-04,AUS-IND-coal,AUS,IND,coal,4187589.71,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-05,AUS-IND-coal,AUS,IND,coal,3176013.48,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-06,AUS-IND-coal,AUS,IND,coal,3815082.88,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-07,AUS-IND-coal,AUS,IND,coal,2171752.94,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-08,AUS-IND-coal,AUS,IND,coal,3910000.73,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-04,AUS-IND-coal,AUS,IND,coal,4225357.71,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-05,AUS-IND-coal,AUS,IND,coal,3218622.48,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-06,AUS-IND-coal,AUS,IND,coal,3879075.88,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-07,AUS-IND-coal,AUS,IND,coal,2171752.84,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-08,AUS-IND-coal,AUS,IND,coal,3906699.73,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-IND-coal,AUS,IND,coal,2533811.86,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-IND-coal,AUS,IND,coal,2795596.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-IND-iron_ore,AUS,IND,iron_ore,165.53,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-02,AUS-IND-iron_ore,AUS,IND,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-03,AUS-IND-iron_ore,AUS,IND,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
@@ -7342,7 +7358,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-05,AUS-IND-iron_ore,AUS,IND,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-06,AUS-IND-iron_ore,AUS,IND,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-07,AUS-IND-iron_ore,AUS,IND,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-08,AUS-IND-iron_ore,AUS,IND,iron_ore,380000.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-08,AUS-IND-iron_ore,AUS,IND,iron_ore,383422.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-09,AUS-IND-iron_ore,AUS,IND,iron_ore,562278.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-10,AUS-IND-iron_ore,AUS,IND,iron_ore,569552.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-01,AUS-JPN-coal,AUS,JPN,coal,10154.831,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-JPN-coal,AUS,JPN,coal,8946.297,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-JPN-coal,AUS,JPN,coal,7707.779,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -7538,11 +7556,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,AUS-JPN-coal,AUS,JPN,coal,9783903.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-02,AUS-JPN-coal,AUS,JPN,coal,7875420.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-03,AUS-JPN-coal,AUS,JPN,coal,7949727.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-04,AUS-JPN-coal,AUS,JPN,coal,6488981.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-05,AUS-JPN-coal,AUS,JPN,coal,8524896.51,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-06,AUS-JPN-coal,AUS,JPN,coal,10382988.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-07,AUS-JPN-coal,AUS,JPN,coal,9192773.93,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-08,AUS-JPN-coal,AUS,JPN,coal,9602320.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-04,AUS-JPN-coal,AUS,JPN,coal,6509897.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-05,AUS-JPN-coal,AUS,JPN,coal,8536129.51,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-06,AUS-JPN-coal,AUS,JPN,coal,10404064.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-07,AUS-JPN-coal,AUS,JPN,coal,9188142.93,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-08,AUS-JPN-coal,AUS,JPN,coal,9704391.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-JPN-coal,AUS,JPN,coal,8008986.77,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-JPN-coal,AUS,JPN,coal,7897733.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-JPN-grains,AUS,JPN,grains,120.77772,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-JPN-grains,AUS,JPN,grains,59.110200000000006,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-JPN-grains,AUS,JPN,grains,53.93796,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -7743,6 +7763,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,AUS-JPN-grains,AUS,JPN,grains,139890.83000000002,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-JPN-grains,AUS,JPN,grains,205867.37,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-08,AUS-JPN-grains,AUS,JPN,grains,169880.75,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-JPN-grains,AUS,JPN,grains,99694.05,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-JPN-grains,AUS,JPN,grains,105194.6,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-JPN-iron_ore,AUS,JPN,iron_ore,6030.6,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-02,AUS-JPN-iron_ore,AUS,JPN,iron_ore,6138.857,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-03,AUS-JPN-iron_ore,AUS,JPN,iron_ore,8299.211,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
@@ -7938,11 +7960,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,AUS-JPN-iron_ore,AUS,JPN,iron_ore,3511682.5,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-02,AUS-JPN-iron_ore,AUS,JPN,iron_ore,2766496.9,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-03,AUS-JPN-iron_ore,AUS,JPN,iron_ore,3788600.23,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-04,AUS-JPN-iron_ore,AUS,JPN,iron_ore,4920462.33,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-04,AUS-JPN-iron_ore,AUS,JPN,iron_ore,4923135.83,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-05,AUS-JPN-iron_ore,AUS,JPN,iron_ore,4714050.36,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-06,AUS-JPN-iron_ore,AUS,JPN,iron_ore,4884918.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-06,AUS-JPN-iron_ore,AUS,JPN,iron_ore,4886053.03,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-07,AUS-JPN-iron_ore,AUS,JPN,iron_ore,3642925.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-08,AUS-JPN-iron_ore,AUS,JPN,iron_ore,4079175.15,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-08,AUS-JPN-iron_ore,AUS,JPN,iron_ore,4093659.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-09,AUS-JPN-iron_ore,AUS,JPN,iron_ore,4386171.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-10,AUS-JPN-iron_ore,AUS,JPN,iron_ore,4829613.19,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-01,AUS-KOR-coal,AUS,KOR,coal,3488.24,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-KOR-coal,AUS,KOR,coal,2835.425,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-KOR-coal,AUS,KOR,coal,3473.992,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -8138,11 +8162,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,AUS-KOR-coal,AUS,KOR,coal,2947265.12,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-02,AUS-KOR-coal,AUS,KOR,coal,2881261.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-03,AUS-KOR-coal,AUS,KOR,coal,2976011.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-04,AUS-KOR-coal,AUS,KOR,coal,3603872.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-05,AUS-KOR-coal,AUS,KOR,coal,3926467.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-06,AUS-KOR-coal,AUS,KOR,coal,3928880.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-04,AUS-KOR-coal,AUS,KOR,coal,3621132.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-05,AUS-KOR-coal,AUS,KOR,coal,3938041.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-06,AUS-KOR-coal,AUS,KOR,coal,3947223.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-07,AUS-KOR-coal,AUS,KOR,coal,3537532.66,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-08,AUS-KOR-coal,AUS,KOR,coal,3121610.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-08,AUS-KOR-coal,AUS,KOR,coal,2987578.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-KOR-coal,AUS,KOR,coal,3321961.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-KOR-coal,AUS,KOR,coal,4306431.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-KOR-grains,AUS,KOR,grains,26.111159999999998,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-KOR-grains,AUS,KOR,grains,119.58292,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-KOR-grains,AUS,KOR,grains,64.94074,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -8343,6 +8369,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,AUS-KOR-grains,AUS,KOR,grains,93239.88,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-KOR-grains,AUS,KOR,grains,201882.81,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-08,AUS-KOR-grains,AUS,KOR,grains,46373.67,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-KOR-grains,AUS,KOR,grains,126050.09,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-KOR-grains,AUS,KOR,grains,111061.86,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-KOR-iron_ore,AUS,KOR,iron_ore,3706.898,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-02,AUS-KOR-iron_ore,AUS,KOR,iron_ore,2725.18,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-03,AUS-KOR-iron_ore,AUS,KOR,iron_ore,3977.511,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
@@ -8538,11 +8566,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,AUS-KOR-iron_ore,AUS,KOR,iron_ore,4692268.99,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-02,AUS-KOR-iron_ore,AUS,KOR,iron_ore,4151684.6,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-03,AUS-KOR-iron_ore,AUS,KOR,iron_ore,4641881.89,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-04,AUS-KOR-iron_ore,AUS,KOR,iron_ore,4434692.35,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-05,AUS-KOR-iron_ore,AUS,KOR,iron_ore,4685105.64,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-06,AUS-KOR-iron_ore,AUS,KOR,iron_ore,4633748.84,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-07,AUS-KOR-iron_ore,AUS,KOR,iron_ore,3336464.44,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-08,AUS-KOR-iron_ore,AUS,KOR,iron_ore,5095583.68,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-04,AUS-KOR-iron_ore,AUS,KOR,iron_ore,4426428.12,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-05,AUS-KOR-iron_ore,AUS,KOR,iron_ore,4650865.32,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-06,AUS-KOR-iron_ore,AUS,KOR,iron_ore,4577845.29,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-07,AUS-KOR-iron_ore,AUS,KOR,iron_ore,3290262.51,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-08,AUS-KOR-iron_ore,AUS,KOR,iron_ore,5022490.8,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-09,AUS-KOR-iron_ore,AUS,KOR,iron_ore,3998001.36,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-10,AUS-KOR-iron_ore,AUS,KOR,iron_ore,4329461.52,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-01,AUS-MYS-coal,AUS,MYS,coal,139.174,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-MYS-coal,AUS,MYS,coal,71.59488499999999,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-MYS-coal,AUS,MYS,coal,141.569,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -8742,7 +8772,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-05,AUS-MYS-coal,AUS,MYS,coal,371861.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-06,AUS-MYS-coal,AUS,MYS,coal,617975.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-07,AUS-MYS-coal,AUS,MYS,coal,615332.63,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-08,AUS-MYS-coal,AUS,MYS,coal,616819.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-08,AUS-MYS-coal,AUS,MYS,coal,632621.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-MYS-coal,AUS,MYS,coal,628595.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-MYS-coal,AUS,MYS,coal,694266.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-MYS-grains,AUS,MYS,grains,72.61108,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-MYS-grains,AUS,MYS,grains,55.79179,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-MYS-grains,AUS,MYS,grains,75.12494000000001,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -8942,7 +8974,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-05,AUS-MYS-grains,AUS,MYS,grains,22276.890000000003,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-06,AUS-MYS-grains,AUS,MYS,grains,147181.80000000002,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-MYS-grains,AUS,MYS,grains,81229.70000000001,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
-2026-08,AUS-MYS-grains,AUS,MYS,grains,86450.03,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-08,AUS-MYS-grains,AUS,MYS,grains,85734.32999999999,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-MYS-grains,AUS,MYS,grains,133007.81,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-MYS-grains,AUS,MYS,grains,85323.53,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-NLD-coal,AUS,NLD,coal,304.433125,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-NLD-coal,AUS,NLD,coal,327.747125,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-NLD-coal,AUS,NLD,coal,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -9139,10 +9173,12 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-02,AUS-NLD-coal,AUS,NLD,coal,527865.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-03,AUS-NLD-coal,AUS,NLD,coal,730595.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-04,AUS-NLD-coal,AUS,NLD,coal,1098318.65,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-05,AUS-NLD-coal,AUS,NLD,coal,946165.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-06,AUS-NLD-coal,AUS,NLD,coal,857992.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-05,AUS-NLD-coal,AUS,NLD,coal,962029.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-06,AUS-NLD-coal,AUS,NLD,coal,869208.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-07,AUS-NLD-coal,AUS,NLD,coal,682579.9,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-08,AUS-NLD-coal,AUS,NLD,coal,685650.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-08,AUS-NLD-coal,AUS,NLD,coal,615056.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-NLD-coal,AUS,NLD,coal,721531.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-NLD-coal,AUS,NLD,coal,476875.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-NLD-iron_ore,AUS,NLD,iron_ore,324.267,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-02,AUS-NLD-iron_ore,AUS,NLD,iron_ore,157.187,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-03,AUS-NLD-iron_ore,AUS,NLD,iron_ore,171.759,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
@@ -9343,6 +9379,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,AUS-NLD-iron_ore,AUS,NLD,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-07,AUS-NLD-iron_ore,AUS,NLD,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-08,AUS-NLD-iron_ore,AUS,NLD,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-09,AUS-NLD-iron_ore,AUS,NLD,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-10,AUS-NLD-iron_ore,AUS,NLD,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-01,AUS-PHL-coal,AUS,PHL,coal,0.017,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-PHL-coal,AUS,PHL,coal,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-PHL-coal,AUS,PHL,coal,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -9543,6 +9581,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,AUS-PHL-coal,AUS,PHL,coal,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-07,AUS-PHL-coal,AUS,PHL,coal,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-08,AUS-PHL-coal,AUS,PHL,coal,63219.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-PHL-coal,AUS,PHL,coal,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-PHL-coal,AUS,PHL,coal,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-PHL-grains,AUS,PHL,grains,0.72167,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-PHL-grains,AUS,PHL,grains,4.061075,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-PHL-grains,AUS,PHL,grains,44.5768,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -9742,7 +9782,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-05,AUS-PHL-grains,AUS,PHL,grains,482164.53,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-06,AUS-PHL-grains,AUS,PHL,grains,249018.32,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-PHL-grains,AUS,PHL,grains,550265.4,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
-2026-08,AUS-PHL-grains,AUS,PHL,grains,355735.17000000004,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-08,AUS-PHL-grains,AUS,PHL,grains,355342.15,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-PHL-grains,AUS,PHL,grains,297198.48,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-PHL-grains,AUS,PHL,grains,365710.69,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-SAU-grains,AUS,SAU,grains,0.527,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-SAU-grains,AUS,SAU,grains,2.0518,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-SAU-grains,AUS,SAU,grains,1.635,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -9943,6 +9985,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,AUS-SAU-grains,AUS,SAU,grains,33050.72,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-SAU-grains,AUS,SAU,grains,51.3,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-08,AUS-SAU-grains,AUS,SAU,grains,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-SAU-grains,AUS,SAU,grains,125.26,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-SAU-grains,AUS,SAU,grains,646.54,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-SGP-grains,AUS,SGP,grains,1.5013299999999998,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-SGP-grains,AUS,SGP,grains,2.50025,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-SGP-grains,AUS,SGP,grains,2.02025,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -10142,7 +10186,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-05,AUS-SGP-grains,AUS,SGP,grains,24468.940000000002,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-06,AUS-SGP-grains,AUS,SGP,grains,3761.06,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-SGP-grains,AUS,SGP,grains,21231.968,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
-2026-08,AUS-SGP-grains,AUS,SGP,grains,3966.119,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-08,AUS-SGP-grains,AUS,SGP,grains,3965.559,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-SGP-grains,AUS,SGP,grains,2592.9900000000002,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-SGP-grains,AUS,SGP,grains,22833.9,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-THA-coal,AUS,THA,coal,0.01678,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-THA-coal,AUS,THA,coal,270.665,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-THA-coal,AUS,THA,coal,375.021,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -10343,6 +10389,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,AUS-THA-coal,AUS,THA,coal,450300.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-07,AUS-THA-coal,AUS,THA,coal,438713.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-08,AUS-THA-coal,AUS,THA,coal,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-THA-coal,AUS,THA,coal,590502.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-THA-coal,AUS,THA,coal,141596.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-THA-grains,AUS,THA,grains,51.673485,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-THA-grains,AUS,THA,grains,46.547718,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-THA-grains,AUS,THA,grains,90.17376,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -10543,6 +10591,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,AUS-THA-grains,AUS,THA,grains,77685.28,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-THA-grains,AUS,THA,grains,145674.41999999998,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-08,AUS-THA-grains,AUS,THA,grains,135962.22999999998,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-THA-grains,AUS,THA,grains,12055.68,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-THA-grains,AUS,THA,grains,26939.06,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-TWN-coal,AUS,TWN,coal,2052.442,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-TWN-coal,AUS,TWN,coal,2144.478,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-TWN-coal,AUS,TWN,coal,2056.18,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -10738,11 +10788,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,AUS-TWN-coal,AUS,TWN,coal,2104766.19,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-02,AUS-TWN-coal,AUS,TWN,coal,1729179.07,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-03,AUS-TWN-coal,AUS,TWN,coal,2525933.17,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-04,AUS-TWN-coal,AUS,TWN,coal,3194942.25,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-05,AUS-TWN-coal,AUS,TWN,coal,2815080.2,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-06,AUS-TWN-coal,AUS,TWN,coal,2231914.7,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-07,AUS-TWN-coal,AUS,TWN,coal,2086643.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-08,AUS-TWN-coal,AUS,TWN,coal,2526721.23,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-04,AUS-TWN-coal,AUS,TWN,coal,3197219.25,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-05,AUS-TWN-coal,AUS,TWN,coal,2817638.2,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-06,AUS-TWN-coal,AUS,TWN,coal,2245338.7,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-07,AUS-TWN-coal,AUS,TWN,coal,2086155.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-08,AUS-TWN-coal,AUS,TWN,coal,2529506.23,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-TWN-coal,AUS,TWN,coal,1708726.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-TWN-coal,AUS,TWN,coal,2839980.58,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-TWN-iron_ore,AUS,TWN,iron_ore,946.887,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-02,AUS-TWN-iron_ore,AUS,TWN,iron_ore,794.622,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-03,AUS-TWN-iron_ore,AUS,TWN,iron_ore,1080.832,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
@@ -10942,7 +10994,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-05,AUS-TWN-iron_ore,AUS,TWN,iron_ore,746769.51,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-06,AUS-TWN-iron_ore,AUS,TWN,iron_ore,1170344.14,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-07,AUS-TWN-iron_ore,AUS,TWN,iron_ore,1008327.72,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-08,AUS-TWN-iron_ore,AUS,TWN,iron_ore,1175490.48,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-08,AUS-TWN-iron_ore,AUS,TWN,iron_ore,1181504.18,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-09,AUS-TWN-iron_ore,AUS,TWN,iron_ore,1038983.66,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-10,AUS-TWN-iron_ore,AUS,TWN,iron_ore,900874.28,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-01,AUS-VNM-coal,AUS,VNM,coal,30.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-02,AUS-VNM-coal,AUS,VNM,coal,40.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-03,AUS-VNM-coal,AUS,VNM,coal,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
@@ -11138,11 +11192,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,AUS-VNM-coal,AUS,VNM,coal,1579989.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-02,AUS-VNM-coal,AUS,VNM,coal,1583236.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2026-03,AUS-VNM-coal,AUS,VNM,coal,1673971.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-04,AUS-VNM-coal,AUS,VNM,coal,2571423.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-05,AUS-VNM-coal,AUS,VNM,coal,2243968.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-06,AUS-VNM-coal,AUS,VNM,coal,2129502.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-07,AUS-VNM-coal,AUS,VNM,coal,1588072.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
-2026-08,AUS-VNM-coal,AUS,VNM,coal,1396953.24,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-04,AUS-VNM-coal,AUS,VNM,coal,2586219.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-05,AUS-VNM-coal,AUS,VNM,coal,2270720.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-06,AUS-VNM-coal,AUS,VNM,coal,2155698.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-07,AUS-VNM-coal,AUS,VNM,coal,1593378.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-08,AUS-VNM-coal,AUS,VNM,coal,1417013.24,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-09,AUS-VNM-coal,AUS,VNM,coal,958789.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
+2026-10,AUS-VNM-coal,AUS,VNM,coal,889698.0,"UN Comtrade, reporter AUS (X)",AUS_X_coal,0.0,False,reported
 2010-01,AUS-VNM-grains,AUS,VNM,grains,137.2322,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-VNM-grains,AUS,VNM,grains,32.704089,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-VNM-grains,AUS,VNM,grains,197.334225,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -11342,7 +11398,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-05,AUS-VNM-grains,AUS,VNM,grains,176026.21,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-06,AUS-VNM-grains,AUS,VNM,grains,130004.18000000001,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-VNM-grains,AUS,VNM,grains,84907.11,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
-2026-08,AUS-VNM-grains,AUS,VNM,grains,107081.79000000001,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-08,AUS-VNM-grains,AUS,VNM,grains,104058.59,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-VNM-grains,AUS,VNM,grains,139764.68,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-VNM-grains,AUS,VNM,grains,85083.68,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-01,AUS-VNM-iron_ore,AUS,VNM,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-02,AUS-VNM-iron_ore,AUS,VNM,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-03,AUS-VNM-iron_ore,AUS,VNM,iron_ore,0.0,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
@@ -11539,10 +11597,12 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-02,AUS-VNM-iron_ore,AUS,VNM,iron_ore,1071989.39,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-03,AUS-VNM-iron_ore,AUS,VNM,iron_ore,946919.7,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-04,AUS-VNM-iron_ore,AUS,VNM,iron_ore,800303.1,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-05,AUS-VNM-iron_ore,AUS,VNM,iron_ore,1306494.36,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-05,AUS-VNM-iron_ore,AUS,VNM,iron_ore,1303515.71,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-06,AUS-VNM-iron_ore,AUS,VNM,iron_ore,805348.37,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2026-07,AUS-VNM-iron_ore,AUS,VNM,iron_ore,866055.34,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
-2026-08,AUS-VNM-iron_ore,AUS,VNM,iron_ore,965727.62,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-08,AUS-VNM-iron_ore,AUS,VNM,iron_ore,889627.87,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-09,AUS-VNM-iron_ore,AUS,VNM,iron_ore,1036793.52,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
+2026-10,AUS-VNM-iron_ore,AUS,VNM,iron_ore,784105.11,"UN Comtrade, reporter AUS (X)",AUS_X_iron_ore,0.0,False,reported
 2010-01,AUS-YEM-grains,AUS,YEM,grains,143.27909,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-02,AUS-YEM-grains,AUS,YEM,grains,97.47648,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2010-03,AUS-YEM-grains,AUS,YEM,grains,3.28346,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
@@ -11743,6 +11803,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,AUS-YEM-grains,AUS,YEM,grains,53650.0,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-07,AUS-YEM-grains,AUS,YEM,grains,161623.91,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 2026-08,AUS-YEM-grains,AUS,YEM,grains,215391.0,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-09,AUS-YEM-grains,AUS,YEM,grains,107000.0,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
+2026-10,AUS-YEM-grains,AUS,YEM,grains,78340.0,"UN Comtrade, reporter AUS (X)",AUS_X_grains,0.0,False,reported
 1997-01,BRA-ARE-grains,BRA,ARE,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-ARE-grains,BRA,ARE,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-ARE-grains,BRA,ARE,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -12101,6 +12163,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-ARE-grains,BRA,ARE,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-ARE-grains,BRA,ARE,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-ARE-grains,BRA,ARE,grains,0.026,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-ARE-grains,BRA,ARE,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-ARE-iron_ore,BRA,ARE,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-ARE-iron_ore,BRA,ARE,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-ARE-iron_ore,BRA,ARE,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -12459,6 +12522,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-ARE-iron_ore,BRA,ARE,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-ARE-iron_ore,BRA,ARE,iron_ore,182631.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-ARE-iron_ore,BRA,ARE,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-ARE-iron_ore,BRA,ARE,iron_ore,0.05,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-BGD-grains,BRA,BGD,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-BGD-grains,BRA,BGD,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-BGD-grains,BRA,BGD,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -12817,6 +12881,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-BGD-grains,BRA,BGD,grains,102969.501,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-BGD-grains,BRA,BGD,grains,59089.24,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-BGD-grains,BRA,BGD,grains,108163.737,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-BGD-grains,BRA,BGD,grains,397695.24,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-BHR-iron_ore,BRA,BHR,iron_ore,428043.04,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-BHR-iron_ore,BRA,BHR,iron_ore,246606.92,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-BHR-iron_ore,BRA,BHR,iron_ore,83248.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -13175,6 +13240,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-BHR-iron_ore,BRA,BHR,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-BHR-iron_ore,BRA,BHR,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-BHR-iron_ore,BRA,BHR,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-BHR-iron_ore,BRA,BHR,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-CHN-grains,BRA,CHN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-CHN-grains,BRA,CHN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-CHN-grains,BRA,CHN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -13532,7 +13598,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,BRA-CHN-grains,BRA,CHN,grains,9496296.865,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-08,BRA-CHN-grains,BRA,CHN,grains,7376287.445,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-CHN-grains,BRA,CHN,grains,5530677.524,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
-2026-10,BRA-CHN-grains,BRA,CHN,grains,4448954.637999999,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-10,BRA-CHN-grains,BRA,CHN,grains,4473827.392,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-CHN-grains,BRA,CHN,grains,2813873.353,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-CHN-iron_ore,BRA,CHN,iron_ore,493309.859,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-CHN-iron_ore,BRA,CHN,iron_ore,721383.291,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-CHN-iron_ore,BRA,CHN,iron_ore,1206656.931,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -13891,6 +13958,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-CHN-iron_ore,BRA,CHN,iron_ore,27675719.734,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-CHN-iron_ore,BRA,CHN,iron_ore,24898246.47,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-CHN-iron_ore,BRA,CHN,iron_ore,24972585.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-CHN-iron_ore,BRA,CHN,iron_ore,23543740.423,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-COL-grains,BRA,COL,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-COL-grains,BRA,COL,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-COL-grains,BRA,COL,grains,1.21,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -14249,6 +14317,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-COL-grains,BRA,COL,grains,200.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-COL-grains,BRA,COL,grains,200.4,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-COL-grains,BRA,COL,grains,250.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-COL-grains,BRA,COL,grains,444.731,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-DEU-grains,BRA,DEU,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-DEU-grains,BRA,DEU,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-DEU-grains,BRA,DEU,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -14607,6 +14676,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-DEU-grains,BRA,DEU,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-DEU-grains,BRA,DEU,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-DEU-grains,BRA,DEU,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-DEU-grains,BRA,DEU,grains,0.168,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-DEU-iron_ore,BRA,DEU,iron_ore,1459007.36,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-DEU-iron_ore,BRA,DEU,iron_ore,1644203.005,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-DEU-iron_ore,BRA,DEU,iron_ore,1292073.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -14965,6 +15035,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-DEU-iron_ore,BRA,DEU,iron_ore,0.96,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-DEU-iron_ore,BRA,DEU,iron_ore,3.025,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-DEU-iron_ore,BRA,DEU,iron_ore,68038.222,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-DEU-iron_ore,BRA,DEU,iron_ore,0.001,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-DZA-grains,BRA,DZA,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-DZA-grains,BRA,DZA,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-DZA-grains,BRA,DZA,grains,15000.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -15323,6 +15394,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-DZA-grains,BRA,DZA,grains,88146.461,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-DZA-grains,BRA,DZA,grains,265823.213,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-DZA-grains,BRA,DZA,grains,356593.432,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-DZA-grains,BRA,DZA,grains,555972.207,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-EGY-grains,BRA,EGY,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-EGY-grains,BRA,EGY,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-EGY-grains,BRA,EGY,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -15680,7 +15752,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,BRA-EGY-grains,BRA,EGY,grains,758588.6030000001,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-08,BRA-EGY-grains,BRA,EGY,grains,1358281.821,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-EGY-grains,BRA,EGY,grains,878384.775,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
-2026-10,BRA-EGY-grains,BRA,EGY,grains,683845.457,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-10,BRA-EGY-grains,BRA,EGY,grains,683845.438,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-EGY-grains,BRA,EGY,grains,950985.512,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-ESP-grains,BRA,ESP,grains,13730.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-ESP-grains,BRA,ESP,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-ESP-grains,BRA,ESP,grains,77666.67,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -16038,7 +16111,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,BRA-ESP-grains,BRA,ESP,grains,617913.0900000001,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-08,BRA-ESP-grains,BRA,ESP,grains,876129.0830000001,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-ESP-grains,BRA,ESP,grains,882807.783,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
-2026-10,BRA-ESP-grains,BRA,ESP,grains,845325.0190000001,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-10,BRA-ESP-grains,BRA,ESP,grains,845325.0179999999,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-ESP-grains,BRA,ESP,grains,792645.8470000001,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-FRA-iron_ore,BRA,FRA,iron_ore,699940.176,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-FRA-iron_ore,BRA,FRA,iron_ore,638097.547,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-FRA-iron_ore,BRA,FRA,iron_ore,570769.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -16397,6 +16471,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-FRA-iron_ore,BRA,FRA,iron_ore,0.255,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-FRA-iron_ore,BRA,FRA,iron_ore,80226.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-FRA-iron_ore,BRA,FRA,iron_ore,80600.67,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-FRA-iron_ore,BRA,FRA,iron_ore,52282.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-GBR-grains,BRA,GBR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-GBR-grains,BRA,GBR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-GBR-grains,BRA,GBR,grains,30735.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -16755,6 +16830,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-GBR-grains,BRA,GBR,grains,167128.508,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-GBR-grains,BRA,GBR,grains,85862.542,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-GBR-grains,BRA,GBR,grains,179993.698,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-GBR-grains,BRA,GBR,grains,10000.194,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-GBR-iron_ore,BRA,GBR,iron_ore,98587.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-GBR-iron_ore,BRA,GBR,iron_ore,139191.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-GBR-iron_ore,BRA,GBR,iron_ore,339907.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -17113,6 +17189,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-GBR-iron_ore,BRA,GBR,iron_ore,33075.47,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-GBR-iron_ore,BRA,GBR,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-GBR-iron_ore,BRA,GBR,iron_ore,72000.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-GBR-iron_ore,BRA,GBR,iron_ore,386242.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-IDN-grains,BRA,IDN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-IDN-grains,BRA,IDN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-IDN-grains,BRA,IDN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -17471,6 +17548,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-IDN-grains,BRA,IDN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-IDN-grains,BRA,IDN,grains,156.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-IDN-grains,BRA,IDN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-IDN-grains,BRA,IDN,grains,65845.716,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-IRN-grains,BRA,IRN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-IRN-grains,BRA,IRN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-IRN-grains,BRA,IRN,grains,8580.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -17828,7 +17906,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,BRA-IRN-grains,BRA,IRN,grains,457144.469,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-08,BRA-IRN-grains,BRA,IRN,grains,426985.597,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-IRN-grains,BRA,IRN,grains,1057311.1970000002,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
-2026-10,BRA-IRN-grains,BRA,IRN,grains,1195792.083,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-10,BRA-IRN-grains,BRA,IRN,grains,1266610.2510000002,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-IRN-grains,BRA,IRN,grains,1141293.169,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-ITA-grains,BRA,ITA,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-ITA-grains,BRA,ITA,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-ITA-grains,BRA,ITA,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -18187,6 +18266,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-ITA-grains,BRA,ITA,grains,171226.50699999998,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-ITA-grains,BRA,ITA,grains,290622.938,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-ITA-grains,BRA,ITA,grains,199904.483,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-ITA-grains,BRA,ITA,grains,55103.299,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-ITA-iron_ore,BRA,ITA,iron_ore,461319.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-ITA-iron_ore,BRA,ITA,iron_ore,750543.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-ITA-iron_ore,BRA,ITA,iron_ore,851604.696,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -18545,6 +18625,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-ITA-iron_ore,BRA,ITA,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-ITA-iron_ore,BRA,ITA,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-ITA-iron_ore,BRA,ITA,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-ITA-iron_ore,BRA,ITA,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-JPN-grains,BRA,JPN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-JPN-grains,BRA,JPN,grains,0.252,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-JPN-grains,BRA,JPN,grains,2.186,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -18903,6 +18984,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-JPN-grains,BRA,JPN,grains,52194.274,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-JPN-grains,BRA,JPN,grains,384014.392,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-JPN-grains,BRA,JPN,grains,553497.694,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-JPN-grains,BRA,JPN,grains,234699.76,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-JPN-iron_ore,BRA,JPN,iron_ore,2114010.251,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-JPN-iron_ore,BRA,JPN,iron_ore,1215218.24,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-JPN-iron_ore,BRA,JPN,iron_ore,3374075.537,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -19261,6 +19343,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-JPN-iron_ore,BRA,JPN,iron_ore,778797.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-JPN-iron_ore,BRA,JPN,iron_ore,470402.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-JPN-iron_ore,BRA,JPN,iron_ore,1528948.01,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-JPN-iron_ore,BRA,JPN,iron_ore,1375825.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-KOR-grains,BRA,KOR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-KOR-grains,BRA,KOR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-KOR-grains,BRA,KOR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -19619,6 +19702,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-KOR-grains,BRA,KOR,grains,61006.002,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-KOR-grains,BRA,KOR,grains,57391.985,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-KOR-grains,BRA,KOR,grains,258476.334,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-KOR-grains,BRA,KOR,grains,389335.55,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-KOR-iron_ore,BRA,KOR,iron_ore,1305791.43,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-KOR-iron_ore,BRA,KOR,iron_ore,176781.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-KOR-iron_ore,BRA,KOR,iron_ore,770605.972,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -19977,6 +20061,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-KOR-iron_ore,BRA,KOR,iron_ore,743044.3,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-KOR-iron_ore,BRA,KOR,iron_ore,738496.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-KOR-iron_ore,BRA,KOR,iron_ore,811392.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-KOR-iron_ore,BRA,KOR,iron_ore,398107.06,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-MAR-grains,BRA,MAR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-MAR-grains,BRA,MAR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-MAR-grains,BRA,MAR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -20335,6 +20420,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-MAR-grains,BRA,MAR,grains,48964.86,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-MAR-grains,BRA,MAR,grains,163278.913,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-MAR-grains,BRA,MAR,grains,27550.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-MAR-grains,BRA,MAR,grains,167544.413,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-MEX-grains,BRA,MEX,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-MEX-grains,BRA,MEX,grains,0.825,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-MEX-grains,BRA,MEX,grains,30.38,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -20692,7 +20778,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,BRA-MEX-grains,BRA,MEX,grains,409715.83999999997,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-08,BRA-MEX-grains,BRA,MEX,grains,219896.204,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-MEX-grains,BRA,MEX,grains,113591.51599999999,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
-2026-10,BRA-MEX-grains,BRA,MEX,grains,149891.809,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-10,BRA-MEX-grains,BRA,MEX,grains,147670.352,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-MEX-grains,BRA,MEX,grains,78540.897,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-MYS-grains,BRA,MYS,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-MYS-grains,BRA,MYS,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-MYS-grains,BRA,MYS,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -21051,6 +21138,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-MYS-grains,BRA,MYS,grains,3078.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-MYS-grains,BRA,MYS,grains,75961.85,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-MYS-grains,BRA,MYS,grains,10794.685,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-MYS-grains,BRA,MYS,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-MYS-iron_ore,BRA,MYS,iron_ore,403985.451,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-MYS-iron_ore,BRA,MYS,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-MYS-iron_ore,BRA,MYS,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -21409,6 +21497,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-MYS-iron_ore,BRA,MYS,iron_ore,1100350.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-MYS-iron_ore,BRA,MYS,iron_ore,1382583.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-MYS-iron_ore,BRA,MYS,iron_ore,2148258.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-MYS-iron_ore,BRA,MYS,iron_ore,2116302.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-NLD-grains,BRA,NLD,grains,170000.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-NLD-grains,BRA,NLD,grains,66790.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-NLD-grains,BRA,NLD,grains,333128.9,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -21767,6 +21856,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-NLD-grains,BRA,NLD,grains,209424.32200000001,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-NLD-grains,BRA,NLD,grains,325846.788,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-NLD-grains,BRA,NLD,grains,157785.82,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-NLD-grains,BRA,NLD,grains,242691.559,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-NLD-iron_ore,BRA,NLD,iron_ore,548648.158,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-NLD-iron_ore,BRA,NLD,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-NLD-iron_ore,BRA,NLD,iron_ore,426915.136,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -22125,6 +22215,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-NLD-iron_ore,BRA,NLD,iron_ore,643258.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-NLD-iron_ore,BRA,NLD,iron_ore,595497.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-NLD-iron_ore,BRA,NLD,iron_ore,572498.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-NLD-iron_ore,BRA,NLD,iron_ore,991066.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-OMN-iron_ore,BRA,OMN,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-OMN-iron_ore,BRA,OMN,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-OMN-iron_ore,BRA,OMN,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -22483,6 +22574,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-OMN-iron_ore,BRA,OMN,iron_ore,377599.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-OMN-iron_ore,BRA,OMN,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-OMN-iron_ore,BRA,OMN,iron_ore,975153.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-OMN-iron_ore,BRA,OMN,iron_ore,203712.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-PAK-grains,BRA,PAK,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-PAK-grains,BRA,PAK,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-PAK-grains,BRA,PAK,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -22840,7 +22932,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,BRA-PAK-grains,BRA,PAK,grains,295529.518,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-08,BRA-PAK-grains,BRA,PAK,grains,316292.411,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-PAK-grains,BRA,PAK,grains,260933.993,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
-2026-10,BRA-PAK-grains,BRA,PAK,grains,298756.972,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-10,BRA-PAK-grains,BRA,PAK,grains,273756.972,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-PAK-grains,BRA,PAK,grains,112914.884,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-PER-grains,BRA,PER,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-PER-grains,BRA,PER,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-PER-grains,BRA,PER,grains,35.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -23199,6 +23292,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-PER-grains,BRA,PER,grains,1286.402,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-PER-grains,BRA,PER,grains,1929.446,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-PER-grains,BRA,PER,grains,57097.179,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-PER-grains,BRA,PER,grains,1967.074,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-PHL-grains,BRA,PHL,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-PHL-grains,BRA,PHL,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-PHL-grains,BRA,PHL,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -23557,6 +23651,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-PHL-grains,BRA,PHL,grains,107791.455,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-PHL-grains,BRA,PHL,grains,5719.48,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-PHL-grains,BRA,PHL,grains,115966.27,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-PHL-grains,BRA,PHL,grains,60202.415,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-PRT-grains,BRA,PRT,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-PRT-grains,BRA,PRT,grains,0.691,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-PRT-grains,BRA,PRT,grains,4031.56,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -23915,6 +24010,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-PRT-grains,BRA,PRT,grains,62654.878,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-PRT-grains,BRA,PRT,grains,44561.039000000004,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-PRT-grains,BRA,PRT,grains,131101.269,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-PRT-grains,BRA,PRT,grains,190621.87300000002,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-SAU-grains,BRA,SAU,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-SAU-grains,BRA,SAU,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-SAU-grains,BRA,SAU,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -24273,6 +24369,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-SAU-grains,BRA,SAU,grains,213593.843,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-SAU-grains,BRA,SAU,grains,340463.478,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-SAU-grains,BRA,SAU,grains,247721.561,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-SAU-grains,BRA,SAU,grains,355899.771,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-THA-grains,BRA,THA,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-THA-grains,BRA,THA,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-THA-grains,BRA,THA,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -24631,6 +24728,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-THA-grains,BRA,THA,grains,452290.06,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-THA-grains,BRA,THA,grains,267379.591,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-THA-grains,BRA,THA,grains,280408.11500000005,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-THA-grains,BRA,THA,grains,216290.912,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-TUR-grains,BRA,TUR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-TUR-grains,BRA,TUR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-TUR-grains,BRA,TUR,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -24988,7 +25086,8 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,BRA-TUR-grains,BRA,TUR,grains,257531.01299999998,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-08,BRA-TUR-grains,BRA,TUR,grains,186291.085,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-TUR-grains,BRA,TUR,grains,181020.839,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
-2026-10,BRA-TUR-grains,BRA,TUR,grains,202293.382,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-10,BRA-TUR-grains,BRA,TUR,grains,131475.162,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-TUR-grains,BRA,TUR,grains,72141.455,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-TWN-grains,BRA,TWN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-TWN-grains,BRA,TWN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-TWN-grains,BRA,TWN,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -25347,6 +25446,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-TWN-grains,BRA,TWN,grains,449548.963,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-TWN-grains,BRA,TWN,grains,106277.6,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-TWN-grains,BRA,TWN,grains,340342.14999999997,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-TWN-grains,BRA,TWN,grains,408104.637,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-01,BRA-TWN-iron_ore,BRA,TWN,iron_ore,380631.726,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-02,BRA-TWN-iron_ore,BRA,TWN,iron_ore,120714.512,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-03,BRA-TWN-iron_ore,BRA,TWN,iron_ore,361130.155,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
@@ -25705,6 +25805,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-TWN-iron_ore,BRA,TWN,iron_ore,80400.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-09,BRA-TWN-iron_ore,BRA,TWN,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 2026-10,BRA-TWN-iron_ore,BRA,TWN,iron_ore,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
+2026-11,BRA-TWN-iron_ore,BRA,TWN,iron_ore,345175.0,Brazil Comex Stat (exports),BRA_COMEX_X_iron_ore,0.0,False,reported
 1997-01,BRA-VNM-grains,BRA,VNM,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-02,BRA-VNM-grains,BRA,VNM,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 1997-03,BRA-VNM-grains,BRA,VNM,grains,0.0,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -26054,7 +26155,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2025-11,BRA-VNM-grains,BRA,VNM,grains,455539.775,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2025-12,BRA-VNM-grains,BRA,VNM,grains,1004867.572,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-01,BRA-VNM-grains,BRA,VNM,grains,934135.38,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
-2026-02,BRA-VNM-grains,BRA,VNM,grains,641759.9739999999,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-02,BRA-VNM-grains,BRA,VNM,grains,641684.743,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-03,BRA-VNM-grains,BRA,VNM,grains,326970.18,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-04,BRA-VNM-grains,BRA,VNM,grains,331543.896,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-05,BRA-VNM-grains,BRA,VNM,grains,380913.02999999997,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
@@ -26063,6 +26164,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-08,BRA-VNM-grains,BRA,VNM,grains,624189.254,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-09,BRA-VNM-grains,BRA,VNM,grains,390361.234,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2026-10,BRA-VNM-grains,BRA,VNM,grains,482460.243,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
+2026-11,BRA-VNM-grains,BRA,VNM,grains,559324.477,Brazil Comex Stat (exports),BRA_COMEX_X_grains,0.0,False,reported
 2010-01,CAN-ARE-grains,CAN,ARE,grains,22495.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-ARE-grains,CAN,ARE,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-ARE-grains,CAN,ARE,grains,33460.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -26263,6 +26365,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-ARE-grains,CAN,ARE,grains,54748.48,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-ARE-grains,CAN,ARE,grains,40.772,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-ARE-grains,CAN,ARE,grains,81.6,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-ARE-grains,CAN,ARE,grains,164.11,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-BGD-grains,CAN,BGD,grains,183902.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-BGD-grains,CAN,BGD,grains,136423.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-BGD-grains,CAN,BGD,grains,168510.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -26463,6 +26566,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-BGD-grains,CAN,BGD,grains,143279.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-BGD-grains,CAN,BGD,grains,197990.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-BGD-grains,CAN,BGD,grains,150701.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-BGD-grains,CAN,BGD,grains,307370.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-BRA-coal,CAN,BRA,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-BRA-coal,CAN,BRA,coal,228993.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-BRA-coal,CAN,BRA,coal,77334.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -26663,6 +26767,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-BRA-coal,CAN,BRA,coal,75000.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-07,CAN-BRA-coal,CAN,BRA,coal,153550.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-08,CAN-BRA-coal,CAN,BRA,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-BRA-coal,CAN,BRA,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-CHL-coal,CAN,CHL,coal,42750.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-CHL-coal,CAN,CHL,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-CHL-coal,CAN,CHL,coal,44586.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -26863,6 +26968,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-CHL-coal,CAN,CHL,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-07,CAN-CHL-coal,CAN,CHL,coal,68800.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-08,CAN-CHL-coal,CAN,CHL,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-CHL-coal,CAN,CHL,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-CHN-coal,CAN,CHN,coal,293602.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-CHN-coal,CAN,CHN,coal,366824.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-CHN-coal,CAN,CHN,coal,422027.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -27063,6 +27169,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-CHN-coal,CAN,CHN,coal,768989.143795,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-07,CAN-CHN-coal,CAN,CHN,coal,575047.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-08,CAN-CHN-coal,CAN,CHN,coal,598732.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-CHN-coal,CAN,CHN,coal,827564.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-CHN-grains,CAN,CHN,grains,31730.352,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-CHN-grains,CAN,CHN,grains,31474.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-CHN-grains,CAN,CHN,grains,175352.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -27259,10 +27366,11 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-02,CAN-CHN-grains,CAN,CHN,grains,767755.547,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-03,CAN-CHN-grains,CAN,CHN,grains,439191.463,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-04,CAN-CHN-grains,CAN,CHN,grains,665784.179,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
-2026-05,CAN-CHN-grains,CAN,CHN,grains,335614.25,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-05,CAN-CHN-grains,CAN,CHN,grains,336096.25,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-06,CAN-CHN-grains,CAN,CHN,grains,241980.758,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-CHN-grains,CAN,CHN,grains,264704.346,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-CHN-grains,CAN,CHN,grains,327531.157,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-CHN-grains,CAN,CHN,grains,380886.39,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-CHN-iron_ore,CAN,CHN,iron_ore,70051.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-02,CAN-CHN-iron_ore,CAN,CHN,iron_ore,190293.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-03,CAN-CHN-iron_ore,CAN,CHN,iron_ore,125642.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
@@ -27461,8 +27569,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-04,CAN-CHN-iron_ore,CAN,CHN,iron_ore,728084.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-05,CAN-CHN-iron_ore,CAN,CHN,iron_ore,1052400.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-06,CAN-CHN-iron_ore,CAN,CHN,iron_ore,990414.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
-2026-07,CAN-CHN-iron_ore,CAN,CHN,iron_ore,961304.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-07,CAN-CHN-iron_ore,CAN,CHN,iron_ore,961866.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-08,CAN-CHN-iron_ore,CAN,CHN,iron_ore,1951597.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-09,CAN-CHN-iron_ore,CAN,CHN,iron_ore,1925204.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-01,CAN-COL-grains,CAN,COL,grains,43550.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-COL-grains,CAN,COL,grains,30100.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-COL-grains,CAN,COL,grains,54205.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -27663,6 +27772,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-COL-grains,CAN,COL,grains,82443.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-COL-grains,CAN,COL,grains,97147.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-COL-grains,CAN,COL,grains,108416.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-COL-grains,CAN,COL,grains,91306.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-DEU-coal,CAN,DEU,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-DEU-coal,CAN,DEU,coal,58604.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-DEU-coal,CAN,DEU,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -27863,6 +27973,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-DEU-coal,CAN,DEU,coal,87243.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-07,CAN-DEU-coal,CAN,DEU,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-08,CAN-DEU-coal,CAN,DEU,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-DEU-coal,CAN,DEU,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-DEU-iron_ore,CAN,DEU,iron_ore,579826.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-02,CAN-DEU-iron_ore,CAN,DEU,iron_ore,489004.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-03,CAN-DEU-iron_ore,CAN,DEU,iron_ore,272478.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
@@ -28060,9 +28171,10 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-03,CAN-DEU-iron_ore,CAN,DEU,iron_ore,182229.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-04,CAN-DEU-iron_ore,CAN,DEU,iron_ore,284073.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-05,CAN-DEU-iron_ore,CAN,DEU,iron_ore,88404.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
-2026-06,CAN-DEU-iron_ore,CAN,DEU,iron_ore,372668.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-06,CAN-DEU-iron_ore,CAN,DEU,iron_ore,337298.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-07,CAN-DEU-iron_ore,CAN,DEU,iron_ore,361864.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-08,CAN-DEU-iron_ore,CAN,DEU,iron_ore,757879.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-09,CAN-DEU-iron_ore,CAN,DEU,iron_ore,514839.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-01,CAN-DZA-grains,CAN,DZA,grains,33000.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-DZA-grains,CAN,DZA,grains,27501.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-DZA-grains,CAN,DZA,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -28263,6 +28375,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-DZA-grains,CAN,DZA,grains,120481.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-DZA-grains,CAN,DZA,grains,145655.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-DZA-grains,CAN,DZA,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-DZA-grains,CAN,DZA,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-ECU-grains,CAN,ECU,grains,68124.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-ECU-grains,CAN,ECU,grains,14499.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-ECU-grains,CAN,ECU,grains,59271.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -28463,6 +28576,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-ECU-grains,CAN,ECU,grains,71022.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-ECU-grains,CAN,ECU,grains,53201.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-ECU-grains,CAN,ECU,grains,144696.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-ECU-grains,CAN,ECU,grains,30086.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-FRA-iron_ore,CAN,FRA,iron_ore,357290.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-02,CAN-FRA-iron_ore,CAN,FRA,iron_ore,372704.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-03,CAN-FRA-iron_ore,CAN,FRA,iron_ore,520164.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
@@ -28663,6 +28777,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-FRA-iron_ore,CAN,FRA,iron_ore,384640.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-07,CAN-FRA-iron_ore,CAN,FRA,iron_ore,557427.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-08,CAN-FRA-iron_ore,CAN,FRA,iron_ore,695828.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-09,CAN-FRA-iron_ore,CAN,FRA,iron_ore,650475.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-01,CAN-GBR-coal,CAN,GBR,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-GBR-coal,CAN,GBR,coal,49589.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-GBR-coal,CAN,GBR,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -28863,6 +28978,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-GBR-coal,CAN,GBR,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-07,CAN-GBR-coal,CAN,GBR,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-08,CAN-GBR-coal,CAN,GBR,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-GBR-coal,CAN,GBR,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-GBR-grains,CAN,GBR,grains,19519.337,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-GBR-grains,CAN,GBR,grains,40280.505,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-GBR-grains,CAN,GBR,grains,44981.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -29063,6 +29179,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-GBR-grains,CAN,GBR,grains,88421.325,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-GBR-grains,CAN,GBR,grains,84847.169,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-GBR-grains,CAN,GBR,grains,69490.314,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-GBR-grains,CAN,GBR,grains,52561.757,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-GBR-iron_ore,CAN,GBR,iron_ore,159687.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-02,CAN-GBR-iron_ore,CAN,GBR,iron_ore,159276.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-03,CAN-GBR-iron_ore,CAN,GBR,iron_ore,159342.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
@@ -29263,6 +29380,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-GBR-iron_ore,CAN,GBR,iron_ore,74320.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-07,CAN-GBR-iron_ore,CAN,GBR,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-08,CAN-GBR-iron_ore,CAN,GBR,iron_ore,72463.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-09,CAN-GBR-iron_ore,CAN,GBR,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-01,CAN-IDN-grains,CAN,IDN,grains,447.546,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-IDN-grains,CAN,IDN,grains,93929.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-IDN-grains,CAN,IDN,grains,28855.86,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -29463,6 +29581,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-IDN-grains,CAN,IDN,grains,247491.201,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-IDN-grains,CAN,IDN,grains,279174.507,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-IDN-grains,CAN,IDN,grains,103823.605,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-IDN-grains,CAN,IDN,grains,208764.518,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-IND-coal,CAN,IND,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-IND-coal,CAN,IND,coal,147.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-IND-coal,CAN,IND,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -29663,6 +29782,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-IND-coal,CAN,IND,coal,79231.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-07,CAN-IND-coal,CAN,IND,coal,73.739017,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-08,CAN-IND-coal,CAN,IND,coal,79835.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-IND-coal,CAN,IND,coal,159280.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-IRN-grains,CAN,IRN,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-IRN-grains,CAN,IRN,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-IRN-grains,CAN,IRN,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -29863,6 +29983,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-IRN-grains,CAN,IRN,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-IRN-grains,CAN,IRN,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-IRN-grains,CAN,IRN,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-IRN-grains,CAN,IRN,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-ITA-coal,CAN,ITA,coal,117946.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-ITA-coal,CAN,ITA,coal,117991.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-ITA-coal,CAN,ITA,coal,59598.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -30063,6 +30184,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-ITA-coal,CAN,ITA,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-07,CAN-ITA-coal,CAN,ITA,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-08,CAN-ITA-coal,CAN,ITA,coal,18.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-ITA-coal,CAN,ITA,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-ITA-grains,CAN,ITA,grains,6831.541,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-ITA-grains,CAN,ITA,grains,65702.914,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-ITA-grains,CAN,ITA,grains,26828.098,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -30263,6 +30385,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-ITA-grains,CAN,ITA,grains,64037.403,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-ITA-grains,CAN,ITA,grains,109925.021,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-ITA-grains,CAN,ITA,grains,156054.915,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-ITA-grains,CAN,ITA,grains,214043.84,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-ITA-iron_ore,CAN,ITA,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-02,CAN-ITA-iron_ore,CAN,ITA,iron_ore,74056.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-03,CAN-ITA-iron_ore,CAN,ITA,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
@@ -30463,6 +30586,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-ITA-iron_ore,CAN,ITA,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-07,CAN-ITA-iron_ore,CAN,ITA,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-08,CAN-ITA-iron_ore,CAN,ITA,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-09,CAN-ITA-iron_ore,CAN,ITA,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-01,CAN-JPN-coal,CAN,JPN,coal,1213900.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-JPN-coal,CAN,JPN,coal,527404.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-JPN-coal,CAN,JPN,coal,1306880.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -30660,9 +30784,10 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-03,CAN-JPN-coal,CAN,JPN,coal,587797.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-04,CAN-JPN-coal,CAN,JPN,coal,673214.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-05,CAN-JPN-coal,CAN,JPN,coal,663838.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
-2026-06,CAN-JPN-coal,CAN,JPN,coal,765377.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
-2026-07,CAN-JPN-coal,CAN,JPN,coal,657866.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
-2026-08,CAN-JPN-coal,CAN,JPN,coal,851069.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-06,CAN-JPN-coal,CAN,JPN,coal,765734.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-07,CAN-JPN-coal,CAN,JPN,coal,658358.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-08,CAN-JPN-coal,CAN,JPN,coal,851511.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-JPN-coal,CAN,JPN,coal,400711.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-JPN-grains,CAN,JPN,grains,119611.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-JPN-grains,CAN,JPN,grains,74443.8,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-JPN-grains,CAN,JPN,grains,91180.1,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -30863,6 +30988,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-JPN-grains,CAN,JPN,grains,292452.611,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-JPN-grains,CAN,JPN,grains,198962.956,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-JPN-grains,CAN,JPN,grains,364386.09,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-JPN-grains,CAN,JPN,grains,167124.243,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-JPN-iron_ore,CAN,JPN,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-02,CAN-JPN-iron_ore,CAN,JPN,iron_ore,10.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-03,CAN-JPN-iron_ore,CAN,JPN,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
@@ -31061,8 +31187,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-04,CAN-JPN-iron_ore,CAN,JPN,iron_ore,648700.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-05,CAN-JPN-iron_ore,CAN,JPN,iron_ore,329112.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-06,CAN-JPN-iron_ore,CAN,JPN,iron_ore,594600.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
-2026-07,CAN-JPN-iron_ore,CAN,JPN,iron_ore,345810.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-07,CAN-JPN-iron_ore,CAN,JPN,iron_ore,345251.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-08,CAN-JPN-iron_ore,CAN,JPN,iron_ore,346500.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-09,CAN-JPN-iron_ore,CAN,JPN,iron_ore,489350.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-01,CAN-KOR-coal,CAN,KOR,coal,780139.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-KOR-coal,CAN,KOR,coal,535539.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-KOR-coal,CAN,KOR,coal,418515.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -31260,9 +31387,10 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-03,CAN-KOR-coal,CAN,KOR,coal,725911.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-04,CAN-KOR-coal,CAN,KOR,coal,561541.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-05,CAN-KOR-coal,CAN,KOR,coal,513149.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
-2026-06,CAN-KOR-coal,CAN,KOR,coal,628799.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
-2026-07,CAN-KOR-coal,CAN,KOR,coal,812840.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
-2026-08,CAN-KOR-coal,CAN,KOR,coal,540943.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-06,CAN-KOR-coal,CAN,KOR,coal,630858.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-07,CAN-KOR-coal,CAN,KOR,coal,814435.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-08,CAN-KOR-coal,CAN,KOR,coal,543482.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-KOR-coal,CAN,KOR,coal,792842.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-KOR-grains,CAN,KOR,grains,55201.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-KOR-grains,CAN,KOR,grains,77550.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-KOR-grains,CAN,KOR,grains,116051.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -31463,6 +31591,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-KOR-grains,CAN,KOR,grains,2989.424,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-KOR-grains,CAN,KOR,grains,67551.379,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-KOR-grains,CAN,KOR,grains,1460.239,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-KOR-grains,CAN,KOR,grains,14717.152,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-KOR-iron_ore,CAN,KOR,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-02,CAN-KOR-iron_ore,CAN,KOR,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-03,CAN-KOR-iron_ore,CAN,KOR,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
@@ -31663,6 +31792,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-KOR-iron_ore,CAN,KOR,iron_ore,228370.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-07,CAN-KOR-iron_ore,CAN,KOR,iron_ore,554699.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-08,CAN-KOR-iron_ore,CAN,KOR,iron_ore,158520.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-09,CAN-KOR-iron_ore,CAN,KOR,iron_ore,538600.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-01,CAN-MAR-grains,CAN,MAR,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-MAR-grains,CAN,MAR,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-MAR-grains,CAN,MAR,grains,30809.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -31863,6 +31993,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-MAR-grains,CAN,MAR,grains,29882.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-MAR-grains,CAN,MAR,grains,130555.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-MAR-grains,CAN,MAR,grains,216252.8,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-MAR-grains,CAN,MAR,grains,61034.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-NGA-grains,CAN,NGA,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-NGA-grains,CAN,NGA,grains,24307.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-NGA-grains,CAN,NGA,grains,26500.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -32063,6 +32194,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-NGA-grains,CAN,NGA,grains,54134.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-NGA-grains,CAN,NGA,grains,142554.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-NGA-grains,CAN,NGA,grains,93430.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-NGA-grains,CAN,NGA,grains,114355.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-NLD-coal,CAN,NLD,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-NLD-coal,CAN,NLD,coal,109407.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-NLD-coal,CAN,NLD,coal,57788.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -32263,6 +32395,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-NLD-coal,CAN,NLD,coal,185057.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-07,CAN-NLD-coal,CAN,NLD,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-08,CAN-NLD-coal,CAN,NLD,coal,276434.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-NLD-coal,CAN,NLD,coal,83476.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-NLD-iron_ore,CAN,NLD,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-02,CAN-NLD-iron_ore,CAN,NLD,iron_ore,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-03,CAN-NLD-iron_ore,CAN,NLD,iron_ore,143316.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
@@ -32461,8 +32594,9 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-04,CAN-NLD-iron_ore,CAN,NLD,iron_ore,500974.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-05,CAN-NLD-iron_ore,CAN,NLD,iron_ore,988739.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2026-06,CAN-NLD-iron_ore,CAN,NLD,iron_ore,377057.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
-2026-07,CAN-NLD-iron_ore,CAN,NLD,iron_ore,1108862.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
-2026-08,CAN-NLD-iron_ore,CAN,NLD,iron_ore,1141401.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-07,CAN-NLD-iron_ore,CAN,NLD,iron_ore,1108841.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-08,CAN-NLD-iron_ore,CAN,NLD,iron_ore,1144873.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
+2026-09,CAN-NLD-iron_ore,CAN,NLD,iron_ore,1414901.0,"UN Comtrade, reporter CAN (X)",CAN_X_iron_ore,0.0,False,reported
 2010-01,CAN-PER-grains,CAN,PER,grains,102737.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-PER-grains,CAN,PER,grains,58885.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-PER-grains,CAN,PER,grains,91511.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -32663,6 +32797,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-PER-grains,CAN,PER,grains,144044.69,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-PER-grains,CAN,PER,grains,119342.235,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-PER-grains,CAN,PER,grains,177361.56,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-PER-grains,CAN,PER,grains,60500.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-PHL-grains,CAN,PHL,grains,1026.57,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-PHL-grains,CAN,PHL,grains,55958.275,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-PHL-grains,CAN,PHL,grains,720.57,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -32863,6 +32998,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-PHL-grains,CAN,PHL,grains,131242.585,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-PHL-grains,CAN,PHL,grains,45086.225,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-PHL-grains,CAN,PHL,grains,77073.45,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-PHL-grains,CAN,PHL,grains,109587.435,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-SAU-grains,CAN,SAU,grains,275990.8,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-SAU-grains,CAN,SAU,grains,58.86,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-SAU-grains,CAN,SAU,grains,25.545,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -33063,6 +33199,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-SAU-grains,CAN,SAU,grains,162.59,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-SAU-grains,CAN,SAU,grains,162.21,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-SAU-grains,CAN,SAU,grains,122.59,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-SAU-grains,CAN,SAU,grains,284.49,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-THA-grains,CAN,THA,grains,2917.44,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-THA-grains,CAN,THA,grains,35751.02,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-THA-grains,CAN,THA,grains,1074.6,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -33263,6 +33400,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-THA-grains,CAN,THA,grains,68619.77,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-THA-grains,CAN,THA,grains,13965.226,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-THA-grains,CAN,THA,grains,7401.423,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-THA-grains,CAN,THA,grains,4545.72,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-TUR-grains,CAN,TUR,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-TUR-grains,CAN,TUR,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-TUR-grains,CAN,TUR,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -33463,6 +33601,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-TUR-grains,CAN,TUR,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-TUR-grains,CAN,TUR,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-TUR-grains,CAN,TUR,grains,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-TUR-grains,CAN,TUR,grains,59839.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,CAN-TWN-coal,CAN,TWN,coal,137910.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-02,CAN-TWN-coal,CAN,TWN,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-03,CAN-TWN-coal,CAN,TWN,coal,0.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
@@ -33663,6 +33802,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,CAN-TWN-coal,CAN,TWN,coal,79758.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-07,CAN-TWN-coal,CAN,TWN,coal,138004.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2026-08,CAN-TWN-coal,CAN,TWN,coal,79210.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
+2026-09,CAN-TWN-coal,CAN,TWN,coal,76811.0,"UN Comtrade, reporter CAN (X)",CAN_X_coal,0.0,False,reported
 2010-01,CAN-VNM-grains,CAN,VNM,grains,2780.045,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-02,CAN-VNM-grains,CAN,VNM,grains,992.0,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-03,CAN-VNM-grains,CAN,VNM,grains,3489.9,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
@@ -33860,9 +34000,10 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-03,CAN-VNM-grains,CAN,VNM,grains,18198.03,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-04,CAN-VNM-grains,CAN,VNM,grains,138656.46,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-05,CAN-VNM-grains,CAN,VNM,grains,41815.144,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
-2026-06,CAN-VNM-grains,CAN,VNM,grains,12363.879,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-06,CAN-VNM-grains,CAN,VNM,grains,12894.879,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-07,CAN-VNM-grains,CAN,VNM,grains,111888.819,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2026-08,CAN-VNM-grains,CAN,VNM,grains,39215.354999999996,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
+2026-09,CAN-VNM-grains,CAN,VNM,grains,106811.005,"UN Comtrade, reporter CAN (X)",CAN_X_grains,0.0,False,reported
 2010-01,COL-BRA-coal,COL,BRA,coal,82335.47,"UN Comtrade, reporter COL (X)",COL_X_coal,0.0,False,reported
 2010-02,COL-BRA-coal,COL,BRA,coal,44095.38,"UN Comtrade, reporter COL (X)",COL_X_coal,0.0,False,reported
 2010-03,COL-BRA-coal,COL,BRA,coal,173079.93,"UN Comtrade, reporter COL (X)",COL_X_coal,0.0,False,reported
@@ -37753,6 +37894,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-BGD-coal,IDN,BGD,coal,1558365.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-BGD-coal,IDN,BGD,coal,1661212.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-BGD-coal,IDN,BGD,coal,2036200.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-BGD-coal,IDN,BGD,coal,2523308.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-CHN-coal,IDN,CHN,coal,12728032.394000001,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-CHN-coal,IDN,CHN,coal,10679556.91,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-CHN-coal,IDN,CHN,coal,12099750.563,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -37919,6 +38061,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-CHN-coal,IDN,CHN,coal,14166874.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-CHN-coal,IDN,CHN,coal,14156899.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-CHN-coal,IDN,CHN,coal,12080698.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-CHN-coal,IDN,CHN,coal,14807231.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-HKG-coal,IDN,HKG,coal,730669.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-HKG-coal,IDN,HKG,coal,837372.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-HKG-coal,IDN,HKG,coal,1274921.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -38077,7 +38220,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2025-11,IDN-HKG-coal,IDN,HKG,coal,74570.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2025-12,IDN-HKG-coal,IDN,HKG,coal,309255.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-01,IDN-HKG-coal,IDN,HKG,coal,344345.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
-2026-02,IDN-HKG-coal,IDN,HKG,coal,366515.51,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,True,interpolated_no_weight
+2026-02,IDN-HKG-coal,IDN,HKG,coal,313800.035283,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-03,IDN-HKG-coal,IDN,HKG,coal,388686.02,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-04,IDN-HKG-coal,IDN,HKG,coal,232470.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-05,IDN-HKG-coal,IDN,HKG,coal,430069.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -38085,6 +38228,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-HKG-coal,IDN,HKG,coal,552316.004,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-HKG-coal,IDN,HKG,coal,419750.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-HKG-coal,IDN,HKG,coal,319089.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-HKG-coal,IDN,HKG,coal,233488.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-IND-coal,IDN,IND,coal,11165805.123,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-IND-coal,IDN,IND,coal,9824592.43,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-IND-coal,IDN,IND,coal,7841980.095,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -38251,6 +38395,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-IND-coal,IDN,IND,coal,6421643.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-IND-coal,IDN,IND,coal,6863115.115,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-IND-coal,IDN,IND,coal,8235541.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-IND-coal,IDN,IND,coal,8827681.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-JPN-coal,IDN,JPN,coal,3204306.014,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-JPN-coal,IDN,JPN,coal,3325445.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-JPN-coal,IDN,JPN,coal,3406684.912,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -38417,6 +38562,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-JPN-coal,IDN,JPN,coal,2345712.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-JPN-coal,IDN,JPN,coal,2193061.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-JPN-coal,IDN,JPN,coal,1939575.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-JPN-coal,IDN,JPN,coal,1529357.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-KOR-coal,IDN,KOR,coal,3479868.169,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-KOR-coal,IDN,KOR,coal,3050691.593,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-KOR-coal,IDN,KOR,coal,3224657.999,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -38583,6 +38729,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-KOR-coal,IDN,KOR,coal,1925398.05,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-KOR-coal,IDN,KOR,coal,1699643.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-KOR-coal,IDN,KOR,coal,1592644.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-KOR-coal,IDN,KOR,coal,1606927.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-MYS-coal,IDN,MYS,coal,972810.58,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-MYS-coal,IDN,MYS,coal,1667403.83,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-MYS-coal,IDN,MYS,coal,1129054.645,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -38749,6 +38896,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-MYS-coal,IDN,MYS,coal,2324244.29,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-MYS-coal,IDN,MYS,coal,2451441.558,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-MYS-coal,IDN,MYS,coal,2180635.502,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-MYS-coal,IDN,MYS,coal,2205815.741,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-PAK-coal,IDN,PAK,coal,166456.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-PAK-coal,IDN,PAK,coal,128000.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-PAK-coal,IDN,PAK,coal,75842.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -38915,6 +39063,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-PAK-coal,IDN,PAK,coal,263073.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-PAK-coal,IDN,PAK,coal,100191.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-PAK-coal,IDN,PAK,coal,167050.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-PAK-coal,IDN,PAK,coal,0.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-PHL-coal,IDN,PHL,coal,962558.963,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-PHL-coal,IDN,PHL,coal,1229024.202,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-PHL-coal,IDN,PHL,coal,1041058.732,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -39081,6 +39230,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-PHL-coal,IDN,PHL,coal,3391504.005,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-PHL-coal,IDN,PHL,coal,3080051.012,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-PHL-coal,IDN,PHL,coal,3651309.927,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-PHL-coal,IDN,PHL,coal,2946628.94,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-THA-coal,IDN,THA,coal,1100217.28,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-THA-coal,IDN,THA,coal,971816.396,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-THA-coal,IDN,THA,coal,983028.422,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -39247,6 +39397,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-THA-coal,IDN,THA,coal,1178009.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-THA-coal,IDN,THA,coal,954349.46,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-THA-coal,IDN,THA,coal,791071.92,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-THA-coal,IDN,THA,coal,1240758.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-TWN-coal,IDN,TWN,coal,2073982.6,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-TWN-coal,IDN,TWN,coal,2215795.587,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-TWN-coal,IDN,TWN,coal,1920764.251,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -39413,6 +39564,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-TWN-coal,IDN,TWN,coal,1084825.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-TWN-coal,IDN,TWN,coal,900669.02,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-TWN-coal,IDN,TWN,coal,963376.0,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-TWN-coal,IDN,TWN,coal,892929.015,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2012-12,IDN-VNM-coal,IDN,VNM,coal,87290.173,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-01,IDN-VNM-coal,IDN,VNM,coal,114343.687,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2013-02,IDN-VNM-coal,IDN,VNM,coal,113612.582,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
@@ -39579,6 +39731,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-07,IDN-VNM-coal,IDN,VNM,coal,3090952.374,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-08,IDN-VNM-coal,IDN,VNM,coal,1746828.051,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2026-09,IDN-VNM-coal,IDN,VNM,coal,1907469.18,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
+2026-10,IDN-VNM-coal,IDN,VNM,coal,2908488.984,"UN Comtrade, reporter IDN (X)",IDN_X_coal,0.0,False,reported
 2011-02,MOZ-IND-coal,MOZ,IND,coal,100.0,"UN Comtrade, reporter IND (M)",IND_M_coal_RUS_MOZ,0.0,False,reported
 2011-03,MOZ-IND-coal,MOZ,IND,coal,0.0,"UN Comtrade, reporter IND (M)",IND_M_coal_RUS_MOZ,0.0,False,reported
 2011-04,MOZ-IND-coal,MOZ,IND,coal,40.0,"UN Comtrade, reporter IND (M)",IND_M_coal_RUS_MOZ,0.0,False,reported
@@ -40148,11 +40301,13 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-01,RUS-JPN-coal,RUS,JPN,coal,92462.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
 2026-02,RUS-JPN-coal,RUS,JPN,coal,155595.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
 2026-03,RUS-JPN-coal,RUS,JPN,coal,58702.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
-2026-04,RUS-JPN-coal,RUS,JPN,coal,383504.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
+2026-04,RUS-JPN-coal,RUS,JPN,coal,191752.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
 2026-05,RUS-JPN-coal,RUS,JPN,coal,90200.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
 2026-06,RUS-JPN-coal,RUS,JPN,coal,31460.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
 2026-07,RUS-JPN-coal,RUS,JPN,coal,109210.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
 2026-08,RUS-JPN-coal,RUS,JPN,coal,66320.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
+2026-09,RUS-JPN-coal,RUS,JPN,coal,93991.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
+2026-10,RUS-JPN-coal,RUS,JPN,coal,112466.0,"UN Comtrade, reporter JPN (M)",JPN_M_coal_RUS,0.0,False,reported
 2010-01,UKR-BGD-grains,UKR,BGD,grains,0.0,"UN Comtrade, reporter UKR (X)",UKR_X_grains,0.0,False,reported
 2010-02,UKR-BGD-grains,UKR,BGD,grains,0.0,"UN Comtrade, reporter UKR (X)",UKR_X_grains,0.0,False,reported
 2010-03,UKR-BGD-grains,UKR,BGD,grains,0.0,"UN Comtrade, reporter UKR (X)",UKR_X_grains,0.0,False,reported
@@ -45456,6 +45611,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-BGD-grains,USA,BGD,grains,24.563754,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-BGD-grains,USA,BGD,grains,58346.104,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-BGD-grains,USA,BGD,grains,58542.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-BGD-grains,USA,BGD,grains,190529.684906,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-BRA-coal,USA,BRA,coal,572349.7222584089,"UN Comtrade, reporter USA (X)",USA_X_coal,572349.7222584089,False,proxy_unit_value
 2010-02,USA-BRA-coal,USA,BRA,coal,702448.5163443724,"UN Comtrade, reporter USA (X)",USA_X_coal,702448.5163443724,False,proxy_unit_value
 2010-03,USA-BRA-coal,USA,BRA,coal,1047379.8845249816,"UN Comtrade, reporter USA (X)",USA_X_coal,1047379.8845249816,False,proxy_unit_value
@@ -45656,6 +45812,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-BRA-coal,USA,BRA,coal,67725.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-BRA-coal,USA,BRA,coal,206099.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-BRA-coal,USA,BRA,coal,88000.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-BRA-coal,USA,BRA,coal,132308.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-CHL-coal,USA,CHL,coal,33464.607631332714,"UN Comtrade, reporter USA (X)",USA_X_coal,33464.607631332714,False,proxy_unit_value
 2010-02,USA-CHL-coal,USA,CHL,coal,137634.41891402096,"UN Comtrade, reporter USA (X)",USA_X_coal,137634.41891402096,False,proxy_unit_value
 2010-03,USA-CHL-coal,USA,CHL,coal,31817.638451206098,"UN Comtrade, reporter USA (X)",USA_X_coal,31817.638451206098,False,proxy_unit_value
@@ -45856,6 +46013,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-CHL-coal,USA,CHL,coal,48.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-CHL-coal,USA,CHL,coal,66.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-CHL-coal,USA,CHL,coal,48.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-CHL-coal,USA,CHL,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-CHN-coal,USA,CHN,coal,291034.7161266818,"UN Comtrade, reporter USA (X)",USA_X_coal,291034.7161266818,False,proxy_unit_value
 2010-02,USA-CHN-coal,USA,CHN,coal,380200.396433945,"UN Comtrade, reporter USA (X)",USA_X_coal,380200.396433945,False,proxy_unit_value
 2010-03,USA-CHN-coal,USA,CHN,coal,537276.6836737162,"UN Comtrade, reporter USA (X)",USA_X_coal,537276.6836737162,False,proxy_unit_value
@@ -46056,6 +46214,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-CHN-coal,USA,CHN,coal,49.704408,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-CHN-coal,USA,CHN,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-CHN-coal,USA,CHN,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-CHN-coal,USA,CHN,coal,20.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-CHN-grains,USA,CHN,grains,3349053.6154147577,"UN Comtrade, reporter USA (X)",USA_X_grains,3349053.6154147577,False,proxy_unit_value
 2010-02,USA-CHN-grains,USA,CHN,grains,2219964.5225784574,"UN Comtrade, reporter USA (X)",USA_X_grains,2219964.5225784574,False,proxy_unit_value
 2010-03,USA-CHN-grains,USA,CHN,grains,1431770.3119927626,"UN Comtrade, reporter USA (X)",USA_X_grains,1429937.6949927625,False,proxy_unit_value
@@ -46256,6 +46415,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-CHN-grains,USA,CHN,grains,502404.006473,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-CHN-grains,USA,CHN,grains,542916.1159999999,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-CHN-grains,USA,CHN,grains,52324.66,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-CHN-grains,USA,CHN,grains,2742355.503237,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-COL-grains,USA,COL,grains,69332.14205209697,"UN Comtrade, reporter USA (X)",USA_X_grains,69332.14205209697,False,proxy_unit_value
 2010-02,USA-COL-grains,USA,COL,grains,147240.3723838426,"UN Comtrade, reporter USA (X)",USA_X_grains,147240.3723838426,False,proxy_unit_value
 2010-03,USA-COL-grains,USA,COL,grains,174521.78981574418,"UN Comtrade, reporter USA (X)",USA_X_grains,174468.22981574418,False,proxy_unit_value
@@ -46456,6 +46616,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-COL-grains,USA,COL,grains,740689.1253870002,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-COL-grains,USA,COL,grains,754500.744,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-COL-grains,USA,COL,grains,842470.285,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-COL-grains,USA,COL,grains,892336.773528,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-DEU-coal,USA,DEU,coal,283788.0818549694,"UN Comtrade, reporter USA (X)",USA_X_coal,283788.0818549694,False,proxy_unit_value
 2010-02,USA-DEU-coal,USA,DEU,coal,225254.8067901519,"UN Comtrade, reporter USA (X)",USA_X_coal,225254.8067901519,False,proxy_unit_value
 2010-03,USA-DEU-coal,USA,DEU,coal,200444.58610687408,"UN Comtrade, reporter USA (X)",USA_X_coal,200444.58610687408,False,proxy_unit_value
@@ -46656,6 +46817,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-DEU-coal,USA,DEU,coal,104688.232493,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-DEU-coal,USA,DEU,coal,176838.48886800001,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-DEU-coal,USA,DEU,coal,249092.192375,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-DEU-coal,USA,DEU,coal,126813.262483,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-DEU-grains,USA,DEU,grains,262287.8802485829,"UN Comtrade, reporter USA (X)",USA_X_grains,262287.8802485829,False,proxy_unit_value
 2010-02,USA-DEU-grains,USA,DEU,grains,191644.30257553575,"UN Comtrade, reporter USA (X)",USA_X_grains,191644.30257553575,False,proxy_unit_value
 2010-03,USA-DEU-grains,USA,DEU,grains,50281.13379222527,"UN Comtrade, reporter USA (X)",USA_X_grains,50197.94279222527,False,proxy_unit_value
@@ -46856,6 +47018,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-DEU-grains,USA,DEU,grains,167.798266,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-DEU-grains,USA,DEU,grains,116930.983,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-DEU-grains,USA,DEU,grains,86483.824,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-DEU-grains,USA,DEU,grains,72413.72877599999,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-DOM-coal,USA,DOM,coal,30.970606246172686,"UN Comtrade, reporter USA (X)",USA_X_coal,30.970606246172686,False,proxy_unit_value
 2010-02,USA-DOM-coal,USA,DOM,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-03,USA-DOM-coal,USA,DOM,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
@@ -47056,6 +47219,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-DOM-coal,USA,DOM,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-DOM-coal,USA,DOM,coal,44040.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-DOM-coal,USA,DOM,coal,4.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-DOM-coal,USA,DOM,coal,42726.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-DOM-grains,USA,DOM,grains,150704.30203179954,"UN Comtrade, reporter USA (X)",USA_X_grains,150704.30203179954,False,proxy_unit_value
 2010-02,USA-DOM-grains,USA,DOM,grains,117982.26483023341,"UN Comtrade, reporter USA (X)",USA_X_grains,117982.26483023341,False,proxy_unit_value
 2010-03,USA-DOM-grains,USA,DOM,grains,102143.45444909821,"UN Comtrade, reporter USA (X)",USA_X_grains,102143.45444909821,False,proxy_unit_value
@@ -47256,6 +47420,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-DOM-grains,USA,DOM,grains,203562.897234,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-DOM-grains,USA,DOM,grains,63281.412,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-DOM-grains,USA,DOM,grains,5285.158,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-DOM-grains,USA,DOM,grains,18975.893239999998,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-ECU-grains,USA,ECU,grains,25844.554761619824,"UN Comtrade, reporter USA (X)",USA_X_grains,25844.554761619824,False,proxy_unit_value
 2010-02,USA-ECU-grains,USA,ECU,grains,26133.930207972655,"UN Comtrade, reporter USA (X)",USA_X_grains,26133.930207972655,False,proxy_unit_value
 2010-03,USA-ECU-grains,USA,ECU,grains,16117.294363275303,"UN Comtrade, reporter USA (X)",USA_X_grains,15687.630363275302,False,proxy_unit_value
@@ -47456,6 +47621,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-ECU-grains,USA,ECU,grains,32938.453215,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-ECU-grains,USA,ECU,grains,142.512,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-ECU-grains,USA,ECU,grains,41405.778,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-ECU-grains,USA,ECU,grains,15.799577,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-EGY-coal,USA,EGY,coal,70173.27687423454,"UN Comtrade, reporter USA (X)",USA_X_coal,70173.27687423454,False,proxy_unit_value
 2010-02,USA-EGY-coal,USA,EGY,coal,88011.16809634384,"UN Comtrade, reporter USA (X)",USA_X_coal,88011.16809634384,False,proxy_unit_value
 2010-03,USA-EGY-coal,USA,EGY,coal,191369.05737513278,"UN Comtrade, reporter USA (X)",USA_X_coal,191369.05737513278,False,proxy_unit_value
@@ -47656,6 +47822,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-EGY-coal,USA,EGY,coal,334020.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-EGY-coal,USA,EGY,coal,213695.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-EGY-coal,USA,EGY,coal,120900.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-EGY-coal,USA,EGY,coal,27252.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-EGY-grains,USA,EGY,grains,356215.33424005454,"UN Comtrade, reporter USA (X)",USA_X_grains,356215.33424005454,False,proxy_unit_value
 2010-02,USA-EGY-grains,USA,EGY,grains,298228.3246026846,"UN Comtrade, reporter USA (X)",USA_X_grains,298228.3246026846,False,proxy_unit_value
 2010-03,USA-EGY-grains,USA,EGY,grains,444772.6842961478,"UN Comtrade, reporter USA (X)",USA_X_grains,444772.6842961478,False,proxy_unit_value
@@ -47856,6 +48023,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-EGY-grains,USA,EGY,grains,430362.365018,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-EGY-grains,USA,EGY,grains,264350.452,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-EGY-grains,USA,EGY,grains,232606.421,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-EGY-grains,USA,EGY,grains,308810.11356900004,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-ESP-coal,USA,ESP,coal,41253.48474327549,"UN Comtrade, reporter USA (X)",USA_X_coal,41253.48474327549,False,proxy_unit_value
 2010-02,USA-ESP-coal,USA,ESP,coal,184947.38897695093,"UN Comtrade, reporter USA (X)",USA_X_coal,184947.38897695093,False,proxy_unit_value
 2010-03,USA-ESP-coal,USA,ESP,coal,264780.80175045936,"UN Comtrade, reporter USA (X)",USA_X_coal,264780.80175045936,False,proxy_unit_value
@@ -48056,6 +48224,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-ESP-coal,USA,ESP,coal,80345.683919,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-ESP-coal,USA,ESP,coal,52931.45729,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-ESP-coal,USA,ESP,coal,29328.878235,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-ESP-coal,USA,ESP,coal,70058.50557899999,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-ESP-grains,USA,ESP,grains,268646.7122394981,"UN Comtrade, reporter USA (X)",USA_X_grains,268646.7122394981,False,proxy_unit_value
 2010-02,USA-ESP-grains,USA,ESP,grains,70860.80785476677,"UN Comtrade, reporter USA (X)",USA_X_grains,70860.80785476677,False,proxy_unit_value
 2010-03,USA-ESP-grains,USA,ESP,grains,944.846462294662,"UN Comtrade, reporter USA (X)",USA_X_grains,944.846462294662,False,proxy_unit_value
@@ -48256,6 +48425,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-ESP-grains,USA,ESP,grains,387052.260868,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-ESP-grains,USA,ESP,grains,433256.412,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-ESP-grains,USA,ESP,grains,743645.901,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-ESP-grains,USA,ESP,grains,220775.428136,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-FRA-coal,USA,FRA,coal,348555.4819781555,"UN Comtrade, reporter USA (X)",USA_X_coal,348555.4819781555,False,proxy_unit_value
 2010-02,USA-FRA-coal,USA,FRA,coal,256547.38079118915,"UN Comtrade, reporter USA (X)",USA_X_coal,256547.38079118915,False,proxy_unit_value
 2010-03,USA-FRA-coal,USA,FRA,coal,314518.10784164426,"UN Comtrade, reporter USA (X)",USA_X_coal,314518.10784164426,False,proxy_unit_value
@@ -48456,6 +48626,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-FRA-coal,USA,FRA,coal,79691.002721,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-FRA-coal,USA,FRA,coal,118885.68431200001,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-FRA-coal,USA,FRA,coal,59430.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-FRA-coal,USA,FRA,coal,56830.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-GBR-coal,USA,GBR,coal,317952.2558208941,"UN Comtrade, reporter USA (X)",USA_X_coal,317952.2558208941,False,proxy_unit_value
 2010-02,USA-GBR-coal,USA,GBR,coal,219233.53820395004,"UN Comtrade, reporter USA (X)",USA_X_coal,219233.53820395004,False,proxy_unit_value
 2010-03,USA-GBR-coal,USA,GBR,coal,90771.39487088274,"UN Comtrade, reporter USA (X)",USA_X_coal,90771.39487088274,False,proxy_unit_value
@@ -48656,6 +48827,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-GBR-coal,USA,GBR,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-GBR-coal,USA,GBR,coal,17.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-GBR-coal,USA,GBR,coal,57.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-GBR-coal,USA,GBR,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-GBR-grains,USA,GBR,grains,50495.58274691972,"UN Comtrade, reporter USA (X)",USA_X_grains,50495.58274691972,False,proxy_unit_value
 2010-02,USA-GBR-grains,USA,GBR,grains,16108.126715769813,"UN Comtrade, reporter USA (X)",USA_X_grains,16108.126715769813,False,proxy_unit_value
 2010-03,USA-GBR-grains,USA,GBR,grains,477.34394283921546,"UN Comtrade, reporter USA (X)",USA_X_grains,477.34394283921546,False,proxy_unit_value
@@ -48856,6 +49028,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-GBR-grains,USA,GBR,grains,92054.102407,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-GBR-grains,USA,GBR,grains,42268.413,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-GBR-grains,USA,GBR,grains,21885.416,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-GBR-grains,USA,GBR,grains,44623.477655999995,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-GTM-grains,USA,GTM,grains,87168.35710689396,"UN Comtrade, reporter USA (X)",USA_X_grains,87168.35710689396,False,proxy_unit_value
 2010-02,USA-GTM-grains,USA,GTM,grains,92524.78449061056,"UN Comtrade, reporter USA (X)",USA_X_grains,92524.78449061056,False,proxy_unit_value
 2010-03,USA-GTM-grains,USA,GTM,grains,102294.17962081317,"UN Comtrade, reporter USA (X)",USA_X_grains,102294.17962081317,False,proxy_unit_value
@@ -49056,6 +49229,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-GTM-grains,USA,GTM,grains,166908.977033,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-GTM-grains,USA,GTM,grains,84585.078,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-GTM-grains,USA,GTM,grains,164858.888,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-GTM-grains,USA,GTM,grains,67865.709415,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-HND-grains,USA,HND,grains,41227.48565204437,"UN Comtrade, reporter USA (X)",USA_X_grains,41227.48565204437,False,proxy_unit_value
 2010-02,USA-HND-grains,USA,HND,grains,13714.019227570308,"UN Comtrade, reporter USA (X)",USA_X_grains,13714.019227570308,False,proxy_unit_value
 2010-03,USA-HND-grains,USA,HND,grains,75945.37848038589,"UN Comtrade, reporter USA (X)",USA_X_grains,75945.37848038589,False,proxy_unit_value
@@ -49256,6 +49430,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-HND-grains,USA,HND,grains,83842.221282,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-HND-grains,USA,HND,grains,153680.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-HND-grains,USA,HND,grains,245508.264,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-HND-grains,USA,HND,grains,95544.350046,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-IDN-grains,USA,IDN,grains,242122.5524790104,"UN Comtrade, reporter USA (X)",USA_X_grains,242122.5524790104,False,proxy_unit_value
 2010-02,USA-IDN-grains,USA,IDN,grains,210991.13714928433,"UN Comtrade, reporter USA (X)",USA_X_grains,210991.13714928433,False,proxy_unit_value
 2010-03,USA-IDN-grains,USA,IDN,grains,198211.01797161045,"UN Comtrade, reporter USA (X)",USA_X_grains,198211.01797161045,False,proxy_unit_value
@@ -49456,6 +49631,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-IDN-grains,USA,IDN,grains,319555.44009399996,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-IDN-grains,USA,IDN,grains,211417.614,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-IDN-grains,USA,IDN,grains,362593.474,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-IDN-grains,USA,IDN,grains,331875.429793,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-IND-coal,USA,IND,coal,313503.3430706999,"UN Comtrade, reporter USA (X)",USA_X_coal,313503.3430706999,False,proxy_unit_value
 2010-02,USA-IND-coal,USA,IND,coal,244516.0636133046,"UN Comtrade, reporter USA (X)",USA_X_coal,244516.0636133046,False,proxy_unit_value
 2010-03,USA-IND-coal,USA,IND,coal,69746.2667958859,"UN Comtrade, reporter USA (X)",USA_X_coal,69746.2667958859,False,proxy_unit_value
@@ -49656,6 +49832,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-IND-coal,USA,IND,coal,1115364.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-IND-coal,USA,IND,coal,1268181.46455,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-IND-coal,USA,IND,coal,925921.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-IND-coal,USA,IND,coal,1597707.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-IRL-grains,USA,IRL,grains,463.5144536331801,"UN Comtrade, reporter USA (X)",USA_X_grains,463.5144536331801,False,proxy_unit_value
 2010-02,USA-IRL-grains,USA,IRL,grains,403.0218686351573,"UN Comtrade, reporter USA (X)",USA_X_grains,403.0218686351573,False,proxy_unit_value
 2010-03,USA-IRL-grains,USA,IRL,grains,3187.6071803081395,"UN Comtrade, reporter USA (X)",USA_X_grains,3187.6071803081395,False,proxy_unit_value
@@ -49856,6 +50033,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-IRL-grains,USA,IRL,grains,18551.848251,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-IRL-grains,USA,IRL,grains,30090.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-IRL-grains,USA,IRL,grains,33258.824,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-IRL-grains,USA,IRL,grains,95251.38369,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-ISR-grains,USA,ISR,grains,731.2937363340299,"UN Comtrade, reporter USA (X)",USA_X_grains,731.2937363340299,False,proxy_unit_value
 2010-02,USA-ISR-grains,USA,ISR,grains,68051.53935464192,"UN Comtrade, reporter USA (X)",USA_X_grains,68051.53935464192,False,proxy_unit_value
 2010-03,USA-ISR-grains,USA,ISR,grains,65975.42919788146,"UN Comtrade, reporter USA (X)",USA_X_grains,65975.42919788146,False,proxy_unit_value
@@ -50056,6 +50234,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-ISR-grains,USA,ISR,grains,44139.428166,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-ISR-grains,USA,ISR,grains,83.211,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-ISR-grains,USA,ISR,grains,174.251,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-ISR-grains,USA,ISR,grains,33188.095708,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-ITA-coal,USA,ITA,coal,355027.7371496302,"UN Comtrade, reporter USA (X)",USA_X_coal,355027.7371496302,False,proxy_unit_value
 2010-02,USA-ITA-coal,USA,ITA,coal,109255.39876577772,"UN Comtrade, reporter USA (X)",USA_X_coal,109255.39876577772,False,proxy_unit_value
 2010-03,USA-ITA-coal,USA,ITA,coal,332507.575279894,"UN Comtrade, reporter USA (X)",USA_X_coal,332507.575279894,False,proxy_unit_value
@@ -50256,6 +50435,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-ITA-coal,USA,ITA,coal,32159.750162,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-ITA-coal,USA,ITA,coal,53728.433457,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-ITA-coal,USA,ITA,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-ITA-coal,USA,ITA,coal,52344.875886,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-ITA-grains,USA,ITA,grains,70140.12624062606,"UN Comtrade, reporter USA (X)",USA_X_grains,70140.12624062606,False,proxy_unit_value
 2010-02,USA-ITA-grains,USA,ITA,grains,50276.60266321,"UN Comtrade, reporter USA (X)",USA_X_grains,50276.60266321,False,proxy_unit_value
 2010-03,USA-ITA-grains,USA,ITA,grains,47335.71972935651,"UN Comtrade, reporter USA (X)",USA_X_grains,46959.06072935651,False,proxy_unit_value
@@ -50456,6 +50636,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-ITA-grains,USA,ITA,grains,30280.087231,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-ITA-grains,USA,ITA,grains,50906.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-ITA-grains,USA,ITA,grains,266685.229,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-ITA-grains,USA,ITA,grains,414411.46166699997,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-JPN-coal,USA,JPN,coal,273417.9417580798,"UN Comtrade, reporter USA (X)",USA_X_coal,273417.9417580798,False,proxy_unit_value
 2010-02,USA-JPN-coal,USA,JPN,coal,60126.65908828536,"UN Comtrade, reporter USA (X)",USA_X_coal,60126.65908828536,False,proxy_unit_value
 2010-03,USA-JPN-coal,USA,JPN,coal,209308.6451513375,"UN Comtrade, reporter USA (X)",USA_X_coal,209308.6451513375,False,proxy_unit_value
@@ -50656,6 +50837,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-JPN-coal,USA,JPN,coal,451418.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-JPN-coal,USA,JPN,coal,167700.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-JPN-coal,USA,JPN,coal,533785.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-JPN-coal,USA,JPN,coal,319822.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-JPN-grains,USA,JPN,grains,1926545.5806626847,"UN Comtrade, reporter USA (X)",USA_X_grains,1926545.5806626847,False,proxy_unit_value
 2010-02,USA-JPN-grains,USA,JPN,grains,1731596.6886401663,"UN Comtrade, reporter USA (X)",USA_X_grains,1731596.6886401663,False,proxy_unit_value
 2010-03,USA-JPN-grains,USA,JPN,grains,1882092.2548394236,"UN Comtrade, reporter USA (X)",USA_X_grains,1882092.2548394236,False,proxy_unit_value
@@ -50856,6 +51038,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-JPN-grains,USA,JPN,grains,1668423.4966949997,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-JPN-grains,USA,JPN,grains,1718934.9780000001,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-JPN-grains,USA,JPN,grains,1753237.193,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-JPN-grains,USA,JPN,grains,1636349.3134460002,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-KOR-coal,USA,KOR,coal,397389.0575780999,"UN Comtrade, reporter USA (X)",USA_X_coal,397389.0575780999,False,proxy_unit_value
 2010-02,USA-KOR-coal,USA,KOR,coal,219052.02582422816,"UN Comtrade, reporter USA (X)",USA_X_coal,219052.02582422816,False,proxy_unit_value
 2010-03,USA-KOR-coal,USA,KOR,coal,612060.5145669694,"UN Comtrade, reporter USA (X)",USA_X_coal,612060.5145669694,False,proxy_unit_value
@@ -51056,6 +51239,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-KOR-coal,USA,KOR,coal,710891.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-KOR-coal,USA,KOR,coal,611963.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-KOR-coal,USA,KOR,coal,419129.98454000003,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-KOR-coal,USA,KOR,coal,595576.131253,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-KOR-grains,USA,KOR,grains,521770.22743404773,"UN Comtrade, reporter USA (X)",USA_X_grains,521770.22743404773,False,proxy_unit_value
 2010-02,USA-KOR-grains,USA,KOR,grains,634583.5397529652,"UN Comtrade, reporter USA (X)",USA_X_grains,634583.5397529652,False,proxy_unit_value
 2010-03,USA-KOR-grains,USA,KOR,grains,866690.564570273,"UN Comtrade, reporter USA (X)",USA_X_grains,866690.564570273,False,proxy_unit_value
@@ -51256,6 +51440,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-KOR-grains,USA,KOR,grains,831431.539995,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-KOR-grains,USA,KOR,grains,1040825.112,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-KOR-grains,USA,KOR,grains,746355.022,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-KOR-grains,USA,KOR,grains,1084667.164635,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-MAR-coal,USA,MAR,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-02,USA-MAR-coal,USA,MAR,coal,63425.952634507325,"UN Comtrade, reporter USA (X)",USA_X_coal,63425.952634507325,False,proxy_unit_value
 2010-03,USA-MAR-coal,USA,MAR,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
@@ -51456,6 +51641,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-MAR-coal,USA,MAR,coal,571223.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-MAR-coal,USA,MAR,coal,623845.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-MAR-coal,USA,MAR,coal,466707.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-MAR-coal,USA,MAR,coal,434955.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-MAR-grains,USA,MAR,grains,92199.13761758921,"UN Comtrade, reporter USA (X)",USA_X_grains,92199.13761758921,False,proxy_unit_value
 2010-02,USA-MAR-grains,USA,MAR,grains,178410.090728143,"UN Comtrade, reporter USA (X)",USA_X_grains,178410.090728143,False,proxy_unit_value
 2010-03,USA-MAR-grains,USA,MAR,grains,180418.87992349768,"UN Comtrade, reporter USA (X)",USA_X_grains,180418.87992349768,False,proxy_unit_value
@@ -51656,6 +51842,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-MAR-grains,USA,MAR,grains,125844.35079000001,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-MAR-grains,USA,MAR,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-MAR-grains,USA,MAR,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-MAR-grains,USA,MAR,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-MYS-grains,USA,MYS,grains,66643.1760407227,"UN Comtrade, reporter USA (X)",USA_X_grains,66643.1760407227,False,proxy_unit_value
 2010-02,USA-MYS-grains,USA,MYS,grains,33052.30177389636,"UN Comtrade, reporter USA (X)",USA_X_grains,33052.30177389636,False,proxy_unit_value
 2010-03,USA-MYS-grains,USA,MYS,grains,58572.922591050796,"UN Comtrade, reporter USA (X)",USA_X_grains,58469.9505910508,False,proxy_unit_value
@@ -51856,6 +52043,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-MYS-grains,USA,MYS,grains,51986.46864000001,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-MYS-grains,USA,MYS,grains,66337.331,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-MYS-grains,USA,MYS,grains,94282.25899999999,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-MYS-grains,USA,MYS,grains,53479.70053700001,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-NGA-grains,USA,NGA,grains,164070.19378221437,"UN Comtrade, reporter USA (X)",USA_X_grains,164070.19378221437,False,proxy_unit_value
 2010-02,USA-NGA-grains,USA,NGA,grains,305782.8174869664,"UN Comtrade, reporter USA (X)",USA_X_grains,305782.8174869664,False,proxy_unit_value
 2010-03,USA-NGA-grains,USA,NGA,grains,318014.54699072137,"UN Comtrade, reporter USA (X)",USA_X_grains,318014.54699072137,False,proxy_unit_value
@@ -52056,6 +52244,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-NGA-grains,USA,NGA,grains,104668.934777,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-NGA-grains,USA,NGA,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-NGA-grains,USA,NGA,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-NGA-grains,USA,NGA,grains,104023.908125,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-NLD-coal,USA,NLD,coal,340831.05924417626,"UN Comtrade, reporter USA (X)",USA_X_coal,340831.05924417626,False,proxy_unit_value
 2010-02,USA-NLD-coal,USA,NLD,coal,442085.1620415512,"UN Comtrade, reporter USA (X)",USA_X_coal,442085.1620415512,False,proxy_unit_value
 2010-03,USA-NLD-coal,USA,NLD,coal,639237.0268227318,"UN Comtrade, reporter USA (X)",USA_X_coal,639237.0268227318,False,proxy_unit_value
@@ -52256,6 +52445,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-NLD-coal,USA,NLD,coal,519184.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-NLD-coal,USA,NLD,coal,289650.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-NLD-coal,USA,NLD,coal,395729.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-NLD-coal,USA,NLD,coal,895789.4391030001,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-NLD-grains,USA,NLD,grains,64270.893961946735,"UN Comtrade, reporter USA (X)",USA_X_grains,64270.893961946735,False,proxy_unit_value
 2010-02,USA-NLD-grains,USA,NLD,grains,53451.86642926397,"UN Comtrade, reporter USA (X)",USA_X_grains,53451.86642926397,False,proxy_unit_value
 2010-03,USA-NLD-grains,USA,NLD,grains,76034.6339574933,"UN Comtrade, reporter USA (X)",USA_X_grains,75911.42095749329,False,proxy_unit_value
@@ -52456,6 +52646,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-NLD-grains,USA,NLD,grains,83023.20915800001,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-NLD-grains,USA,NLD,grains,59449.32,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-NLD-grains,USA,NLD,grains,298158.07999999996,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-NLD-grains,USA,NLD,grains,130960.73343199998,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-PAK-grains,USA,PAK,grains,193.825,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,True,interpolated_no_weight
 2010-02,USA-PAK-grains,USA,PAK,grains,193.825,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,True,interpolated_no_weight
 2010-03,USA-PAK-grains,USA,PAK,grains,193.825,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
@@ -52656,6 +52847,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-PAK-grains,USA,PAK,grains,3453.310835,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-PAK-grains,USA,PAK,grains,2604.935,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-PAK-grains,USA,PAK,grains,351.41,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-PAK-grains,USA,PAK,grains,1194.25,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-PAN-grains,USA,PAN,grains,74542.46674225102,"UN Comtrade, reporter USA (X)",USA_X_grains,74542.46674225102,False,proxy_unit_value
 2010-02,USA-PAN-grains,USA,PAN,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-03,USA-PAN-grains,USA,PAN,grains,13841.598409638964,"UN Comtrade, reporter USA (X)",USA_X_grains,13841.598409638964,False,proxy_unit_value
@@ -52856,6 +53048,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-PAN-grains,USA,PAN,grains,86628.729872,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-PAN-grains,USA,PAN,grains,101185.748,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-PAN-grains,USA,PAN,grains,153959.606,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-PAN-grains,USA,PAN,grains,99784.65450799999,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-PER-grains,USA,PER,grains,152294.09399198904,"UN Comtrade, reporter USA (X)",USA_X_grains,152294.09399198904,False,proxy_unit_value
 2010-02,USA-PER-grains,USA,PER,grains,50360.233533973806,"UN Comtrade, reporter USA (X)",USA_X_grains,50360.233533973806,False,proxy_unit_value
 2010-03,USA-PER-grains,USA,PER,grains,208731.71807624475,"UN Comtrade, reporter USA (X)",USA_X_grains,208731.71807624475,False,proxy_unit_value
@@ -53056,6 +53249,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-PER-grains,USA,PER,grains,385.948855,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-PER-grains,USA,PER,grains,27314.521,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-PER-grains,USA,PER,grains,41139.482,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-PER-grains,USA,PER,grains,1647.980163,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-PHL-grains,USA,PHL,grains,153748.44785466697,"UN Comtrade, reporter USA (X)",USA_X_grains,153748.44785466697,False,proxy_unit_value
 2010-02,USA-PHL-grains,USA,PHL,grains,205134.10616001216,"UN Comtrade, reporter USA (X)",USA_X_grains,205134.10616001216,False,proxy_unit_value
 2010-03,USA-PHL-grains,USA,PHL,grains,73652.89236826147,"UN Comtrade, reporter USA (X)",USA_X_grains,73652.89236826147,False,proxy_unit_value
@@ -53256,6 +53450,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-PHL-grains,USA,PHL,grains,327844.589072,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-PHL-grains,USA,PHL,grains,153918.077,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-PHL-grains,USA,PHL,grains,378079.578,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-PHL-grains,USA,PHL,grains,302812.70968800003,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-PRT-grains,USA,PRT,grains,734.1626035694173,"UN Comtrade, reporter USA (X)",USA_X_grains,734.1626035694173,False,proxy_unit_value
 2010-02,USA-PRT-grains,USA,PRT,grains,6636.879680678084,"UN Comtrade, reporter USA (X)",USA_X_grains,6636.879680678084,False,proxy_unit_value
 2010-03,USA-PRT-grains,USA,PRT,grains,77.18421534711892,"UN Comtrade, reporter USA (X)",USA_X_grains,77.18421534711892,False,proxy_unit_value
@@ -53456,6 +53651,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-PRT-grains,USA,PRT,grains,157102.389743,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-PRT-grains,USA,PRT,grains,85383.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-PRT-grains,USA,PRT,grains,133445.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-PRT-grains,USA,PRT,grains,148092.919847,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-SAU-grains,USA,SAU,grains,4246.132083296057,"UN Comtrade, reporter USA (X)",USA_X_grains,4246.132083296057,False,proxy_unit_value
 2010-02,USA-SAU-grains,USA,SAU,grains,23799.92385105951,"UN Comtrade, reporter USA (X)",USA_X_grains,23799.92385105951,False,proxy_unit_value
 2010-03,USA-SAU-grains,USA,SAU,grains,158258.35454419834,"UN Comtrade, reporter USA (X)",USA_X_grains,158258.35454419834,False,proxy_unit_value
@@ -53656,6 +53852,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-SAU-grains,USA,SAU,grains,1696.748675,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-SAU-grains,USA,SAU,grains,73374.861,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-SAU-grains,USA,SAU,grains,399.507,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-SAU-grains,USA,SAU,grains,95833.33001899999,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-THA-grains,USA,THA,grains,30017.63711682153,"UN Comtrade, reporter USA (X)",USA_X_grains,30017.63711682153,False,proxy_unit_value
 2010-02,USA-THA-grains,USA,THA,grains,71914.09692169525,"UN Comtrade, reporter USA (X)",USA_X_grains,71914.09692169525,False,proxy_unit_value
 2010-03,USA-THA-grains,USA,THA,grains,52228.5854561694,"UN Comtrade, reporter USA (X)",USA_X_grains,52104.5814561694,False,proxy_unit_value
@@ -53856,6 +54053,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-THA-grains,USA,THA,grains,25322.242086,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-THA-grains,USA,THA,grains,84555.809,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-THA-grains,USA,THA,grains,130884.601,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-THA-grains,USA,THA,grains,264544.23760600004,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-TUR-coal,USA,TUR,coal,218429.74689353464,"UN Comtrade, reporter USA (X)",USA_X_coal,218429.74689353464,False,proxy_unit_value
 2010-02,USA-TUR-coal,USA,TUR,coal,323815.6002870297,"UN Comtrade, reporter USA (X)",USA_X_coal,323815.6002870297,False,proxy_unit_value
 2010-03,USA-TUR-coal,USA,TUR,coal,188488.14306960045,"UN Comtrade, reporter USA (X)",USA_X_coal,188488.14306960045,False,proxy_unit_value
@@ -54056,6 +54254,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-TUR-coal,USA,TUR,coal,459791.219886,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-TUR-coal,USA,TUR,coal,205869.179861,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-TUR-coal,USA,TUR,coal,218341.39225600002,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-TUR-coal,USA,TUR,coal,183256.804438,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-TUR-grains,USA,TUR,grains,117147.99491602613,"UN Comtrade, reporter USA (X)",USA_X_grains,117147.99491602613,False,proxy_unit_value
 2010-02,USA-TUR-grains,USA,TUR,grains,187499.15767585312,"UN Comtrade, reporter USA (X)",USA_X_grains,187499.15767585312,False,proxy_unit_value
 2010-03,USA-TUR-grains,USA,TUR,grains,29628.462720017145,"UN Comtrade, reporter USA (X)",USA_X_grains,29469.028720017144,False,proxy_unit_value
@@ -54256,6 +54455,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-TUR-grains,USA,TUR,grains,227.29816200000002,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-TUR-grains,USA,TUR,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-TUR-grains,USA,TUR,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-TUR-grains,USA,TUR,grains,425.064685,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-TWN-coal,USA,TWN,coal,39.02600779819378,"UN Comtrade, reporter USA (X)",USA_X_coal,39.02600779819378,False,proxy_unit_value
 2010-02,USA-TWN-coal,USA,TWN,coal,78.05201559638756,"UN Comtrade, reporter USA (X)",USA_X_coal,78.05201559638756,False,proxy_unit_value
 2010-03,USA-TWN-coal,USA,TWN,coal,106.38596646356935,"UN Comtrade, reporter USA (X)",USA_X_coal,106.38596646356935,False,proxy_unit_value
@@ -54456,6 +54656,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-TWN-coal,USA,TWN,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-TWN-coal,USA,TWN,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-TWN-coal,USA,TWN,coal,3.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-TWN-coal,USA,TWN,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-TWN-grains,USA,TWN,grains,568650.1859814014,"UN Comtrade, reporter USA (X)",USA_X_grains,568650.1859814014,False,proxy_unit_value
 2010-02,USA-TWN-grains,USA,TWN,grains,559692.33710669,"UN Comtrade, reporter USA (X)",USA_X_grains,559692.33710669,False,proxy_unit_value
 2010-03,USA-TWN-grains,USA,TWN,grains,435522.7184119635,"UN Comtrade, reporter USA (X)",USA_X_grains,435522.7184119635,False,proxy_unit_value
@@ -54656,6 +54857,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-TWN-grains,USA,TWN,grains,564825.0165019999,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-TWN-grains,USA,TWN,grains,509811.189,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-TWN-grains,USA,TWN,grains,292266.903,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-TWN-grains,USA,TWN,grains,196858.027733,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-UKR-coal,USA,UKR,coal,45263.54530520396,"UN Comtrade, reporter USA (X)",USA_X_coal,45263.54530520396,False,proxy_unit_value
 2010-02,USA-UKR-coal,USA,UKR,coal,241965.6637956116,"UN Comtrade, reporter USA (X)",USA_X_coal,241965.6637956116,False,proxy_unit_value
 2010-03,USA-UKR-coal,USA,UKR,coal,160632.36530246644,"UN Comtrade, reporter USA (X)",USA_X_coal,160632.36530246644,False,proxy_unit_value
@@ -54856,6 +55058,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-UKR-coal,USA,UKR,coal,64200.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-07,USA-UKR-coal,USA,UKR,coal,222637.404782,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2026-08,USA-UKR-coal,USA,UKR,coal,130292.63482199999,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
+2026-09,USA-UKR-coal,USA,UKR,coal,0.0,"UN Comtrade, reporter USA (X)",USA_X_coal,0.0,False,reported
 2010-01,USA-VNM-grains,USA,VNM,grains,21587.637019606518,"UN Comtrade, reporter USA (X)",USA_X_grains,21587.637019606518,False,proxy_unit_value
 2010-02,USA-VNM-grains,USA,VNM,grains,22986.805043483862,"UN Comtrade, reporter USA (X)",USA_X_grains,22986.805043483862,False,proxy_unit_value
 2010-03,USA-VNM-grains,USA,VNM,grains,30167.334159274826,"UN Comtrade, reporter USA (X)",USA_X_grains,30167.334159274826,False,proxy_unit_value
@@ -55056,6 +55259,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-VNM-grains,USA,VNM,grains,345085.509457,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-VNM-grains,USA,VNM,grains,348116.781,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-VNM-grains,USA,VNM,grains,206338.05299999999,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-VNM-grains,USA,VNM,grains,177263.783149,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,USA-YEM-grains,USA,YEM,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-02,USA-YEM-grains,USA,YEM,grains,37209.45691513834,"UN Comtrade, reporter USA (X)",USA_X_grains,37209.45691513834,False,proxy_unit_value
 2010-03,USA-YEM-grains,USA,YEM,grains,4177.112938026985,"UN Comtrade, reporter USA (X)",USA_X_grains,4177.112938026985,False,proxy_unit_value
@@ -55256,6 +55460,7 @@ month,route_id,origin,destination,commodity,tonnes,source,group_id,proxy_tonnes,
 2026-06,USA-YEM-grains,USA,YEM,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-07,USA-YEM-grains,USA,YEM,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2026-08,USA-YEM-grains,USA,YEM,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
+2026-09,USA-YEM-grains,USA,YEM,grains,0.0,"UN Comtrade, reporter USA (X)",USA_X_grains,0.0,False,reported
 2010-01,ZAF-CHN-coal,ZAF,CHN,coal,234790.0,"UN Comtrade, reporter ZAF (X)",ZAF_X_coal,0.0,False,reported
 2010-02,ZAF-CHN-coal,ZAF,CHN,coal,1041830.0,"UN Comtrade, reporter ZAF (X)",ZAF_X_coal,0.0,False,reported
 2010-03,ZAF-CHN-coal,ZAF,CHN,coal,401416.0,"UN Comtrade, reporter ZAF (X)",ZAF_X_coal,0.0,False,reported

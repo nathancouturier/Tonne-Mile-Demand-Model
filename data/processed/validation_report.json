@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-17T16:27:50Z",
+  "generated_at": "2026-12-21T23:40:18Z",
   "summary": {
-    "pass": 30,
+    "pass": 31,
     "warn": 6,
-    "fail": 1
+    "fail": 0
   },
   "checks": [
     {
@@ -36,13 +36,10 @@
     {
       "dataset": "imf_portwatch",
       "check": "metadata_hashes",
-      "status": "fail",
-      "message": "2 of 5 listed files are missing or differ from their recorded hash",
+      "status": "pass",
+      "message": "5 listed files match their recorded hash",
       "details": {
-        "files": [
-          "dry_bulk_monthly_by_country.csv",
-          "ports_database.csv"
-        ]
+        "files": []
       }
     },
     {
@@ -195,7 +192,7 @@
           "export_dry_bulk_t": 0.0,
           "import_dry_bulk_t": 0.0
         },
-        "rows": 2839
+        "rows": 2902
       }
     },
     {
@@ -204,7 +201,7 @@
       "status": "pass",
       "message": "0 missing days",
       "details": {
-        "days": 2839
+        "days": 2902
       }
     },
     {
@@ -213,9 +210,9 @@
       "status": "warn",
       "message": "1 robust outliers beyond 4 MAD",
       "details": {
-        "n": 404,
+        "n": 413,
         "flagged": {
-          "2020-02-09 00:00:00": 71705262.0
+          "2020-02-09 00:00:00": 71719994.0
         }
       }
     },
@@ -223,15 +220,15 @@
       "dataset": "imf_portwatch",
       "check": "dry_bulk_share_of_unctad_dry_cargo",
       "status": "pass",
-      "message": "PortWatch dry bulk exports as a share of UNCTAD world dry cargo loaded: 2019: 62%, 2020: 64%, 2021: 64%, 2022: 65%, 2023: 67%, 2024: 64%",
+      "message": "PortWatch dry bulk exports as a share of UNCTAD world dry cargo loaded: 2019: 62%, 2020: 65%, 2021: 64%, 2022: 65%, 2023: 67%, 2024: 64%",
       "details": {
         "ratio_by_year": {
-          "2019": 0.6238721161587234,
-          "2020": 0.64468819094575,
-          "2021": 0.6365868301674236,
-          "2022": 0.6529657634019203,
-          "2023": 0.6738216681625935,
-          "2024": 0.6430183143416871
+          "2019": 0.6241291301961704,
+          "2020": 0.6450234912392352,
+          "2021": 0.6367687359869393,
+          "2022": 0.6530655058757243,
+          "2023": 0.6748820105216244,
+          "2024": 0.6443752758493662
         }
       }
     },
@@ -242,31 +239,31 @@
       "message": "highest missing share 2.1%",
       "details": {
         "missing_share": {
-          "netWgt": 0.02065047986219342,
+          "netWgt": 0.020575727837749427,
           "period": 0.0,
           "partnerCode": 0.0
         },
-        "rows": 243820
+        "rows": 244560
       }
     },
     {
       "dataset": "un_comtrade",
       "check": "estimated_weights_share",
       "status": "warn",
-      "message": "7.3% of records carry an estimated net weight",
+      "message": "7.4% of records carry an estimated net weight",
       "details": {
-        "share_estimated": 0.07323025182511689,
-        "rows": 243820
+        "share_estimated": 0.07365881583251553,
+        "rows": 244560
       }
     },
     {
       "dataset": "un_comtrade:exporters_a",
       "check": "monthly_continuity",
       "status": "pass",
-      "message": "0 missing months between 2010-01 and 2026-09",
+      "message": "0 missing months between 2010-01 and 2026-10",
       "details": {
         "first": "2010-01",
-        "last": "2026-09",
+        "last": "2026-10",
         "gaps": []
       }
     },
@@ -285,10 +282,10 @@
       "dataset": "un_comtrade:importers_and_mirror",
       "check": "monthly_continuity",
       "status": "pass",
-      "message": "0 missing months between 2010-01 and 2026-08",
+      "message": "0 missing months between 2010-01 and 2026-10",
       "details": {
         "first": "2010-01",
-        "last": "2026-08",
+        "last": "2026-10",
         "gaps": []
       }
     },
@@ -296,10 +293,10 @@
       "dataset": "un_comtrade:minor_bulks",
       "check": "monthly_continuity",
       "status": "pass",
-      "message": "0 missing months between 2010-01 and 2026-09",
+      "message": "0 missing months between 2010-01 and 2026-10",
       "details": {
         "first": "2010-01",
-        "last": "2026-09",
+        "last": "2026-10",
         "gaps": []
       }
     },
@@ -311,7 +308,7 @@
       "details": {
         "share_by_reporter": {
           "BRA": 0.012,
-          "USA": 0.359,
+          "USA": 0.357,
           "ZAF": 0.01
         },
         "years_mostly_weightless": {
@@ -533,14 +530,14 @@
       "dataset": "reconciliation",
       "check": "reconcile:Australia coal to Japan",
       "status": "pass",
-      "message": "median absolute gap 1.1%, mean gap -2.5% (AUS exports relative to JPN imports), 189 overlapping periods",
+      "message": "median absolute gap 1.1%, mean gap -2.3% (AUS exports relative to JPN imports), 191 overlapping periods",
       "details": {
-        "median_abs_rel_gap": 0.010955681522549946,
-        "mean_rel_gap": -0.02524265627654514,
-        "log_correlation": 0.2654864978615463,
-        "n_overlap": 189,
-        "total_a": 21039328851.939125,
-        "total_b": 21586344614.76251,
+        "median_abs_rel_gap": 0.010521514178336728,
+        "mean_rel_gap": -0.02329941482612452,
+        "log_correlation": 0.2650275674470226,
+        "n_overlap": 191,
+        "total_a": 21252857852.359123,
+        "total_b": 21761983669.76251,
         "basis": "12-month rolling sums, tonnes"
       }
     }

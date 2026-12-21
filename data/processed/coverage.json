@@ -22,50 +22,50 @@
     {
       "group_id": "AUS_X_coal",
       "first_month": "2010-01",
-      "last_month": "2026-08",
-      "n_months": 200
+      "last_month": "2026-10",
+      "n_months": 202
     },
     {
       "group_id": "AUS_X_grains",
       "first_month": "2010-01",
-      "last_month": "2026-08",
-      "n_months": 200
+      "last_month": "2026-10",
+      "n_months": 202
     },
     {
       "group_id": "AUS_X_iron_ore",
       "first_month": "2010-01",
-      "last_month": "2026-08",
-      "n_months": 200
+      "last_month": "2026-10",
+      "n_months": 202
     },
     {
       "group_id": "BRA_COMEX_X_grains",
       "first_month": "1997-01",
-      "last_month": "2026-10",
-      "n_months": 358
+      "last_month": "2026-11",
+      "n_months": 359
     },
     {
       "group_id": "BRA_COMEX_X_iron_ore",
       "first_month": "1997-01",
-      "last_month": "2026-10",
-      "n_months": 358
+      "last_month": "2026-11",
+      "n_months": 359
     },
     {
       "group_id": "CAN_X_coal",
       "first_month": "2010-01",
-      "last_month": "2026-08",
-      "n_months": 200
+      "last_month": "2026-09",
+      "n_months": 201
     },
     {
       "group_id": "CAN_X_grains",
       "first_month": "2010-01",
-      "last_month": "2026-08",
-      "n_months": 200
+      "last_month": "2026-09",
+      "n_months": 201
     },
     {
       "group_id": "CAN_X_iron_ore",
       "first_month": "2010-01",
-      "last_month": "2026-08",
-      "n_months": 200
+      "last_month": "2026-09",
+      "n_months": 201
     },
     {
       "group_id": "COL_X_coal",
@@ -76,8 +76,8 @@
     {
       "group_id": "IDN_X_coal",
       "first_month": "2012-12",
-      "last_month": "2026-09",
-      "n_months": 166
+      "last_month": "2026-10",
+      "n_months": 167
     },
     {
       "group_id": "IND_M_coal_RUS_MOZ",
@@ -88,8 +88,8 @@
     {
       "group_id": "JPN_M_coal_RUS",
       "first_month": "2010-01",
-      "last_month": "2026-08",
-      "n_months": 200
+      "last_month": "2026-10",
+      "n_months": 202
     },
     {
       "group_id": "UKR_X_grains",
@@ -100,14 +100,14 @@
     {
       "group_id": "USA_X_coal",
       "first_month": "2010-01",
-      "last_month": "2026-08",
-      "n_months": 200
+      "last_month": "2026-09",
+      "n_months": 201
     },
     {
       "group_id": "USA_X_grains",
       "first_month": "2010-01",
-      "last_month": "2026-08",
-      "n_months": 200
+      "last_month": "2026-09",
+      "n_months": 201
     },
     {
       "group_id": "ZAF_X_coal",
@@ -191,8 +191,7 @@
     "IDN_X_coal": [
       "2013-09",
       "2014-11",
-      "2014-12",
-      "2026-02"
+      "2014-12"
     ],
     "UKR_X_grains": [
       "2015-03",
@@ -704,20 +703,20 @@
       {
         "group_id": "AUS_X_minor_bulks",
         "first_month": "2010-01",
-        "last_month": "2026-08",
-        "n_months": 200
+        "last_month": "2026-10",
+        "n_months": 202
       },
       {
         "group_id": "BRA_COMEX_X_minor_bulks",
         "first_month": "1997-01",
-        "last_month": "2026-10",
-        "n_months": 358
+        "last_month": "2026-11",
+        "n_months": 359
       },
       {
         "group_id": "CAN_X_minor_bulks",
         "first_month": "2010-01",
-        "last_month": "2026-08",
-        "n_months": 200
+        "last_month": "2026-09",
+        "n_months": 201
       },
       {
         "group_id": "COL_X_minor_bulks",
@@ -728,8 +727,8 @@
       {
         "group_id": "IDN_X_minor_bulks",
         "first_month": "2012-12",
-        "last_month": "2026-09",
-        "n_months": 166
+        "last_month": "2026-10",
+        "n_months": 167
       },
       {
         "group_id": "UKR_X_minor_bulks",
@@ -740,8 +739,8 @@
       {
         "group_id": "USA_X_minor_bulks",
         "first_month": "2010-01",
-        "last_month": "2026-08",
-        "n_months": 200
+        "last_month": "2026-09",
+        "n_months": 201
       },
       {
         "group_id": "ZAF_X_minor_bulks",
