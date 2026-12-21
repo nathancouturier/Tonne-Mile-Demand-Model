@@ -5,14 +5,14 @@
   "source_url": "https://data-explorer.oecd.org/",
   "licence": "OECD terms and conditions (free use with attribution)",
   "frequency": "monthly",
-  "coverage": "1960-01 to 2026-10, except 2025-10",
+  "coverage": "1960-01 to 2026-11, except 2025-10",
   "units": "index, base 2015, not seasonally adjusted",
-  "retrieved_at": "2026-12-16T02:27:48Z",
+  "retrieved_at": "2026-12-21T23:27:06Z",
   "files": [
     "cpi_usa_monthly.csv"
   ],
   "sha256": {
-    "cpi_usa_monthly.csv": "e3b3603e051d68014e547e237b3f4e9c550f10486dca3750548723003d3fa10e"
+    "cpi_usa_monthly.csv": "7c07b769a8f5e508e47e9b21bc6d82b8ed5491077ae7e6e9beffad6893d534d6"
   },
   "limitations": [
     "Used only to convert the Kilian freight index back to nominal terms.",
