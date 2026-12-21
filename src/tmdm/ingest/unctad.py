@@ -94,10 +94,18 @@ def fetch() -> None:
     write_metadata(meta)
 
 
+#: UNCTAD renamed these measures in the bulk files it published in November 2026.
+RENAMED_COLUMNS = {
+    "Thousands of dead weight tons": "Dead weight tons in thousands",
+    "Thousands of gross tonnage": "Gross Tonnage in thousands",
+}
+
+
 def _read(name: str) -> pd.DataFrame:
-    return pd.read_csv(
+    df = pd.read_csv(
         raw_dir(DATASET_ID) / name, dtype={"Economy": str, "ShipType": str, "CommercialMarket": str, "CargoType": str}
     )
+    return df.rename(columns=RENAMED_COLUMNS)
 
 
 def world_bulk_fleet() -> pd.DataFrame:

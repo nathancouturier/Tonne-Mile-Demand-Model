@@ -42,6 +42,7 @@ def main() -> int:
     )
     # 2. Latest fleet in the annual chart equals the UNCTAD raw World bulk carrier row
     uf = pd.read_csv(RAW / "unctadstat_maritime" / "US_MerchantFleet.csv", dtype=str)
+    uf = uf.rename(columns={"Thousands of dead weight tons": "Dead weight tons in thousands"})
     w = uf[(uf["Economy Label"] == "World") & (uf["ShipType Label"] == "Bulk carriers")].copy()
     w["Year"] = w["Year"].astype(int)
     last_year = int(fleet["annual"]["year"][-1])
