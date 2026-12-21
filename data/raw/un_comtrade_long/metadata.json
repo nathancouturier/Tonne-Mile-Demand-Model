@@ -7,7 +7,7 @@
   "frequency": "annual",
   "coverage": "SITC Revision 2 1980 to 1995; HS as reported 1988 to 2025",
   "units": "kilograms (netWgt); values in current US dollars (primaryValue)",
-  "retrieved_at": "2026-12-16T02:27:10Z",
+  "retrieved_at": "2026-12-21T23:27:14Z",
   "files": [
     "done_shard0of3.csv",
     "done_shard1of3.csv",
@@ -20,13 +20,13 @@
     "records_shard2of3.csv.gz"
   ],
   "sha256": {
-    "done_shard0of3.csv": "940eb4cf36b46933a73372512295a9cee382c57887809c0171f1df9e14077304",
+    "done_shard0of3.csv": "2e796f654697e29d0793c6eea8811ad34617362f0abad6a3311a78b3f9f52cc5",
     "done_shard1of3.csv": "89379179a54b2972da9eb9c4857afee6d15c99ba5fac4c84d312674cebd8a862",
     "done_shard2of3.csv": "0aef6ca8f04a309e910536e830b1779f87b9f1775d857147e15147310d6b87f9",
-    "fetch_log_shard0of3.csv": "24ca936eccf9e7a70561a2e90d9923c09a06de571f08ef62ea102f5ca6f5f555",
+    "fetch_log_shard0of3.csv": "695f488d6e46be1dea2013029d46b4bc6ad24677428e67edd4361fd9a641eaec",
     "fetch_log_shard1of3.csv": "8f41376c713078e4098411b02957b12394e09e535ea02e7a5c16383b50fdafd9",
     "fetch_log_shard2of3.csv": "7aab8f5373a831c76db948bac794c34f15fa0b5016472498b6cd932941141bd3",
-    "records_shard0of3.csv.gz": "d003181447576c4f98408cd61eaa067942493d88dd4b8966c19f3a12fcf55c14",
+    "records_shard0of3.csv.gz": "35f7cfbdcb1775a1dd0fcedd3e2d0a04a2307de0672f48a611ce2c2e539bdd2d",
     "records_shard1of3.csv.gz": "4719b94cdd22756269fa0345776646dab0a5c2cad08c1f2cacc453c822739041",
     "records_shard2of3.csv.gz": "390f85bb2095e5f64b8130eb0a3ea89cb9ec019b7b4c4544dfc3b7d0f19861dc"
   },

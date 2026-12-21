@@ -7,7 +7,7 @@
   "frequency": "monthly from 2010; annual from 2000 (annual unit values)",
   "coverage": "2010-01 to latest published month per reporter; 4 reporter groups",
   "units": "kilograms (netWgt); values in current US dollars (primaryValue)",
-  "retrieved_at": "2026-12-16T02:25:50Z",
+  "retrieved_at": "2026-12-21T23:26:05Z",
   "files": [
     "availability.csv",
     "done_shard0of3.csv",
@@ -16,25 +16,25 @@
     "fetch_log_shard0of3.csv",
     "fetch_log_shard1of3.csv",
     "fetch_log_shard2of3.csv",
-    "partnerAreas.json",
     "records_shard0of3.csv",
     "records_shard1of3.csv",
     "records_shard2of3.csv",
-    "reporters.json"
+    "reporters.json",
+    "partnerAreas.json"
   ],
   "sha256": {
     "availability.csv": "e9ef0ecada20d506ddf99779b58d83e6ba12417592473187ff805b679f2f2d02",
-    "done_shard0of3.csv": "4812bd62fdf529004da804013b9a9922b98e420759b1a1f658d7ed50044bd0ae",
+    "done_shard0of3.csv": "df7952cd85455e92e61d9ddc81fa1ddca36ad80094d2de46273d4fcae416f930",
     "done_shard1of3.csv": "897768baaf1649cbdc1560a0e4ff6c51fe7ccb8d9bd69e2d0b6e3b465c6b89b2",
     "done_shard2of3.csv": "acae51a3f67e1adf786e1b89dd5cacc8b229789ad27f9c1bf18ea07b7bf2f730",
-    "fetch_log_shard0of3.csv": "bfa525dd5f108c4d65fce6f0cad70a2ff20c2e7714f56089ff8fe03538bcc811",
+    "fetch_log_shard0of3.csv": "b9fffb14aa048c64f12d7291dabee2687f525f26e3c22553fa67af9e686f90b3",
     "fetch_log_shard1of3.csv": "e60c0305078b0abc59db20758a7521e33a7606b30cd5857e7b8dc19419860ef9",
     "fetch_log_shard2of3.csv": "78e02a6debf9c66485740fdb37268df328d6049bc8e58a6c316e9a8029820de1",
-    "partnerAreas.json": "624c1b17fffb8bc74608c4caee4e80f5635bafb479bacf2b17bd7ad94d347a22",
-    "records_shard0of3.csv": "bc1ed4f37540ead6ddd9c58233c06c33e3e7d2e2b1f95fec95a7617e2c88e7fd",
+    "records_shard0of3.csv": "49b77e2907118477bf5fcec7cd7521e657b1cd0612aa30968617b947e417cddc",
     "records_shard1of3.csv": "91599195fcc1e0d86556068b6db69cc3127ad88d4a5bb17236264a8cf4f8dfd7",
     "records_shard2of3.csv": "bdb35767554d3a3db7ad7395198f4d1910be099ff4eb390c6e756217558ebaac",
-    "reporters.json": "e4e1114a11f59580428ece93ab22f4a1c2522ff239860bc54d52c94ec4bcd34d"
+    "reporters.json": "e4e1114a11f59580428ece93ab22f4a1c2522ff239860bc54d52c94ec4bcd34d",
+    "partnerAreas.json": "624c1b17fffb8bc74608c4caee4e80f5635bafb479bacf2b17bd7ad94d347a22"
   },
   "limitations": [
     "Reporter customs data are used as reported; mirror flows between two reporters differ by timing, valuation and routing.",
