@@ -11,34 +11,34 @@
   },
   "robustness": {
     "levels_with_month_dummies": {
-      "elasticity": -1.7378493589262856,
-      "std_error": 0.8142935678054628,
-      "t_stat": -2.1341803836297317,
-      "intercept": 19.333576236756663,
+      "elasticity": -1.7378493589262805,
+      "std_error": 0.8142935678076544,
+      "t_stat": -2.1341803836239817,
+      "intercept": 19.333576236756613,
       "r_squared": 0.20491659195955148,
       "n_obs": 154,
-      "durbin_watson": 0.3187658313584982,
-      "residual_std": 0.46254063601606665
+      "durbin_watson": 0.3187658313584981,
+      "residual_std": 0.4625406360160666
     },
     "levels_plain": {
-      "elasticity": -0.0021813580261943466,
-      "std_error": 0.5270885543887811,
-      "t_stat": -0.004138503877633766,
-      "intercept": 7.119948956740548,
+      "elasticity": -0.00218135802618874,
+      "std_error": 0.5270885543833489,
+      "t_stat": -0.00413850387766578,
+      "intercept": 7.119948956740522,
       "r_squared": 1.5766485339518965e-07,
       "n_obs": 154,
-      "durbin_watson": 0.33736747316373333,
+      "durbin_watson": 0.33736747316373306,
       "residual_std": 0.49961017668575597
     },
     "quarterly_four_quarter_changes": {
-      "elasticity": 4.553547278203735,
-      "std_error": 1.149822380301483,
-      "t_stat": 3.9602179921126566,
-      "intercept": 0.0892696668274319,
-      "r_squared": 0.14154178993428657,
+      "elasticity": 4.5535472782037285,
+      "std_error": 1.1498223803014842,
+      "t_stat": 3.9602179921126472,
+      "intercept": 0.08926966682743184,
+      "r_squared": 0.1415417899342859,
       "n_obs": 48,
-      "durbin_watson": 0.6074702044794901,
-      "residual_std": 0.5039211672858768
+      "durbin_watson": 0.6074702044794899,
+      "residual_std": 0.5039211672858769
     },
     "first_half": {
       "elasticity": 1.9188723884285026,
@@ -52,13 +52,13 @@
     },
     "second_half": {
       "elasticity": 3.0370867629058367,
-      "std_error": 1.1995107167214991,
-      "t_stat": 2.5319379981921277,
+      "std_error": 1.1995107167214993,
+      "t_stat": 2.5319379981921273,
       "intercept": 0.10112180197126741,
-      "r_squared": 0.08027902864542324,
+      "r_squared": 0.08027902864542313,
       "n_obs": 71,
       "durbin_watson": 0.4299220247812713,
-      "residual_std": 0.6414301564975152
+      "residual_std": 0.6414301564975153
     }
   },
   "window_months": 3,

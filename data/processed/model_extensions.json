@@ -24,22 +24,22 @@
         }
       ],
       "coefficients": {
-        "oil": 0.49431302183735537,
+        "oil": 0.49431302183735526,
         "iron_ore": 0.8308864114710488
       },
       "t_stats": {
-        "oil": 2.847729269989403,
-        "iron_ore": 4.181951286464193
+        "oil": 2.8477292699894035,
+        "iron_ore": 4.181951286464194
       },
       "n_obs": 140,
       "unexplained_physical": 0.9104720112276508,
-      "unexplained_extended": 0.5546112386277767,
+      "unexplained_extended": 0.5546112386277768,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.05751037971033168,
-      "oos_r2_extended": 0.6175709585627701,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.61757095856277,
       "oos_unexplained_physical": 0.9376789255384004,
-      "oos_unexplained_extended": 0.6162080319487288,
+      "oos_unexplained_extended": 0.616208031948729,
       "id": "headline",
       "label": "Headline: major bulks, oil and iron ore",
       "oos_r2_gain": null,
@@ -50,8 +50,8 @@
         "2012-12",
         "2025-09"
       ],
-      "elasticity": 2.291798153988973,
-      "elasticity_se": 0.9205411165619144,
+      "elasticity": 2.2917981539889722,
+      "elasticity_se": 0.9205411165619147,
       "r_squared_balance": 0.05920236738107887,
       "signals": [
         {
@@ -68,21 +68,21 @@
         }
       ],
       "coefficients": {
-        "oil": 0.5038120063237798,
+        "oil": 0.5038120063237799,
         "iron_ore": 0.8425121339956338
       },
       "t_stats": {
-        "oil": 2.9025681226860347,
-        "iron_ore": 4.154913191923509
+        "oil": 2.902568122686034,
+        "iron_ore": 4.154913191923507
       },
       "n_obs": 140,
       "unexplained_physical": 0.9208671684444901,
-      "unexplained_extended": 0.5544458329819101,
+      "unexplained_extended": 0.5544458329819102,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.04130169029870434,
-      "oos_r2_extended": 0.6158723118110137,
-      "oos_unexplained_physical": 0.9492722394178326,
+      "oos_r2_physical": 0.04130169029870412,
+      "oos_r2_extended": 0.6158723118110135,
+      "oos_unexplained_physical": 0.9492722394178327,
       "oos_unexplained_extended": 0.6156478432787769,
       "id": "minor_bulks",
       "label": "Minor bulks added to tonne-miles",
@@ -124,27 +124,27 @@
         }
       ],
       "coefficients": {
-        "oil": 0.49534131394716135,
-        "iron_ore": 0.8155644358910071,
-        "cli_china": 0.6350739221904177
+        "oil": 0.4953413139471613,
+        "iron_ore": 0.8155644358910075,
+        "cli_china": 0.6350739221904197
       },
       "t_stats": {
-        "oil": 2.8610250107419692,
-        "iron_ore": 3.9950725032799532,
-        "cli_china": 0.49821236763508125
+        "oil": 2.861025010741968,
+        "iron_ore": 3.9950725032799537,
+        "cli_china": 0.49821236763508275
       },
       "n_obs": 140,
       "unexplained_physical": 0.9104720112276508,
-      "unexplained_extended": 0.5514124826022414,
+      "unexplained_extended": 0.5514124826022415,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.05751037971033168,
+      "oos_r2_physical": 0.05751037971033157,
       "oos_r2_extended": 0.5923302985703618,
       "oos_unexplained_physical": 0.9376789255384004,
       "oos_unexplained_extended": 0.6574609902838063,
       "id": "cli_china_lead0",
       "label": "China leading indicator added, 0 months earlier",
-      "oos_r2_gain": -0.02524065999240832,
+      "oos_r2_gain": -0.02524065999240821,
       "clears_margin": false
     },
     {
@@ -176,24 +176,24 @@
         }
       ],
       "coefficients": {
-        "oil": 0.4627563564533109,
-        "iron_ore": 0.7395387291730939,
+        "oil": 0.4627563564533108,
+        "iron_ore": 0.739538729173094,
         "cli_china": 2.4991693258710796
       },
       "t_stats": {
-        "oil": 2.6429255281656734,
-        "iron_ore": 3.6608354490945354,
-        "cli_china": 1.6013548596416196
+        "oil": 2.642925528165672,
+        "iron_ore": 3.6608354490945363,
+        "cli_china": 1.6013548596416194
       },
       "n_obs": 140,
       "unexplained_physical": 0.9104720112276508,
-      "unexplained_extended": 0.5341971768224123,
+      "unexplained_extended": 0.5341971768224124,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.05751037971033168,
-      "oos_r2_extended": 0.4518133022284886,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.4518133022284885,
       "oos_unexplained_physical": 0.9376789255384004,
-      "oos_unexplained_extended": 0.688477193564436,
+      "oos_unexplained_extended": 0.6884771935644363,
       "id": "cli_china_lead3",
       "label": "China leading indicator added, 3 months earlier",
       "oos_r2_gain": -0.16575765633428152,
@@ -228,27 +228,27 @@
         }
       ],
       "coefficients": {
-        "oil": 0.42436091043445473,
-        "iron_ore": 0.6724384068752378,
-        "cli_china": 4.348565100824362
+        "oil": 0.4243609104344548,
+        "iron_ore": 0.6724384068752379,
+        "cli_china": 4.348565100824363
       },
       "t_stats": {
-        "oil": 2.7100937921432227,
-        "iron_ore": 3.70730592015783,
-        "cli_china": 2.2956243180741573
+        "oil": 2.7100937921432235,
+        "iron_ore": 3.707305920157829,
+        "cli_china": 2.295624318074156
       },
       "n_obs": 140,
       "unexplained_physical": 0.9104720112276508,
-      "unexplained_extended": 0.515754817967069,
+      "unexplained_extended": 0.5157548179670692,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.05751037971033168,
-      "oos_r2_extended": 0.6260560473493235,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.6260560473493233,
       "oos_unexplained_physical": 0.9376789255384004,
-      "oos_unexplained_extended": 0.5965560236402306,
+      "oos_unexplained_extended": 0.5965560236402307,
       "id": "cli_china_lead6",
       "label": "China leading indicator added, 6 months earlier",
-      "oos_r2_gain": 0.008485088786553407,
+      "oos_r2_gain": 0.008485088786553296,
       "clears_margin": false
     },
     {
@@ -280,22 +280,22 @@
         }
       ],
       "coefficients": {
-        "oil": 0.3751905756050813,
-        "iron_ore": 0.7576050567292971,
+        "oil": 0.37519057560508134,
+        "iron_ore": 0.7576050567292978,
         "cli_g20": 5.864537664490911
       },
       "t_stats": {
-        "oil": 1.9824524031864195,
+        "oil": 1.982452403186419,
         "iron_ore": 4.647268600668266,
-        "cli_g20": 2.722223896881125
+        "cli_g20": 2.7222238968811263
       },
       "n_obs": 140,
       "unexplained_physical": 0.9104720112276508,
       "unexplained_extended": 0.5168751075526427,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.05751037971033168,
-      "oos_r2_extended": 0.5296745357830288,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.5296745357830287,
       "oos_unexplained_physical": 0.9376789255384004,
       "oos_unexplained_extended": 0.675471464383178,
       "id": "cli_g20_lead0",
@@ -332,27 +332,27 @@
         }
       ],
       "coefficients": {
-        "oil": 0.3557489839095263,
-        "iron_ore": 0.7299729066010998,
-        "cli_g20": 6.427430784694634
+        "oil": 0.3557489839095258,
+        "iron_ore": 0.7299729066011,
+        "cli_g20": 6.427430784694632
       },
       "t_stats": {
-        "oil": 1.9476196327151132,
-        "iron_ore": 4.365267043072312,
+        "oil": 1.9476196327151094,
+        "iron_ore": 4.365267043072316,
         "cli_g20": 1.7626630165602695
       },
       "n_obs": 140,
       "unexplained_physical": 0.9104720112276508,
-      "unexplained_extended": 0.5158424439498113,
+      "unexplained_extended": 0.5158424439498114,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.05751037971033168,
-      "oos_r2_extended": 0.42879104309685834,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.428791043096858,
       "oos_unexplained_physical": 0.9376789255384004,
-      "oos_unexplained_extended": 0.6693570914910175,
+      "oos_unexplained_extended": 0.6693570914910176,
       "id": "cli_g20_lead3",
       "label": "G20 leading indicator added, 3 months earlier",
-      "oos_r2_gain": -0.18877991546591177,
+      "oos_r2_gain": -0.188779915465912,
       "clears_margin": false
     },
     {
@@ -384,27 +384,27 @@
         }
       ],
       "coefficients": {
-        "oil": 0.27178752734216527,
+        "oil": 0.2717875273421653,
         "iron_ore": 0.8317844321613601,
-        "cli_g20": 7.802569164382215
+        "cli_g20": 7.8025691643822155
       },
       "t_stats": {
-        "oil": 1.4235975431592487,
-        "iron_ore": 5.374124829461538,
-        "cli_g20": 2.137250476761915
+        "oil": 1.423597543159249,
+        "iron_ore": 5.374124829461537,
+        "cli_g20": 2.1372504767619147
       },
       "n_obs": 140,
       "unexplained_physical": 0.9104720112276508,
-      "unexplained_extended": 0.5040970636078634,
+      "unexplained_extended": 0.5040970636078635,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.05751037971033168,
-      "oos_r2_extended": 0.5198471856894441,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.5198471856894442,
       "oos_unexplained_physical": 0.9376789255384004,
-      "oos_unexplained_extended": 0.6566904667064323,
+      "oos_unexplained_extended": 0.6566904667064324,
       "id": "cli_g20_lead6",
       "label": "G20 leading indicator added, 6 months earlier",
-      "oos_r2_gain": -0.09772377287332601,
+      "oos_r2_gain": -0.09772377287332579,
       "clears_margin": false
     },
     {
@@ -430,25 +430,25 @@
         }
       ],
       "coefficients": {
-        "oil": 0.8716886008221105,
-        "cli_china": 2.252650905480611
+        "oil": 0.8716886008221104,
+        "cli_china": 2.2526509054806123
       },
       "t_stats": {
         "oil": 4.330084835919792,
-        "cli_china": 1.3547039996821686
+        "cli_china": 1.354703999682169
       },
       "n_obs": 140,
       "unexplained_physical": 0.9104720112276508,
       "unexplained_extended": 0.6829565679451899,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.05751037971033168,
-      "oos_r2_extended": 0.3109850237819529,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.31098502378195303,
       "oos_unexplained_physical": 0.9376789255384004,
-      "oos_unexplained_extended": 0.8306451469986744,
+      "oos_unexplained_extended": 0.8306451469986743,
       "id": "cli_china_instead_of_ore_lead0",
       "label": "China leading indicator instead of iron ore, 0 months earlier",
-      "oos_r2_gain": -0.3065859347808172,
+      "oos_r2_gain": -0.30658593478081697,
       "clears_margin": false
     },
     {
@@ -475,24 +475,24 @@
       ],
       "coefficients": {
         "oil": 0.7431906101346437,
-        "cli_china": 4.997245292695218
+        "cli_china": 4.997245292695217
       },
       "t_stats": {
         "oil": 4.450092805193334,
-        "cli_china": 2.6560007146392
+        "cli_china": 2.656000714639199
       },
       "n_obs": 140,
       "unexplained_physical": 0.9104720112276508,
       "unexplained_extended": 0.632193127908132,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.05751037971033168,
+      "oos_r2_physical": 0.05751037971033157,
       "oos_r2_extended": 0.24168074730508426,
       "oos_unexplained_physical": 0.9376789255384004,
-      "oos_unexplained_extended": 0.7887251471707092,
+      "oos_unexplained_extended": 0.7887251471707093,
       "id": "cli_china_instead_of_ore_lead3",
       "label": "China leading indicator instead of iron ore, 3 months earlier",
-      "oos_r2_gain": -0.37589021125768585,
+      "oos_r2_gain": -0.37589021125768574,
       "clears_margin": false
     },
     {
@@ -518,11 +518,11 @@
         }
       ],
       "coefficients": {
-        "oil": 0.6695829044465277,
-        "cli_china": 6.680509577367899
+        "oil": 0.6695829044465276,
+        "cli_china": 6.6805095773679
       },
       "t_stats": {
-        "oil": 4.627084322007294,
+        "oil": 4.627084322007295,
         "cli_china": 3.0407182866544704
       },
       "n_obs": 140,
@@ -530,13 +530,13 @@
       "unexplained_extended": 0.60564368176312,
       "oos_available": true,
       "oos_months": 69,
-      "oos_r2_physical": 0.05751037971033168,
-      "oos_r2_extended": 0.45902329186113744,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.4590232918611372,
       "oos_unexplained_physical": 0.9376789255384004,
-      "oos_unexplained_extended": 0.7239652124878849,
+      "oos_unexplained_extended": 0.7239652124878851,
       "id": "cli_china_instead_of_ore_lead6",
       "label": "China leading indicator instead of iron ore, 6 months earlier",
-      "oos_r2_gain": -0.15854766670163267,
+      "oos_r2_gain": -0.15854766670163278,
       "clears_margin": false
     }
   ]
