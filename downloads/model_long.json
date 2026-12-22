@@ -1,0 +1,1062 @@
+{
+  "elasticity": {
+    "elasticity": 3.268177961791597,
+    "std_error": 0.7113379459120108,
+    "t_stat": 4.594409704379605,
+    "intercept": -0.004930629629625323,
+    "r_squared": 0.18055217365886778,
+    "n_obs": 45,
+    "durbin_watson": 2.1480754281196774,
+    "residual_std": 0.3491000744264005
+  },
+  "robustness": {
+    "proxy_years": {
+      "elasticity": 3.3685011165600542,
+      "std_error": 0.6963132796991263,
+      "r_squared": 0.24175510776949538,
+      "n_obs": 30,
+      "years": [
+        1981,
+        2010
+      ]
+    },
+    "bdi_years": {
+      "elasticity": 1.5701057945896535,
+      "std_error": 3.5196950105622378,
+      "r_squared": 0.009792347040732174,
+      "n_obs": 14,
+      "years": [
+        2012,
+        2025
+      ]
+    },
+    "first_half": {
+      "elasticity": 2.8718561252105443,
+      "std_error": 0.5331147596441297,
+      "r_squared": 0.47090131447498096,
+      "n_obs": 22,
+      "years": [
+        1981,
+        2002
+      ]
+    },
+    "second_half": {
+      "elasticity": 5.31220369456357,
+      "std_error": 1.7620924540944456,
+      "r_squared": 0.1586530902039892,
+      "n_obs": 23,
+      "years": [
+        2003,
+        2025
+      ]
+    }
+  },
+  "signals": {
+    "definitions": [
+      {
+        "name": "oil",
+        "column": "brent_usd_bbl",
+        "label": "Oil price (Brent)"
+      },
+      {
+        "name": "iron_ore",
+        "column": "iron_ore_usd_dmtu_lead3",
+        "label": "Iron ore price, twelve months to September"
+      }
+    ],
+    "fit": {
+      "coefficients": {
+        "oil": 0.2719467478910059,
+        "iron_ore": 0.5160463429207108
+      },
+      "std_errors": {
+        "oil": 0.16253977240063439,
+        "iron_ore": 0.16121871107926714
+      },
+      "t_stats": {
+        "oil": 1.6731089497326288,
+        "iron_ore": 3.2009085016625893
+      },
+      "n_obs": 45,
+      "r_squared_physical": 0.18038110508087346,
+      "r_squared_extended": 0.42720035100215004,
+      "unexplained_physical": 0.8726950324597242,
+      "unexplained_extended": 0.7863482992295776,
+      "sign_agreement_physical": 0.6444444444444445,
+      "sign_agreement_extended": 0.7555555555555555
+    },
+    "out_of_sample": {
+      "available": true,
+      "first_year": 1996,
+      "last_year": 2025,
+      "n_years": 30,
+      "r2_vs_zero": {
+        "physical": 0.12383399647644022,
+        "extended": 0.23754261258927722
+      },
+      "unexplained": {
+        "physical": 0.9322545233169809,
+        "extended": 0.8372292710276878
+      },
+      "sign_agreement": {
+        "physical": 0.6,
+        "extended": 0.7
+      },
+      "predictions": [
+        {
+          "year": 1996,
+          "y": -0.41090172447427076,
+          "physical": -0.1450239974461179,
+          "extended": -0.19430154376982514
+        },
+        {
+          "year": 1997,
+          "y": 0.011421111643027615,
+          "physical": 0.15311705126059952,
+          "extended": 0.14559109396243325
+        },
+        {
+          "year": 1998,
+          "y": -0.34660599538461323,
+          "physical": 0.03057652892332404,
+          "extended": 0.04039525863452409
+        },
+        {
+          "year": 1999,
+          "y": 0.11395328064328947,
+          "physical": 0.016260480991250992,
+          "extended": 0.1498942137142542
+        },
+        {
+          "year": 2000,
+          "y": 0.4097649512579302,
+          "physical": 0.24623852838216068,
+          "extended": 0.299073484216193
+        },
+        {
+          "year": 2001,
+          "y": -0.2823596351118578,
+          "physical": 0.10955206763283455,
+          "extended": 0.04441538247190176
+        },
+        {
+          "year": 2002,
+          "y": -0.06268780174462307,
+          "physical": 0.00857444149539478,
+          "extended": 0.02238276635583952
+        },
+        {
+          "year": 2003,
+          "y": 0.8312036337789461,
+          "physical": 0.20803425860424787,
+          "extended": 0.16056849171373128
+        },
+        {
+          "year": 2004,
+          "y": 0.5379166774088135,
+          "physical": 0.07168475589402099,
+          "extended": -0.0031179961806283296
+        },
+        {
+          "year": 2005,
+          "y": -0.2922589747907658,
+          "physical": 0.10762236731635998,
+          "extended": 0.058639797311357794
+        },
+        {
+          "year": 2006,
+          "y": -0.061643218415577294,
+          "physical": -0.017815010852528693,
+          "extended": -0.07954201998585808
+        },
+        {
+          "year": 2007,
+          "y": 0.7964124254842488,
+          "physical": 0.014334415480518439,
+          "extended": -0.22227464195916863
+        },
+        {
+          "year": 2008,
+          "y": -0.11039263206625627,
+          "physical": -0.08519882751008406,
+          "extended": -0.026241239768630333
+        },
+        {
+          "year": 2009,
+          "y": -0.8923934808258229,
+          "physical": -0.01670571781302394,
+          "extended": -0.053726565751913424
+        },
+        {
+          "year": 2010,
+          "y": 0.05299442292198275,
+          "physical": -0.09191090104895332,
+          "extended": 0.1726430937379349
+        },
+        {
+          "year": 2011,
+          "y": -0.5996354296983011,
+          "physical": -0.3554585923118972,
+          "extended": -0.20127395797645967
+        },
+        {
+          "year": 2012,
+          "y": -0.46628438909238046,
+          "physical": -0.2404319293466903,
+          "extended": -0.3271397569683447
+        },
+        {
+          "year": 2013,
+          "y": 0.1980624291930635,
+          "physical": -0.05526390311029576,
+          "extended": -0.06189039178274581
+        },
+        {
+          "year": 2014,
+          "y": 0.012213458643580921,
+          "physical": 0.14209931304459048,
+          "extended": 0.07346926621846987
+        },
+        {
+          "year": 2015,
+          "y": -0.48440566382887695,
+          "physical": 0.025549592766413186,
+          "extended": -0.2448295702628698
+        },
+        {
+          "year": 2016,
+          "y": -0.11252708205766648,
+          "physical": 0.04635860623448711,
+          "extended": -0.04830207665106119
+        },
+        {
+          "year": 2017,
+          "y": 0.5306282510621703,
+          "physical": -0.0783116164440267,
+          "extended": 0.08350083494739577
+        },
+        {
+          "year": 2018,
+          "y": 0.18821166718713833,
+          "physical": -0.08448919426203183,
+          "extended": -0.0749090731734044
+        },
+        {
+          "year": 2019,
+          "y": 0.007035048469939298,
+          "physical": -0.09435245528160573,
+          "extended": -0.004649210908338378
+        },
+        {
+          "year": 2020,
+          "y": -0.23329164972134642,
+          "physical": -0.025766232390573972,
+          "extended": -0.07517427160890307
+        },
+        {
+          "year": 2021,
+          "y": 0.996452749071083,
+          "physical": -0.09309967098358087,
+          "extended": 0.23540170854534248
+        },
+        {
+          "year": 2022,
+          "y": -0.4173207408653239,
+          "physical": -0.14295606503754452,
+          "extended": -0.15694221715201673
+        },
+        {
+          "year": 2023,
+          "y": -0.32060165282833175,
+          "physical": -0.07601645638734164,
+          "extended": -0.17681818027195195
+        },
+        {
+          "year": 2024,
+          "y": 0.25558011413905035,
+          "physical": 0.022024049710681805,
+          "extended": 0.029799914078134856
+        },
+        {
+          "year": 2025,
+          "y": -0.09189134107644126,
+          "physical": -0.07572119133605452,
+          "extended": -0.19912569734850066
+        }
+      ]
+    }
+  },
+  "annual": [
+    {
+      "year": 1981,
+      "total": -0.11863948725632377,
+      "volume": 0.13707617069598618,
+      "distance": 0.10873689057458517,
+      "fleet": -0.09959403351916275,
+      "effective_supply": -0.0,
+      "residual": -0.27748714674991587,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.2648585150077324,
+      "signal_oil": -0.008935024712132362,
+      "signal_iron_ore": 0.021563656454315832
+    },
+    {
+      "year": 1982,
+      "total": -0.44450916971563237,
+      "volume": -0.07035149035771432,
+      "distance": -0.024491606534493573,
+      "fleet": -0.16968623377533712,
+      "effective_supply": -0.0,
+      "residual": -0.21197868219490806,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.17997983904808734,
+      "signal_oil": -0.025302074045525962,
+      "signal_iron_ore": 0.05730091719234667
+    },
+    {
+      "year": 1983,
+      "total": -0.06399708564665162,
+      "volume": -0.17874177612264533,
+      "distance": 0.08299336837269906,
+      "fleet": -0.15793374971254523,
+      "effective_supply": -0.0,
+      "residual": 0.24607150697964458,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.18968507181583988,
+      "signal_oil": -0.030694612486725007,
+      "signal_iron_ore": -0.025691822677079697
+    },
+    {
+      "year": 1984,
+      "total": 0.007368457675807916,
+      "volume": 0.436975025005284,
+      "distance": -0.02010217307752976,
+      "fleet": -0.10692986328336312,
+      "effective_supply": -0.0,
+      "residual": -0.23878388910251036,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.3025745309685832,
+      "signal_oil": -0.00965958729162637,
+      "signal_iron_ore": -0.05413105457444651
+    },
+    {
+      "year": 1985,
+      "total": -0.11061624980884265,
+      "volume": 0.10865267971609015,
+      "distance": -0.05596596077507692,
+      "fleet": -0.1090278290590606,
+      "effective_supply": -0.0,
+      "residual": -0.0324996757644217,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.054275139690795275,
+      "signal_oil": -0.014044287971763953,
+      "signal_iron_ore": -0.0077311759546096195
+    },
+    {
+      "year": 1986,
+      "total": -0.24535214166351862,
+      "volume": -0.25204935130143424,
+      "distance": -0.01649253382881148,
+      "fleet": -0.06132540492603365,
+      "effective_supply": -0.0,
+      "residual": 0.25403753694406817,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.08451514839276078,
+      "signal_oil": -0.16708244857832671,
+      "signal_iron_ore": -0.0024399399729806955
+    },
+    {
+      "year": 1987,
+      "total": 0.3528870018967223,
+      "volume": 0.2904004303781339,
+      "distance": 0.04165864872603506,
+      "fleet": 0.028103094768644893,
+      "effective_supply": -0.0,
+      "residual": -0.049468266871187945,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.007275171976091621,
+      "signal_oil": 0.058592673615127516,
+      "signal_iron_ore": -0.016399578720031192
+    },
+    {
+      "year": 1988,
+      "total": 0.30430025311138315,
+      "volume": 0.22561715978701524,
+      "distance": -0.08464273067905809,
+      "fleet": 0.03305921631314859,
+      "effective_supply": -0.0,
+      "residual": 0.20581232344488207,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.1302666076902774,
+      "signal_oil": -0.05494232688892702,
+      "signal_iron_ore": -0.02060338886567764
+    },
+    {
+      "year": 1989,
+      "total": 0.10641606400260599,
+      "volume": 0.14812042918606572,
+      "distance": -0.02678479809850709,
+      "fleet": 0.0002940158601777616,
+      "effective_supply": -0.0,
+      "residual": -0.116075639288719,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.015213582945130394,
+      "signal_oil": 0.053208598580377936,
+      "signal_iron_ore": 0.04765345776321067
+    },
+    {
+      "year": 1990,
+      "total": -0.13153690875159882,
+      "volume": 0.0998235899185014,
+      "distance": 0.0139195502321247,
+      "fleet": -0.055186328671332836,
+      "effective_supply": -0.0,
+      "residual": -0.3394853594569113,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.19009372023089208,
+      "signal_oil": 0.07128220538865143,
+      "signal_iron_ore": 0.07810943383736775
+    },
+    {
+      "year": 1991,
+      "total": 0.15737098136027658,
+      "volume": 0.29244398660320164,
+      "distance": -0.01284922237833169,
+      "fleet": -0.08900336451807003,
+      "effective_supply": -0.0,
+      "residual": -0.033898069633301386,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.03322041834652334,
+      "signal_oil": -0.04501302503188375,
+      "signal_iron_ore": 0.0456906763186618
+    },
+    {
+      "year": 1992,
+      "total": -0.2831144737709759,
+      "volume": -0.1303971990334136,
+      "distance": -0.010611290126095449,
+      "fleet": -0.032567375578216304,
+      "effective_supply": -0.0,
+      "residual": -0.08852874282046896,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.10953860903325058,
+      "signal_oil": -0.010345798463519162,
+      "signal_iron_ore": -0.010664067749262455
+    },
+    {
+      "year": 1993,
+      "total": 0.14885441365053786,
+      "volume": -0.0009976726794279378,
+      "distance": -0.026874181131957112,
+      "fleet": -0.004856423060204377,
+      "effective_supply": -0.0,
+      "residual": 0.2716236236962548,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.18158269052212728,
+      "signal_oil": -0.034428550145942385,
+      "signal_iron_ore": -0.055612383028185164
+    },
+    {
+      "year": 1994,
+      "total": 0.050965575151815073,
+      "volume": 0.058730671811000404,
+      "distance": -0.028990501471909628,
+      "fleet": -0.10533691288062148,
+      "effective_supply": -0.0,
+      "residual": 0.19950544673066278,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.12656231769334578,
+      "signal_oil": -0.019713916158480255,
+      "signal_iron_ore": -0.053229212878836765
+    },
+    {
+      "year": 1995,
+      "total": 0.29152648936820724,
+      "volume": 0.32819003160930266,
+      "distance": 0.026986250593927247,
+      "fleet": -0.1593021443094597,
+      "effective_supply": -0.0,
+      "residual": 0.06075006196328618,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.09565235147443704,
+      "signal_oil": 0.020378011110945456,
+      "signal_iron_ore": 0.014524278400205405
+    },
+    {
+      "year": 1996,
+      "total": -0.41090172447427115,
+      "volume": -0.012692954284587934,
+      "distance": -0.03268325389358641,
+      "fleet": -0.13497925800451333,
+      "effective_supply": -0.0,
+      "residual": -0.3121713623665741,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.23054625829158348,
+      "signal_oil": 0.05156436405704334,
+      "signal_iron_ore": 0.030060740017947295
+    },
+    {
+      "year": 1997,
+      "total": 0.011421111643027832,
+      "volume": 0.30362134868630436,
+      "distance": -0.014535669835352743,
+      "fleet": -0.11382853959469996,
+      "effective_supply": -0.0,
+      "residual": -0.15211754608057512,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.1638360276132238,
+      "signal_oil": -0.021219184642937105,
+      "signal_iron_ore": 0.009500703110288415
+    },
+    {
+      "year": 1998,
+      "total": -0.3466059953846136,
+      "volume": 0.037752548789337904,
+      "distance": 0.01584668219276694,
+      "fleet": -0.01764664420458508,
+      "effective_supply": -0.0,
+      "residual": -0.28330081278460334,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.3825585821621334,
+      "signal_oil": -0.11026491753329046,
+      "signal_iron_ore": 0.01100714815576041
+    },
+    {
+      "year": 1999,
+      "total": 0.11395328064329018,
+      "volume": 0.03569079949222069,
+      "distance": -0.049641769524942606,
+      "fleet": 0.03321716496038336,
+      "effective_supply": -0.0,
+      "residual": 0.04429395579667239,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.09468708571562873,
+      "signal_oil": 0.09134993716984514,
+      "signal_iron_ore": -0.04095680725088881
+    },
+    {
+      "year": 2000,
+      "total": 0.40976495125793005,
+      "volume": 0.30682875320747355,
+      "distance": 0.018505665281660023,
+      "fleet": -0.033358895222531486,
+      "effective_supply": -0.0,
+      "residual": -0.008553250557895548,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.11778942799132797,
+      "signal_oil": 0.12543653899608295,
+      "signal_iron_ore": 0.0009061395531405692
+    },
+    {
+      "year": 2001,
+      "total": -0.28235963511185763,
+      "volume": 0.19513702137000735,
+      "distance": 0.04238029000469112,
+      "fleet": -0.11764894717371796,
+      "effective_supply": -0.0,
+      "residual": -0.3836809244205253,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.40222799931283815,
+      "signal_oil": -0.03983035281503934,
+      "signal_iron_ore": 0.02128327792272651
+    },
+    {
+      "year": 2002,
+      "total": -0.06268780174462334,
+      "volume": 0.14898559754257146,
+      "distance": -0.05055292166018095,
+      "fleet": -0.08866952067535686,
+      "effective_supply": -0.0,
+      "residual": -0.07467725025085557,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.07245095695165699,
+      "signal_oil": 0.006150619001318035,
+      "signal_iron_ore": -0.00392432570211945
+    },
+    {
+      "year": 2003,
+      "total": 0.8312036337789463,
+      "volume": 0.3136691173807321,
+      "distance": 0.00043910080283038073,
+      "fleet": -0.07736481961995702,
+      "effective_supply": -0.0,
+      "residual": 0.5238886475150382,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.5944602352153409,
+      "signal_oil": 0.039157754569740404,
+      "signal_iron_ore": 0.03141383313056234
+    },
+    {
+      "year": 2004,
+      "total": 0.537916677408813,
+      "volume": 0.29780797037700646,
+      "distance": -0.07289568473250056,
+      "fleet": -0.1557068626545995,
+      "effective_supply": -0.0,
+      "residual": 0.31360173849185635,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.4687112544189066,
+      "signal_oil": 0.07726967834376998,
+      "signal_iron_ore": 0.07783983758328027
+    },
+    {
+      "year": 2005,
+      "total": -0.29225897479076635,
+      "volume": 0.34672249872815275,
+      "distance": -0.04054245211044204,
+      "fleet": -0.20356975958859733,
+      "effective_supply": -0.0,
+      "residual": -0.732504722775613,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.3948692618198797,
+      "signal_oil": 0.0955790401066045,
+      "signal_iron_ore": 0.24205642084912876
+    },
+    {
+      "year": 2006,
+      "total": -0.06164321841557719,
+      "volume": 0.2381751565750891,
+      "distance": -0.05895918366486761,
+      "fleet": -0.19660607232162788,
+      "effective_supply": -0.0,
+      "residual": -0.16932015111108245,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.04425311900417079,
+      "signal_oil": 0.049872984826400374,
+      "signal_iron_ore": 0.07519404728051131
+    },
+    {
+      "year": 2007,
+      "total": 0.7964124254842494,
+      "volume": 0.2690814965551523,
+      "distance": -0.07168193562600648,
+      "fleet": -0.1834217473531679,
+      "effective_supply": -0.0,
+      "residual": 0.575581420820946,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.7824346119082715,
+      "signal_oil": 0.02877716720112379,
+      "signal_iron_ore": 0.17807602388620164
+    },
+    {
+      "year": 2008,
+      "total": -0.11039263206625652,
+      "volume": 0.17271596618136215,
+      "distance": -0.04655015731544827,
+      "fleet": -0.2118746870675696,
+      "effective_supply": -0.0,
+      "residual": -0.44385723983292213,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.02468375386460081,
+      "signal_oil": 0.08016778651711952,
+      "signal_iron_ore": 0.3390056994512018
+    },
+    {
+      "year": 2009,
+      "total": -0.8923934808258221,
+      "volume": 0.2581155817964018,
+      "distance": -0.020576688127796276,
+      "fleet": -0.25427864259725336,
+      "effective_supply": -0.0,
+      "residual": -0.28558636594996734,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.8756537318971743,
+      "signal_oil": -0.12412234512744642,
+      "signal_iron_ore": -0.4659450208197606
+    },
+    {
+      "year": 2010,
+      "total": 0.05299442292198231,
+      "volume": 0.3991362992336037,
+      "distance": -0.03727089322548183,
+      "fleet": -0.448925756890439,
+      "effective_supply": -0.0,
+      "residual": -0.22144579260224295,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.14005477380429943,
+      "signal_oil": 0.068755020198774,
+      "signal_iron_ore": 0.2927455462077684
+    },
+    {
+      "year": 2011,
+      "total": -0.5996354296983014,
+      "volume": 0.19313125745249027,
+      "distance": -0.03394301611158334,
+      "fleet": -0.5040603068456785,
+      "effective_supply": -0.0,
+      "residual": -0.4834632716766698,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.25476336419352985,
+      "signal_oil": 0.09018225959985166,
+      "signal_iron_ore": 0.1385176478832883
+    },
+    {
+      "year": 2012,
+      "total": -0.46628438909238,
+      "volume": 0.22971892445644365,
+      "distance": -0.07087262297284849,
+      "fleet": -0.37537209110477693,
+      "effective_supply": -0.0,
+      "residual": -0.12267209298740639,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.24975859947119824,
+      "signal_oil": 0.0024601533330153077,
+      "signal_iron_ore": -0.12954665981680716
+    },
+    {
+      "year": 2013,
+      "total": 0.19806242919306374,
+      "volume": 0.2983172110694782,
+      "distance": -0.09206239586191427,
+      "fleet": -0.2542218284757086,
+      "effective_supply": -0.0,
+      "residual": 0.2598121036721789,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.24602944246120842,
+      "signal_oil": -0.007656352094107963,
+      "signal_iron_ore": -0.006126309116862477
+    },
+    {
+      "year": 2014,
+      "total": 0.012213458643580774,
+      "volume": 0.28183867632857623,
+      "distance": 0.00625527930810931,
+      "fleet": -0.1629104727612564,
+      "effective_supply": -0.0,
+      "residual": -0.003023745306717812,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.11297002423184839,
+      "signal_oil": -0.02599841370033075,
+      "signal_iron_ore": -0.08394786522479983
+    },
+    {
+      "year": 2015,
+      "total": -0.48440566382887706,
+      "volume": 0.041709007142646755,
+      "distance": 0.08654706430237463,
+      "fleet": -0.10555180507630779,
+      "effective_supply": -0.0,
+      "residual": -0.03482221271392483,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.5071099301975907,
+      "signal_oil": -0.17300598504872627,
+      "signal_iron_ore": -0.29928173243493955
+    },
+    {
+      "year": 2016,
+      "total": -0.11252708205766665,
+      "volume": 0.11220015774027585,
+      "distance": -0.0011455876505054574,
+      "fleet": -0.06976729509260407,
+      "effective_supply": -0.0,
+      "residual": -0.01418782260982629,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.15381435705483298,
+      "signal_oil": -0.04703180426457842,
+      "signal_iron_ore": -0.09259473018042828
+    },
+    {
+      "year": 2017,
+      "total": 0.5306282510621704,
+      "volume": 0.041222523462477914,
+      "distance": -0.021835362636978273,
+      "fleet": -0.0892821014919452,
+      "effective_supply": -0.0,
+      "residual": 0.3730162180272205,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.6005231917286159,
+      "signal_oil": 0.0574329710599667,
+      "signal_iron_ore": 0.17007400264142866
+    },
+    {
+      "year": 2018,
+      "total": 0.18821166718713792,
+      "volume": 0.043164928485955295,
+      "distance": -0.021076070196405026,
+      "fleet": -0.10115015452260034,
+      "effective_supply": -0.0,
+      "residual": 0.22844715083429223,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.267272963420188,
+      "signal_oil": 0.0727010386664785,
+      "signal_iron_ore": -0.03387522608058271
+    },
+    {
+      "year": 2019,
+      "total": 0.007035048469939768,
+      "volume": 0.0353665808348943,
+      "distance": -0.02593757482132563,
+      "fleet": -0.10957702228924122,
+      "effective_supply": 0.00968857465621287,
+      "residual": -0.014626184784366489,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.09749449008939945,
+      "signal_oil": -0.028404597578718115,
+      "signal_iron_ore": 0.14052527245248406
+    },
+    {
+      "year": 2020,
+      "total": -0.23329164972134694,
+      "volume": 0.04139921413346775,
+      "distance": 0.0638304755024644,
+      "fleet": -0.1253809960473765,
+      "effective_supply": -0.0048258662240562465,
+      "residual": -0.14045472478775242,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.20831447708584636,
+      "signal_oil": -0.11275366184129819,
+      "signal_iron_ore": 0.04489390954320426
+    },
+    {
+      "year": 2021,
+      "total": 0.9964527490710828,
+      "volume": 0.0006098638135352161,
+      "distance": 0.01239799221632475,
+      "fleet": -0.12089652388888256,
+      "effective_supply": 0.018142556392182804,
+      "residual": 0.6714354302561858,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 1.0861988605379227,
+      "signal_oil": 0.1387565945799535,
+      "signal_iron_ore": 0.27600683570178336
+    },
+    {
+      "year": 2022,
+      "total": -0.41732074086532367,
+      "volume": -0.03162708840350833,
+      "distance": -0.018486766499338447,
+      "fleet": -0.10787071810660857,
+      "effective_supply": 0.006044938680351766,
+      "residual": -0.20861835851403784,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.2653811065362201,
+      "signal_oil": 0.09476816868415464,
+      "signal_iron_ore": -0.1515309167063369
+    },
+    {
+      "year": 2023,
+      "total": -0.32060165282833136,
+      "volume": 0.10094561755059997,
+      "distance": -0.042693963227850136,
+      "fleet": -0.09943258157718891,
+      "effective_supply": -0.03651240037124772,
+      "residual": -0.14205318488201737,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.24290832520264455,
+      "signal_oil": -0.051449559197142086,
+      "signal_iron_ore": -0.04940558112348508
+    },
+    {
+      "year": 2024,
+      "total": 0.2555801141390503,
+      "volume": 0.1228696922770238,
+      "distance": 0.01893381036764671,
+      "fleet": -0.09768518895836273,
+      "effective_supply": -0.021981718230264954,
+      "residual": 0.2254323769072032,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.23344351868300747,
+      "signal_oil": -0.0063827166589153,
+      "signal_iron_ore": 0.014393858434719587
+    },
+    {
+      "year": 2025,
+      "total": -0.09189134107644137,
+      "volume": 0.012338766514969086,
+      "distance": 0.02945307224965263,
+      "fleet": -0.09527494304103291,
+      "effective_supply": -0.022295262042047192,
+      "residual": 0.10623854981713786,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.01611297475798297,
+      "signal_oil": -0.04242667135913548,
+      "signal_iron_ore": -0.07992485321598536
+    }
+  ],
+  "episodes": [
+    {
+      "episode_id": "slump_1980s",
+      "name": "The 1980s slump",
+      "start": 1980,
+      "end": 1986,
+      "description": "From the 1980 average to the 1986 low.",
+      "index_start": 2024.7515482720464,
+      "index_end": 763.1515255579934,
+      "proxy_start": true,
+      "proxy_end": true,
+      "total": -0.975745676415161,
+      "volume": 0.18156125763556596,
+      "distance": 0.0746779847313727,
+      "fleet": -0.7044971142755028,
+      "effective_supply": -0.0,
+      "residual": -0.26064034988804263,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.5274878045065969,
+      "signal_oil": -0.25571803508610036,
+      "signal_iron_ore": -0.011129419532453961,
+      "explained_share": 0.7328808559566241,
+      "explained_share_physical": 0.45940031582352503
+    },
+    {
+      "episode_id": "recovery_to_1995",
+      "name": "Recovery to 1995",
+      "start": 1986,
+      "end": 1995,
+      "description": "From the 1986 low to the 1995 high.",
+      "index_start": 763.1515255579934,
+      "index_end": 2069.6318069623635,
+      "proxy_start": true,
+      "proxy_end": true,
+      "total": 0.9976693960189735,
+      "volume": 1.3119314275803797,
+      "distance": -0.10818827433377207,
+      "fleet": -0.3847962220759343,
+      "effective_supply": -0.0,
+      "residual": 0.11023537776449813,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 0.17872246484830012,
+      "signal_oil": 0.03901787200634978,
+      "signal_iron_ore": 0.02946921507745221,
+      "explained_share": 0.8895071070593392,
+      "explained_share_physical": 0.8208600308263829
+    },
+    {
+      "episode_id": "asian_crisis",
+      "name": "Asian financial crisis",
+      "start": 1995,
+      "end": 1999,
+      "description": "The 1997 and 1998 crisis in East Asia.",
+      "index_start": 2069.6318069623635,
+      "index_end": 1099.9199372652583,
+      "proxy_start": true,
+      "proxy_end": true,
+      "total": -0.6321333275725667,
+      "volume": 0.36437174268327516,
+      "distance": -0.08101401106111486,
+      "fleet": -0.23323727684341458,
+      "effective_supply": -0.0,
+      "residual": -0.7032957654350808,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.6822537823513124,
+      "signal_oil": 0.011430199050660967,
+      "signal_iron_ore": 0.009611784033107378,
+      "explained_share": -0.11257504510287797,
+      "explained_share_physical": -0.07928779039575651
+    },
+    {
+      "episode_id": "boom_2000s",
+      "name": "The 2000s boom",
+      "start": 2002,
+      "end": 2007,
+      "description": "From the 2002 low to the 2007 annual high.",
+      "index_start": 1173.457955355548,
+      "index_end": 7182.054259599691,
+      "proxy_start": true,
+      "proxy_end": true,
+      "total": 1.8116305434656654,
+      "volume": 1.4654562396161335,
+      "distance": -0.24364015533098615,
+      "fleet": -0.8166692615379497,
+      "effective_supply": -0.0,
+      "residual": 0.5112469329411442,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 1.4064837207184677,
+      "signal_oil": 0.29065662504763906,
+      "signal_iron_ore": 0.6045801627296844,
+      "explained_share": 0.7177973539996051,
+      "explained_share_physical": 0.2236365600086142
+    },
+    {
+      "episode_id": "crash_2008",
+      "name": "The 2008 crash",
+      "start": 2007,
+      "end": 2009,
+      "description": "The financial crisis and the fall in trade.",
+      "index_start": 7182.054259599691,
+      "index_end": 2634.779079881037,
+      "proxy_start": true,
+      "proxy_end": true,
+      "total": -1.0027861128920788,
+      "volume": 0.4308315479777641,
+      "distance": -0.06712684544324428,
+      "fleet": -0.4661533296648234,
+      "effective_supply": -0.0,
+      "residual": -0.7294436057828895,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.9003374857617752,
+      "signal_oil": -0.04395455861032692,
+      "signal_iron_ore": -0.12693932136855873,
+      "explained_share": 0.27258305993175114,
+      "explained_share_physical": 0.10216398672976956
+    },
+    {
+      "episode_id": "delivery_wave",
+      "name": "The delivery wave",
+      "start": 2010,
+      "end": 2016,
+      "description": "Record fleet deliveries after 2009.",
+      "index_start": 2778.173676032321,
+      "index_end": 650.0,
+      "proxy_start": true,
+      "proxy_end": false,
+      "total": -1.4525766768405803,
+      "volume": 1.1569152341899116,
+      "distance": -0.10522127898636773,
+      "fleet": -1.4718837993563327,
+      "effective_supply": -0.0,
+      "residual": -0.39835704162236596,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -1.0323868326877914,
+      "signal_oil": -0.16105014217487648,
+      "signal_iron_ore": -0.472979648890549,
+      "explained_share": 0.7257583382869601,
+      "explained_share_physical": 0.2892720576146939
+    },
+    {
+      "episode_id": "boom_2021",
+      "name": "Recovery and the 2021 boom",
+      "start": 2016,
+      "end": 2021,
+      "description": "From the 2016 low to the 2021 high.",
+      "index_start": 650.0,
+      "index_end": 2881.333333333333,
+      "proxy_start": false,
+      "proxy_end": false,
+      "total": 1.489036066068984,
+      "volume": 0.16176311073033026,
+      "distance": 0.007379460064080545,
+      "fleet": -0.5462867982400451,
+      "effective_supply": 0.02300526482433952,
+      "residual": 1.1178178895455786,
+      "elasticity": 3.268177961791597,
+      "residual_physical": 1.8431750286902788,
+      "signal_oil": 0.12773234488638247,
+      "signal_iron_ore": 0.5976247942583177,
+      "explained_share": 0.24930099745898815,
+      "explained_share_physical": -0.2378310174556162
+    },
+    {
+      "episode_id": "after_2021",
+      "name": "After 2021",
+      "start": 2021,
+      "end": 2025,
+      "description": "Normalisation after the pandemic boom.",
+      "index_start": 2881.333333333333,
+      "index_end": 1622.5833333333333,
+      "proxy_start": false,
+      "proxy_end": false,
+      "total": -0.5742336206310461,
+      "volume": 0.20452698793908491,
+      "distance": -0.01279384710988943,
+      "fleet": -0.4002634316831928,
+      "effective_supply": -0.07474444196320819,
+      "residual": -0.019000616671714654,
+      "elasticity": 3.268177961791597,
+      "residual_physical": -0.2909588878138406,
+      "signal_oil": -0.005490778531038252,
+      "signal_iron_ore": -0.2664674926110877,
+      "explained_share": 0.9669113475960635,
+      "explained_share_physical": 0.49330920837742775
+    }
+  ]
+}
