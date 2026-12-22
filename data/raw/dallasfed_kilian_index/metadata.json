@@ -7,7 +7,7 @@
   "frequency": "monthly",
   "coverage": "1968-01 to 2026-11",
   "units": "percent deviation of real (US CPI deflated) freight rates from a linear trend",
-  "retrieved_at": "2026-12-21T23:27:05Z",
+  "retrieved_at": "2026-12-22T14:08:45Z",
   "files": [
     "igrea.xlsx",
     "kilian_index_monthly.csv"
