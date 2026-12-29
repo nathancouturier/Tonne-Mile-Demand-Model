@@ -1,0 +1,543 @@
+{
+  "adoption_margin": 0.05,
+  "variants": [
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.359071342419517,
+      "elasticity_se": 0.790066528073127,
+      "r_squared_balance": 0.06892500029592341,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "iron_ore",
+          "column": "iron_ore_usd_dmtu",
+          "lag": 3,
+          "label": "Iron ore price, 3 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.49431302183735526,
+        "iron_ore": 0.8308864114710488
+      },
+      "t_stats": {
+        "oil": 2.8477292699894035,
+        "iron_ore": 4.181951286464194
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9104720112276508,
+      "unexplained_extended": 0.5546112386277768,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.61757095856277,
+      "oos_unexplained_physical": 0.9376789255384004,
+      "oos_unexplained_extended": 0.616208031948729,
+      "id": "headline",
+      "label": "Headline: major bulks, oil and iron ore",
+      "oos_r2_gain": null,
+      "clears_margin": false
+    },
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.2917981539889722,
+      "elasticity_se": 0.9205411165619147,
+      "r_squared_balance": 0.05920236738107887,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "iron_ore",
+          "column": "iron_ore_usd_dmtu",
+          "lag": 3,
+          "label": "Iron ore price, 3 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.5038120063237799,
+        "iron_ore": 0.8425121339956338
+      },
+      "t_stats": {
+        "oil": 2.902568122686034,
+        "iron_ore": 4.154913191923507
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9208671684444901,
+      "unexplained_extended": 0.5544458329819102,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.04130169029870412,
+      "oos_r2_extended": 0.6158723118110135,
+      "oos_unexplained_physical": 0.9492722394178327,
+      "oos_unexplained_extended": 0.6156478432787769,
+      "id": "minor_bulks",
+      "label": "Minor bulks added to tonne-miles",
+      "minor_tonne_miles_share": 0.08702740720643587,
+      "minor_tonne_miles_share_range": [
+        0.0688982589971231,
+        0.1090042181038976
+      ],
+      "minor_tonnes_share": 0.0768097278440378,
+      "oos_r2_gain": -0.0016986467517564607,
+      "clears_margin": false
+    },
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.359071342419517,
+      "elasticity_se": 0.790066528073127,
+      "r_squared_balance": 0.06892500029592341,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "iron_ore",
+          "column": "iron_ore_usd_dmtu",
+          "lag": 3,
+          "label": "Iron ore price, 3 months earlier"
+        },
+        {
+          "name": "cli_china",
+          "column": "cli_chn",
+          "lag": 0,
+          "label": "China leading indicator, 0 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.4953413139471613,
+        "iron_ore": 0.8155644358910075,
+        "cli_china": 0.6350739221904197
+      },
+      "t_stats": {
+        "oil": 2.861025010741968,
+        "iron_ore": 3.9950725032799537,
+        "cli_china": 0.49821236763508275
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9104720112276508,
+      "unexplained_extended": 0.5514124826022415,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.5923302985703618,
+      "oos_unexplained_physical": 0.9376789255384004,
+      "oos_unexplained_extended": 0.6574609902838063,
+      "id": "cli_china_lead0",
+      "label": "China leading indicator added, 0 months earlier",
+      "oos_r2_gain": -0.02524065999240821,
+      "clears_margin": false
+    },
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.359071342419517,
+      "elasticity_se": 0.790066528073127,
+      "r_squared_balance": 0.06892500029592341,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "iron_ore",
+          "column": "iron_ore_usd_dmtu",
+          "lag": 3,
+          "label": "Iron ore price, 3 months earlier"
+        },
+        {
+          "name": "cli_china",
+          "column": "cli_chn",
+          "lag": 3,
+          "label": "China leading indicator, 3 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.4627563564533108,
+        "iron_ore": 0.739538729173094,
+        "cli_china": 2.4991693258710796
+      },
+      "t_stats": {
+        "oil": 2.642925528165672,
+        "iron_ore": 3.6608354490945363,
+        "cli_china": 1.6013548596416194
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9104720112276508,
+      "unexplained_extended": 0.5341971768224124,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.4518133022284885,
+      "oos_unexplained_physical": 0.9376789255384004,
+      "oos_unexplained_extended": 0.6884771935644363,
+      "id": "cli_china_lead3",
+      "label": "China leading indicator added, 3 months earlier",
+      "oos_r2_gain": -0.16575765633428152,
+      "clears_margin": false
+    },
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.359071342419517,
+      "elasticity_se": 0.790066528073127,
+      "r_squared_balance": 0.06892500029592341,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "iron_ore",
+          "column": "iron_ore_usd_dmtu",
+          "lag": 3,
+          "label": "Iron ore price, 3 months earlier"
+        },
+        {
+          "name": "cli_china",
+          "column": "cli_chn",
+          "lag": 6,
+          "label": "China leading indicator, 6 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.4243609104344548,
+        "iron_ore": 0.6724384068752379,
+        "cli_china": 4.348565100824363
+      },
+      "t_stats": {
+        "oil": 2.7100937921432235,
+        "iron_ore": 3.707305920157829,
+        "cli_china": 2.295624318074156
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9104720112276508,
+      "unexplained_extended": 0.5157548179670692,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.6260560473493233,
+      "oos_unexplained_physical": 0.9376789255384004,
+      "oos_unexplained_extended": 0.5965560236402307,
+      "id": "cli_china_lead6",
+      "label": "China leading indicator added, 6 months earlier",
+      "oos_r2_gain": 0.008485088786553296,
+      "clears_margin": false
+    },
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.359071342419517,
+      "elasticity_se": 0.790066528073127,
+      "r_squared_balance": 0.06892500029592341,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "iron_ore",
+          "column": "iron_ore_usd_dmtu",
+          "lag": 3,
+          "label": "Iron ore price, 3 months earlier"
+        },
+        {
+          "name": "cli_g20",
+          "column": "cli_g20",
+          "lag": 0,
+          "label": "G20 leading indicator, 0 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.37519057560508134,
+        "iron_ore": 0.7576050567292978,
+        "cli_g20": 5.864537664490911
+      },
+      "t_stats": {
+        "oil": 1.982452403186419,
+        "iron_ore": 4.647268600668266,
+        "cli_g20": 2.7222238968811263
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9104720112276508,
+      "unexplained_extended": 0.5168751075526427,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.5296745357830287,
+      "oos_unexplained_physical": 0.9376789255384004,
+      "oos_unexplained_extended": 0.675471464383178,
+      "id": "cli_g20_lead0",
+      "label": "G20 leading indicator added, 0 months earlier",
+      "oos_r2_gain": -0.0878964227797413,
+      "clears_margin": false
+    },
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.359071342419517,
+      "elasticity_se": 0.790066528073127,
+      "r_squared_balance": 0.06892500029592341,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "iron_ore",
+          "column": "iron_ore_usd_dmtu",
+          "lag": 3,
+          "label": "Iron ore price, 3 months earlier"
+        },
+        {
+          "name": "cli_g20",
+          "column": "cli_g20",
+          "lag": 3,
+          "label": "G20 leading indicator, 3 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.3557489839095258,
+        "iron_ore": 0.7299729066011,
+        "cli_g20": 6.427430784694632
+      },
+      "t_stats": {
+        "oil": 1.9476196327151094,
+        "iron_ore": 4.365267043072316,
+        "cli_g20": 1.7626630165602695
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9104720112276508,
+      "unexplained_extended": 0.5158424439498114,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.428791043096858,
+      "oos_unexplained_physical": 0.9376789255384004,
+      "oos_unexplained_extended": 0.6693570914910176,
+      "id": "cli_g20_lead3",
+      "label": "G20 leading indicator added, 3 months earlier",
+      "oos_r2_gain": -0.188779915465912,
+      "clears_margin": false
+    },
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.359071342419517,
+      "elasticity_se": 0.790066528073127,
+      "r_squared_balance": 0.06892500029592341,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "iron_ore",
+          "column": "iron_ore_usd_dmtu",
+          "lag": 3,
+          "label": "Iron ore price, 3 months earlier"
+        },
+        {
+          "name": "cli_g20",
+          "column": "cli_g20",
+          "lag": 6,
+          "label": "G20 leading indicator, 6 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.2717875273421653,
+        "iron_ore": 0.8317844321613601,
+        "cli_g20": 7.8025691643822155
+      },
+      "t_stats": {
+        "oil": 1.423597543159249,
+        "iron_ore": 5.374124829461537,
+        "cli_g20": 2.1372504767619147
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9104720112276508,
+      "unexplained_extended": 0.5040970636078635,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.5198471856894442,
+      "oos_unexplained_physical": 0.9376789255384004,
+      "oos_unexplained_extended": 0.6566904667064324,
+      "id": "cli_g20_lead6",
+      "label": "G20 leading indicator added, 6 months earlier",
+      "oos_r2_gain": -0.09772377287332579,
+      "clears_margin": false
+    },
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.359071342419517,
+      "elasticity_se": 0.790066528073127,
+      "r_squared_balance": 0.06892500029592341,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "cli_china",
+          "column": "cli_chn",
+          "lag": 0,
+          "label": "China leading indicator, 0 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.8716886008221104,
+        "cli_china": 2.2526509054806123
+      },
+      "t_stats": {
+        "oil": 4.330084835919792,
+        "cli_china": 1.354703999682169
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9104720112276508,
+      "unexplained_extended": 0.6829565679451899,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.31098502378195303,
+      "oos_unexplained_physical": 0.9376789255384004,
+      "oos_unexplained_extended": 0.8306451469986743,
+      "id": "cli_china_instead_of_ore_lead0",
+      "label": "China leading indicator instead of iron ore, 0 months earlier",
+      "oos_r2_gain": -0.30658593478081697,
+      "clears_margin": false
+    },
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.359071342419517,
+      "elasticity_se": 0.790066528073127,
+      "r_squared_balance": 0.06892500029592341,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "cli_china",
+          "column": "cli_chn",
+          "lag": 3,
+          "label": "China leading indicator, 3 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.7431906101346437,
+        "cli_china": 4.997245292695217
+      },
+      "t_stats": {
+        "oil": 4.450092805193334,
+        "cli_china": 2.656000714639199
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9104720112276508,
+      "unexplained_extended": 0.632193127908132,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.24168074730508426,
+      "oos_unexplained_physical": 0.9376789255384004,
+      "oos_unexplained_extended": 0.7887251471707093,
+      "id": "cli_china_instead_of_ore_lead3",
+      "label": "China leading indicator instead of iron ore, 3 months earlier",
+      "oos_r2_gain": -0.37589021125768574,
+      "clears_margin": false
+    },
+    {
+      "panel_window": [
+        "2012-12",
+        "2025-09"
+      ],
+      "elasticity": 2.359071342419517,
+      "elasticity_se": 0.790066528073127,
+      "r_squared_balance": 0.06892500029592341,
+      "signals": [
+        {
+          "name": "oil",
+          "column": "brent_usd_bbl",
+          "lag": 0,
+          "label": "Oil price (Brent)"
+        },
+        {
+          "name": "cli_china",
+          "column": "cli_chn",
+          "lag": 6,
+          "label": "China leading indicator, 6 months earlier"
+        }
+      ],
+      "coefficients": {
+        "oil": 0.6695829044465276,
+        "cli_china": 6.6805095773679
+      },
+      "t_stats": {
+        "oil": 4.627084322007295,
+        "cli_china": 3.0407182866544704
+      },
+      "n_obs": 140,
+      "unexplained_physical": 0.9104720112276508,
+      "unexplained_extended": 0.60564368176312,
+      "oos_available": true,
+      "oos_months": 69,
+      "oos_r2_physical": 0.05751037971033157,
+      "oos_r2_extended": 0.4590232918611372,
+      "oos_unexplained_physical": 0.9376789255384004,
+      "oos_unexplained_extended": 0.7239652124878851,
+      "id": "cli_china_instead_of_ore_lead6",
+      "label": "China leading indicator instead of iron ore, 6 months earlier",
+      "oos_r2_gain": -0.15854766670163278,
+      "clears_margin": false
+    }
+  ]
+}
