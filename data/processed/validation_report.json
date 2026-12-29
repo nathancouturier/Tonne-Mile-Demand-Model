@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:21:59Z",
+  "generated_at": "2026-12-29T15:20:10Z",
   "summary": {
     "pass": 31,
     "warn": 6,
@@ -239,11 +239,11 @@
       "message": "highest missing share 2.1%",
       "details": {
         "missing_share": {
-          "netWgt": 0.020575727837749427,
+          "netWgt": 0.020556869376268723,
           "period": 0.0,
           "partnerCode": 0.0
         },
-        "rows": 244560
+        "rows": 244833
       }
     },
     {
@@ -252,8 +252,8 @@
       "status": "warn",
       "message": "7.4% of records carry an estimated net weight",
       "details": {
-        "share_estimated": 0.07365881583251553,
-        "rows": 244560
+        "share_estimated": 0.07421385189088073,
+        "rows": 244833
       }
     },
     {
@@ -304,11 +304,11 @@
       "dataset": "un_comtrade",
       "check": "weightless_values",
       "status": "warn",
-      "message": "value without net weight: BRA 1% (years mostly weightless: none); USA 36% (years mostly weightless: 2010, 2011, 2012, 2013, 2014, 2015); ZAF 1% (years mostly weightless: none). Tonnes for these records are estimated from annual unit values or interpolated (see coverage.json).",
+      "message": "value without net weight: BRA 1% (years mostly weightless: none); USA 35% (years mostly weightless: 2010, 2011, 2012, 2013, 2014, 2015); ZAF 1% (years mostly weightless: none). Tonnes for these records are estimated from annual unit values or interpolated (see coverage.json).",
       "details": {
         "share_by_reporter": {
           "BRA": 0.012,
-          "USA": 0.357,
+          "USA": 0.354,
           "ZAF": 0.01
         },
         "years_mostly_weightless": {
