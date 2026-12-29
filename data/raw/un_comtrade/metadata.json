@@ -16,25 +16,25 @@
     "fetch_log_shard0of3.csv",
     "fetch_log_shard1of3.csv",
     "fetch_log_shard2of3.csv",
+    "partnerAreas.json",
     "records_shard0of3.csv",
     "records_shard1of3.csv",
     "records_shard2of3.csv",
-    "reporters.json",
-    "partnerAreas.json"
+    "reporters.json"
   ],
   "sha256": {
     "availability.csv": "2592e34be26cda5a434f88fe3d092acae0b1e2678970e644649027dbcc0fc515",
     "done_shard0of3.csv": "62845233f268665dd0b156f951d86fd2de2ca520fc99af553f2bdbfd66a73c44",
-    "done_shard1of3.csv": "86cf6e902bb2bf80a01316388ea6902131892f928e0bca54194cdb39896b9efa",
-    "done_shard2of3.csv": "95a76a3b2ad467d8be63a431261904b07f622d59e60f1a356f7da411834bb283",
+    "done_shard1of3.csv": "304985fa6047f0ddef56211a80548bde2e6524dac311aba9711b8caaf7c8af0d",
+    "done_shard2of3.csv": "7e2e0496378bdcfa7b999325e4549e3d76fe14058ecdf3f96771d0ad2205a8d4",
     "fetch_log_shard0of3.csv": "565018f7faa226283e301222f9cec975abc5c0232725eb28cae3218bea368d8d",
-    "fetch_log_shard1of3.csv": "326849114127055c9b917aaab746c69aa416c2e606c3633bf60361e55aa09f6f",
-    "fetch_log_shard2of3.csv": "ed87f9ec69f07e3ded8e9a263f1d05b94d252244735b7eae46e115a8663dde26",
+    "fetch_log_shard1of3.csv": "2d0b5451e88a0d81df1a0b6eef47d78378b6d06d209294756fd0d143fc4b2853",
+    "fetch_log_shard2of3.csv": "c16cced7c280280b09ca5b47ccdb5dc737a5ccb1a3fdb27ef3a59b7f5bf25d7d",
+    "partnerAreas.json": "624c1b17fffb8bc74608c4caee4e80f5635bafb479bacf2b17bd7ad94d347a22",
     "records_shard0of3.csv": "a7711b6e0f2405804c10a07dc67d53ab2dcbb10902f5bdd54a24b0d48b4a0431",
-    "records_shard1of3.csv": "fad2046be28dae507924d84153900cb55d78de6e41e536a43f8a5457e08276e8",
-    "records_shard2of3.csv": "baf4816328ee754bf1598d50a0df3e2f1e668142d819fdcde57ad33d4dc6d248",
-    "reporters.json": "e4e1114a11f59580428ece93ab22f4a1c2522ff239860bc54d52c94ec4bcd34d",
-    "partnerAreas.json": "624c1b17fffb8bc74608c4caee4e80f5635bafb479bacf2b17bd7ad94d347a22"
+    "records_shard1of3.csv": "529aeb92266885dd73a4315897c911ca403444c3878ae109763c01e607da7bb2",
+    "records_shard2of3.csv": "c6cc0125460a2cec9938659b86ae4770cc702fa6a89b12bc27d77f7602d13f05",
+    "reporters.json": "e4e1114a11f59580428ece93ab22f4a1c2522ff239860bc54d52c94ec4bcd34d"
   },
   "limitations": [
     "Reporter customs data are used as reported; mirror flows between two reporters differ by timing, valuation and routing.",
